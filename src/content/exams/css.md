@@ -19,7 +19,7 @@ The Central Superior Services (CSS) examination stands as Pakistan's most presti
 
 The examination is systematically structured into four core evaluation phases:
 
-1. **MCQ-Based Preliminary Test (MPT):** A mandatory 200-mark screening filter testing English (50 marks), General Abilities/Math (60 marks), General Knowledge (50 marks), and Islamiat/Civics (40 marks). Candidates must score at least 33% (66/200) with no negative marking to qualify for the main written examination.
+1. **MCQ-Based Preliminary Test (MPT):** A mandatory 200-mark screening filter testing English (50 marks), General Abilities/Math (60 marks), General Knowledge (50 marks), and Islamiat/Civics (40 marks). Check the current FPSC notice for the qualifying standard and scoring rules.
 2. **Main Written Examination (1200 Marks):** 
    - **Compulsory Subjects (600 Marks):** English Essay (100), English Precis & Composition (100), General Science & Ability (100), Current Affairs (100), Pakistan Affairs (100), and Islamic Studies or Comparative Religion (100). Passing threshold is 40% in each compulsory paper (or 50% aggregate across GK papers 1, 2, and 3).
    - **Optional Subjects (600 Marks):** Candidates select subjects from designated groups totaling 600 marks (e.g., Political Science, International Relations, Public Administration, History, Economics). Minimum passing threshold is 33%.

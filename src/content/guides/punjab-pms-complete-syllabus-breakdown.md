@@ -1,8 +1,7 @@
 ---
 title: "Punjab PMS Examination: Complete Syllabus & Optional Subject Selection Guide"
 description: "Authoritative breakdown of the Punjab Provincial Management Service (PMS) examination. Compulsory papers, objective GK negative marking, optional subject groupings, and high-scoring combinations."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Provincial Civil Services Wing"
+author: "ExamHub.pk"
 publishDate: "2026-07-01"
 updatedDate: "2026-10-28"
 readingTime: "11 min read"

@@ -1,8 +1,7 @@
 ---
 title: "The Strategic Blueprint for Current Affairs MCQs in FPSC, PPSC & CSS"
 description: "Master Current Affairs for competitive testing. The 6-month temporal window, thematic note-taking frameworks, multilateral treaties, and authoritative news sources."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Geopolitics & International Affairs Wing"
+author: "ExamHub.pk"
 publishDate: "2026-04-01"
 updatedDate: "2026-10-28"
 readingTime: "10 min read"

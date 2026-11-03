@@ -1,8 +1,7 @@
 ---
 title: "Time Management in Competitive Exams: From 6-Month Study Calendars to the Final Hall Hour"
 description: "Comprehensive time management strategy for CSS, PMS, and PPSC. Macro scheduling, the 90-minute ultradian study block, and minute-by-minute execution in the examination hall."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Strategic Planning Wing"
+author: "ExamHub.pk"
 publishDate: "2026-02-01"
 updatedDate: "2026-10-28"
 readingTime: "9 min read"

@@ -1,7 +1,7 @@
 ---
 title: "NTS NAT 2026 Schedule: University Admissions and Test Scoring Guide"
 description: "Complete guide to the National Aptitude Test (NAT) for undergraduate admissions. Categories (NAT-IE, IM, ICS, IA, ICOM), marks distribution, score validity, and participating universities."
-author: "Academic Editorial Board"
+author: "ExamHub.pk"
 publishDate: "2026-09-20"
 updatedDate: "2026-10-28"
 tags: ["NTS","NAT 2026","University Admissions","Aptitude Test","Higher Education"]
@@ -35,7 +35,7 @@ Because undergraduate academic disciplines demand distinct academic foundations,
 
 ### Paper Pattern & Marks Distribution (90 MCQs | 120 Minutes)
 
-All NAT-I examination categories follow a uniform structural pattern: **90 multiple-choice questions** to be attempted in **120 minutes (2 hours)**. There is **no negative marking** in NTS examinations.
+NAT format, question count, duration, and marking rules depend on the current NTS test notice and candidate instructions. Verify those details for your selected NAT category before planning your preparation. This page is an independent study aid, not a schedule announcement.
 
 ```
 Total Test Scheme: 90 MCQs (100 Marks Scaled)

@@ -1,8 +1,7 @@
 ---
 title: "Mastering Pakistan Geography: Mountain Passes, Borders, Rivers & Strategic Corridors"
 description: "Authoritative reference for Pakistan physical geography. Border lengths and treaties, mountain ranges, high-altitude passes, Indus River system, and coastal choke points tested in competitive exams."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Geographical & Strategic Studies Wing"
+author: "ExamHub.pk"
 publishDate: "2026-03-18"
 updatedDate: "2026-10-28"
 readingTime: "10 min read"

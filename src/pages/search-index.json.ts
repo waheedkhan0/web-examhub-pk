@@ -39,17 +39,17 @@ export async function GET() {
 
   const entries: SearchEntry[] = [
     {
-      title: 'Official Syllabus Mock Tests & Past Papers Hub',
+      title: 'Timed Practice Tests & Past Paper Questions',
       url: '/practice',
       category: 'Tool' as const,
-      description: 'Timed full-length mock examinations with official syllabus weightage distribution and past papers.',
+      description: 'Timed practice tests and topic-based questions. Confirm official formats and weightings with the relevant commission.',
       keywords: keywords('mock test', 'practice', 'past papers', 'online test', 'timer', 'fia mock', 'nurse mock', 'civil engineer mock'),
     },
     {
-      title: 'Government Job Posts (BS-16 to BS-19) Preparation Guides',
+      title: 'Commission Exam Preparation Guides',
       url: '/jobs',
       category: 'Tool' as const,
-      description: 'Federal and provincial advertised posts, syllabus schemes, and examination patterns.',
+      description: 'Independent preparation guides for selected commission exams. This is not a live vacancy list.',
       keywords: keywords('jobs', 'posts', 'advertised jobs', 'fpsc jobs', 'kppsc jobs', 'ppsc jobs', 'screening test'),
     },
     ...mcqs.map((m) => ({

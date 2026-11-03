@@ -32,7 +32,7 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
         {questions.length}
       </span>
       <div>
-        <p class="text-sm font-bold text-slate-800">Verified Practice Questions</p>
+        <p class="text-sm font-bold text-slate-800">Practice Questions</p>
         <p class="text-xs text-slate-500">Interactive test mode with detailed academic worked solutions</p>
       </div>
     </div>
@@ -147,15 +147,6 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
               Question {idx + 1} of {questions.length}
             </span>
 
-            {q.testedIn && q.testedIn.length > 0 && (
-              <div class="hidden sm:flex flex-wrap gap-1">
-                {q.testedIn.map((tag) => (
-                  <span class="text-[11px] font-bold bg-amber-50 text-amber-900 border border-amber-200/80 px-2 py-0.5 rounded-md">
-                    ★ {tag}
-                  </span>
-                ))}
-              </div>
-            )}
           </div>
 
           <!-- Utility actions: Bookmark & Copy Link -->
@@ -184,15 +175,6 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
         </div>
 
         <!-- Mobile-only past paper tag row -->
-        {q.testedIn && q.testedIn.length > 0 && (
-          <div class="flex sm:hidden flex-wrap gap-1 mb-3">
-            {q.testedIn.map((tag) => (
-              <span class="text-[10px] font-bold bg-amber-50 text-amber-900 border border-amber-200 px-1.5 py-0.5 rounded">
-                ★ {tag}
-              </span>
-            ))}
-          </div>
-        )}
 
         <!-- Question Prompt -->
         <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-5 select-text">

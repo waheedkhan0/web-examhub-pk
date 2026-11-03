@@ -1,8 +1,7 @@
 ---
 title: "The Architecture of a High-Scoring Civil Services English Essay"
 description: "Master the 100-mark English Essay paper for CSS and PMS. Thesis statement construction, 20-point outline templates, paragraph coherence, and examiner grading rubrics."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Essay Evaluation & Linguistic Standards Wing"
+author: "ExamHub.pk"
 publishDate: "2026-05-15"
 updatedDate: "2026-10-28"
 readingTime: "11 min read"

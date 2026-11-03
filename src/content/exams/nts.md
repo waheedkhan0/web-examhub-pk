@@ -8,7 +8,7 @@ eligibility: "Intermediate (for NAT-I), 14-year Bachelors (for NAT-II), 16-year 
 examFormat: "100 MCQs across Verbal Reasoning, Analytical Reasoning, and Quantitative Reasoning."
 updatedDate: "2026-10-10"
 featuredSubjects: ["Analytical Reasoning","Quantitative Ability","Verbal English","Subject Knowledge"]
-keyStats: [{"label":"Test Duration","value":"120 Minutes"},{"label":"Total Questions","value":"100 MCQs"},{"label":"Passing Validity","value":"2 Years"},{"label":"Negative Marking","value":"None"}]
+keyStats: [{"label":"Test Duration","value":"Varies by test"},{"label":"Question count","value":"Varies by test"},{"label":"Test types","value":"NAT, GAT & others"},{"label":"Current rules","value":"Check NTS notice"}]
 ---
 
 ## Mastering the NTS NAT and GAT General Tests
@@ -23,5 +23,5 @@ The National Testing Service (NTS) pioneered standardized testing in Pakistan. I
 
 ### Strategic Test-Day Pacing
 
-Because there is no negative marking, candidates should ensure all 100 questions are attempted. Manage time strictly: budget no more than 60 seconds per verbal question so that ample time remains for multi-step analytical puzzles.
+Marking rules, question counts, timing, and test sections depend on the specific NTS test. Read the current candidate instructions before deciding whether to guess or how to divide your time. This site’s practice questions are independent and may not match a live test.
 

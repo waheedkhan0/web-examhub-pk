@@ -1,8 +1,7 @@
 ---
 title: "FPSC Inspector Customs & Assistant Director FIA: Comprehensive Preparation Guide"
 description: "Complete roadmap for FPSC recruitment to Inspector Customs / Preventive Officer (BS-16) and Assistant Director FIA (BS-17). Statutory syllabi, Customs Act 1969, FIA Act 1974, and screening test strategies."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Federal Recruitment Wing"
+author: "ExamHub.pk"
 publishDate: "2026-06-15"
 updatedDate: "2026-10-28"
 readingTime: "10 min read"
@@ -22,12 +21,12 @@ Both cadres offer exceptional administrative authority, nationwide postings, and
 
 ---
 
-### Phase 1: The 100-Mark MCQ Screening Test Pattern
+### Build a post-specific practice plan
 
-FPSC administers a standardized **100-mark objective MCQ test (100 minutes)** divided into two mandatory parts:
+FPSC formats and scoring rules can differ by post and advertisement. Use the current case notice and syllabus to determine question count, timing, subjects, and any penalty before using this independent topic outline:
 
 ```
-FPSC Objective Screening Scheme (100 Marks | 100 Mins | No Negative Marking)
+Independent topic practice outline (not an official FPSC test scheme)
 ├── Part 1: English (20 Marks)
 │    ├── Vocabulary, Synonyms & Antonyms (5 Marks)
 │    ├── Sentence Structuring & Syntax (5 Marks)

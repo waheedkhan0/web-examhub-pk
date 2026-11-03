@@ -11,7 +11,7 @@ category: "technical"
 closingDate: "Consolidated Advertisement No. 02/2026"
 frequency: "Advertised under FPSC Consolidated Advertisements"
 eligibility: "Second Class or Grade 'C' Bachelor's degree in Computer Science, Information Technology, or an equivalent qualification from an HEC-recognized University."
-examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Test (80 Marks). No negative marking."
+examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Test (80 Marks). Scoring rules: check the current official notice."
 updatedDate: "2026-10-16"
 featuredSubjects: ["Computer Science","Operating Systems","Database Management System (DBMS)","Programming Languages (C++, Python, VB)","Hardware & Networking","Unix/Linux & Windows","System Analysis & Design","English Grammar"]
 keyStats: [

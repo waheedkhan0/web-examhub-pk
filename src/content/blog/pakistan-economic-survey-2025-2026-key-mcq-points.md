@@ -1,7 +1,7 @@
 ---
 title: "Pakistan Economic Survey 2025–2026: 50 High-Yield Facts for CSS & PPSC"
 description: "Authoritative breakdown of the official Pakistan Economic Survey. 50 verified statistical facts across GDP growth, agriculture, large-scale manufacturing, fiscal deficit, inflation, and external debt frequently tested in competitive exams."
-author: "Academic Editorial Board"
+author: "ExamHub.pk"
 publishDate: "2026-09-28"
 updatedDate: "2026-10-28"
 tags: ["Economic Survey","Pakistan Economy","CSS Pakistan Affairs","Current Affairs","PPSC GK","FPSC"]

@@ -32,13 +32,24 @@ const commission = exam.data.commission || (exam.data.conductingBody.includes('F
 const caseNo = exam.data.caseNo;
 const scale = exam.data.scale;
 const department = exam.data.department;
+const officialCommissionUrl = commission === 'FPSC'
+  ? 'https://fpsc.gov.pk/'
+  : commission === 'PPSC'
+    ? 'https://www.ppsc.gop.pk/'
+    : commission === 'KPPSC'
+      ? 'https://www.kppsc.gov.pk/'
+      : commission === 'SPSC'
+        ? 'https://spsc.gov.pk/'
+        : commission === 'BPSC'
+          ? 'https://www.bpsc.gob.pk/'
+          : undefined;
 const blueprint = getExamBlueprint(exam.slug);
 const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
 ---
 
 <BaseLayout
   title={`${exam.data.fullName} - Syllabus, Past Papers & Mock Tests`}
-  description={`Complete preparation for ${exam.data.fullName}. Free syllabus-based mock tests, verified solved past papers, official mark distribution, and high-yield MCQs for ${exam.data.conductingBody}.`}
+  description={`Independent preparation materials and practice questions for ${exam.data.fullName}. Confirm current rules, syllabi, schedules, and eligibility with ${exam.data.conductingBody}.`}
   canonical={canonicalUrl}
 >
   <!-- Breadcrumbs -->
@@ -64,7 +75,7 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
       <!-- Badges row -->
       <div class="flex flex-wrap items-center gap-2 mb-4">
         <span class="px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-full bg-teal-500/20 text-teal-300 border border-teal-400/30">
-          🏛️ {commission} Official Recruitment
+          🏛️ {commission} Exam Preparation
         </span>
         {caseNo && (
           <span class="px-3 py-1 text-xs font-bold rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">
@@ -108,7 +119,7 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
             href="#mock-test-section"
             class="px-5 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-600 text-slate-950 font-bold text-sm shadow transition hover:shadow-md inline-flex items-center gap-2"
           >
-            <span>⚡ Start Official Mock Test</span>
+            <span>⚡ Start Practice Mock Test</span>
           </a>
         )}
         {blueprint && blueprint.pastPapers && blueprint.pastPapers.length > 0 && (
@@ -116,7 +127,7 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
             href="#past-papers-section"
             class="px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm transition inline-flex items-center gap-2 border border-white/20"
           >
-            <span>📚 Solved Past Papers ({blueprint.pastPapers.length})</span>
+          <span>📚 Past Paper Practice ({blueprint.pastPapers.length})</span>
           </a>
         )}
         <a
@@ -128,6 +139,12 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
       </div>
     </div>
   </div>
+
+  <aside class="bg-amber-50 border-b border-amber-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-amber-950">
+      Independent preparation guide; ExamHub.pk is not affiliated with {commission}. Confirm current vacancies, eligibility, syllabus, dates, and results with the commission{officialCommissionUrl ? <> (<a class="font-semibold underline" href={officialCommissionUrl} target="_blank" rel="noopener noreferrer">official website</a>)</> : ' using its official website'}.
+    </div>
+  </aside>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
     <!-- 1. OFFICIAL SYLLABUS MOCK TEST ENGINE -->
@@ -149,11 +166,11 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
               {exam.data.title} — Solved Past Papers
             </h2>
             <p class="text-sm text-slate-600 mt-1">
-              Attempt original past papers conducted by {blueprint.conductingBody} with step-by-step verified explanations.
+              Practice questions associated with {blueprint.conductingBody} and review the available explanations.
             </p>
           </div>
           <span class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 self-start sm:self-auto">
-            {blueprint.pastPapers.length} Verified Papers Available
+              {blueprint.pastPapers.length} Past Paper Practice Sets
           </span>
         </div>
 
@@ -294,12 +311,12 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `${exam.data.fullName} - Official Syllabus & Preparation Guide`,
+    "headline": `${exam.data.fullName} - Independent Preparation Guide`,
     "description": exam.data.description,
     "dateModified": exam.data.updatedDate ? new Date(exam.data.updatedDate).toISOString() : new Date().toISOString(),
     "author": {
       "@type": "Organization",
-      "name": "ExamHub Academic Editorial Board",
+      "name": "ExamHub.pk",
       "url": "https://examhub.pk"
     },
     "publisher": {

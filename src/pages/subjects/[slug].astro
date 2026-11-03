@@ -118,7 +118,7 @@ const difficultyColors: Record<string, string> = {
         
         <div class="hidden md:flex flex-col items-center justify-center p-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-md shadow-xl text-center min-w-[200px]">
           <span class="text-5xl mb-2">{iconFor(subject.data.icon)}</span>
-          <span class="text-xs uppercase tracking-wider text-teal-300 font-bold">Comprehensive Bank</span>
+          <span class="text-xs uppercase tracking-wider text-teal-300 font-bold">Practice Library</span>
           <span class="text-2xl font-black text-white mt-1">{totalQuestions.toLocaleString()} MCQs</span>
         </div>
       </div>
@@ -445,7 +445,7 @@ const difficultyColors: Record<string, string> = {
     "hasCourseInstance": {
       "@type": "CourseInstance",
       "courseMode": "Online",
-      "courseWorkload": `${totalQuestions} Verified Questions across ${topicData.length} Topics`
+      "courseWorkload": `${totalQuestions} Practice Questions across ${topicData.length} Topics`
     }
   })} />
 </BaseLayout>

@@ -204,6 +204,12 @@ The importer enforces structure; these editorial rules keep the site trustworthy
    `keyConcept` is the one-line recall hook and `examTip` names the trap.
 6. **Spread the answer key** across positions — `doctor` flags a lopsided set.
 
+### Search and advertising review gate
+
+New guides and blog posts default to `editoriallyReviewed: false`; they remain readable on the site but are excluded from the XML sitemap, search indexing, and ad serving until reviewed. Set the field to `true` only after a person has checked factual claims against relevant primary sources, added useful source links in the article body, removed unsupported statistics or credentials, and confirmed that the material offers original help beyond a summary. Do not change the content date just to make an unreviewed page look current.
+
+MCQ topic pages are screened separately. Small sets and sets where explanations are mostly short or templated remain accessible through the subject library but are not promoted in search or ad serving. The automated screen is a queue-management aid, not a substitute for checking answer keys and explanations. Review user corrections and source-check claims before making substantial content changes.
+
 ---
 
 ## Troubleshooting

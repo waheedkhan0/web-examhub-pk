@@ -1,8 +1,7 @@
 ---
 title: "English Grammar & Vocabulary for Competitive Exams: High-Yield Rules & Etymology"
 description: "Master English grammar, sentence correction, and high-frequency vocabulary for CSS, PMS, FPSC, and PPSC. Subject-verb agreement, subjunctive mood, conditionals, and root-word techniques."
-author: "ExamHub Academic Editorial Board"
-authorRole: "English Language & Philology Wing"
+author: "ExamHub.pk"
 publishDate: "2026-04-20"
 updatedDate: "2026-10-28"
 readingTime: "11 min read"

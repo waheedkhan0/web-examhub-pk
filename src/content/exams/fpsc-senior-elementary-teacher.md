@@ -11,7 +11,7 @@ category: "education"
 closingDate: "Consolidated Advertisement No. 02/2026"
 frequency: "Annually via FPSC Consolidated Advertisements"
 eligibility: "Second Class or Grade 'C' Master's Degree or BS 4-Years in relevant academic subject with B.Ed / M.Ed or equivalent teacher education degree from an HEC-recognized University."
-examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Subject Specialization (50 Marks); Part-III: Professional / Pedagogy (30 Marks). No negative marking."
+examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Subject Specialization (50 Marks); Part-III: Professional / Pedagogy (30 Marks). Scoring rules: check the current official notice."
 updatedDate: "2026-10-16"
 featuredSubjects: ["Pedagogy & Teaching Methodology","Classroom Management","Educational Psychology","Testing and Evaluation","English Grammar","Mathematics","General Science","Social Studies"]
 keyStats: [

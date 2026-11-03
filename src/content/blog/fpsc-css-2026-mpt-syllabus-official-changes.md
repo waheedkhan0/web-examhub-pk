@@ -1,7 +1,7 @@
 ---
 title: "FPSC CSS 2026 MPT Screening: Official Syllabus Breakdown & Preparation Rules"
-description: "Authoritative analysis of the CSS MCQ-Based Preliminary Test (MPT). Marks distribution across English, General Abilities, Urdu, Islam, and GK, non-negative marking strategy, and syllabus preparation guidelines."
-author: "Academic Editorial Board"
+description: "Independent CSS MCQ-Based Preliminary Test (MPT) study notes. Confirm the current syllabus, scoring, and eligibility rules with FPSC before preparing."
+author: "ExamHub.pk"
 publishDate: "2026-09-01"
 updatedDate: "2026-10-28"
 tags: ["CSS 2026","MPT Screening","FPSC News","Syllabus Update","Civil Services Pakistan"]
@@ -16,13 +16,9 @@ Prior to the introduction of the MPT, over 40,000 candidates registered for the 
 
 ---
 
-### Crucial Official Guidelines & Rules for MPT
+### Verify current rules with FPSC
 
-1. **Qualifying Nature:** The MPT is strictly a **qualifying filter**. The marks you score in the MPT do **not** contribute to your final CSS aggregate score, nor do they influence your occupational group allocation (e.g., PAS, PSP, FSP, IRS).
-2. **Passing Threshold:** The passing standard is **33% (66 marks out of 200)**. Scoring 66 or scoring 180 grants the identical admission certificate to the written CSS examination.
-3. **No Negative Marking:** There is **zero negative marking** in the CSS MPT. Candidates should attempt all 200 questions.
-4. **Impact on CSS Attempts:** If you appear in the MPT and fail to qualify, it does **not count as an attempt** against your three allowable CSS chances. An official CSS attempt is only counted when you physically sit for the written descriptive examination papers in February.
-5. **Time Allocation:** The test comprises **200 multiple-choice questions** to be attempted in **200 minutes (3 hours and 20 minutes)**, providing an exact pace of **1 minute per question**.
+This page is an independent study aid, not an FPSC notice. The MPT’s question count, qualifying standard, syllabus, scoring rules, and effect on eligibility or attempts should be checked in the current CSS rules and advertisement. Do not rely on older summaries when planning an application.
 
 ---
 

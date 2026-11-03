@@ -11,7 +11,7 @@ category: "admin"
 closingDate: "FPSC General Recruitment Phase"
 frequency: "Advertised periodically under FPSC Consolidated Advertisements"
 eligibility: "Second Class or Grade 'C' Master's degree (16 years education) OR Bachelor's degree (14 years) with two (2) years post-qualification experience in Accounts or Administration from a Govt./Semi-Govt./Reputable Organization."
-examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Test (80 Marks). No negative marking."
+examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Test (80 Marks). Scoring rules: check the current official notice."
 updatedDate: "2026-10-16"
 featuredSubjects: ["Human Resource Management (HRM)","Civil Servants Act 1973","Rules of Business 1973","Financial Management & PAO Regulations 2021","Public Procurement Rules (PPRA) 2004","FIA Act 1974 & FIA Rules 1975","Basic Arithmetic & IT Skills","English Grammar"]
 keyStats: [

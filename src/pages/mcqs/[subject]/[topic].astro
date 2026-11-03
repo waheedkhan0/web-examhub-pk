@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import MCQLayout from '../../../layouts/MCQLayout.astro';
 import { parseTopicSeries } from '../../../lib/series';
+import { isSearchWorthyMCQSet } from '../../../lib/content-quality';
 
 export async function getStaticPaths() {
   const mcqs = await getCollection('mcqs');
@@ -97,6 +98,7 @@ export async function getStaticPaths() {
       params: { subject: sub, topic: top },
       props: {
         mcq,
+        searchWorthy: isSearchWorthyMCQSet(mcq),
         seriesParts: seriesParts.length > 1 ? seriesParts : [],
         prevPart,
         nextPart,
@@ -116,13 +118,14 @@ interface PartInfo {
 
 interface Props {
   mcq: any;
+  searchWorthy: boolean;
   seriesParts: PartInfo[];
   prevPart: PartInfo | null;
   nextPart: PartInfo | null;
   relatedSets: { subject: string; topic: string; topicName: string; count: number }[];
 }
 
-const { mcq, seriesParts, prevPart, nextPart, relatedSets } = Astro.props;
+const { mcq, searchWorthy, seriesParts, prevPart, nextPart, relatedSets } = Astro.props;
 ---
 
 <MCQLayout
@@ -136,6 +139,7 @@ const { mcq, seriesParts, prevPart, nextPart, relatedSets } = Astro.props;
   targetExams={mcq.data.targetExams}
   questions={mcq.data.questions}
   updatedDate={mcq.data.updatedDate}
+  searchWorthy={searchWorthy}
   seriesParts={seriesParts}
   prevPart={prevPart}
   nextPart={nextPart}

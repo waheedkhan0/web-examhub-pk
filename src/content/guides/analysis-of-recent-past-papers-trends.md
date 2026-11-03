@@ -1,8 +1,7 @@
 ---
 title: "Analysis of Recent Past Papers Trends in FPSC & PPSC (2020–2026)"
 description: "Comprehensive statistical breakdown of question recurring patterns, shifting subject weightages, and new conceptual areas introduced by testing commissions."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Curriculum & Analytics Wing"
+author: "ExamHub.pk"
 publishDate: "2026-05-02"
 updatedDate: "2026-10-28"
 readingTime: "9 min read"

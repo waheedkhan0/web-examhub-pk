@@ -11,7 +11,7 @@ category: "law-police"
 closingDate: "Consolidated Advertisement No. 02/2026"
 frequency: "Advertised under FPSC Consolidated Advertisements"
 eligibility: "L.L.B from an HEC-recognized University with two (2) years' post-qualification experience of litigation/prosecution in a Govt. Law Enforcement Agency, Semi-Govt., or reputable Organization."
-examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Legal Test (80 Marks). No negative marking."
+examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Legal Test (80 Marks). Scoring rules: check the current official notice."
 updatedDate: "2026-10-16"
 featuredSubjects: ["Environmental Protection Act 1997","Pakistan Penal Code (PPC)","Code of Criminal Procedure (CrPC)","Code of Civil Procedure (CPC)","Qanun-e-Shahadat Order 1984","Constitutional Law"]
 keyStats: [

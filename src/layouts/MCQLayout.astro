@@ -45,6 +45,7 @@ interface Props {
   nextPart?: PartInfo | null;
   relatedSets?: RelatedSet[];
   ogImage?: string;
+  searchWorthy?: boolean;
 }
 
 const {
@@ -63,6 +64,7 @@ const {
   nextPart = null,
   relatedSets = [],
   ogImage,
+  searchWorthy = true,
 } = Astro.props;
 
 const totalQuestions = questions.length;
@@ -85,6 +87,7 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
   description={description}
   ogImage={ogImage}
   canonical={canonicalUrl}
+  noindex={!searchWorthy}
   prevUrl={prevUrl}
   nextUrl={nextUrl}
 >
@@ -201,8 +204,12 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
         ))}
       </div>
       <div class="text-xs text-slate-500 font-medium">
-        Verified for Commission Syllabus • {new Date(updatedDate).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}
+        Content updated {new Date(updatedDate).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}
       </div>
+    </div>
+
+    <div class="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950">
+      These practice questions are independent study material, not an official commission answer key. ExamHub.pk is reviewing older question sets; check important facts against the relevant commission's syllabus or another primary source. <a class="font-semibold underline" href="mailto:support@examhub.pk?subject=Question%20correction">Report a correction</a>.
     </div>
 
     <!-- Interactive MCQs Engine -->
@@ -230,7 +237,7 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
                 <span class="text-sm font-bold text-slate-900 group-hover:text-teal-700 transition truncate block">
                   {prevPart.topicName}
                 </span>
-                <span class="text-xs text-slate-500">{prevPart.count} verified questions</span>
+                <span class="text-xs text-slate-500">{prevPart.count} questions</span>
               </div>
             </a>
           ) : (
@@ -247,7 +254,7 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
                 <span class="text-sm font-black text-slate-900 group-hover:text-teal-900 transition truncate block">
                   {nextPart.topicName}
                 </span>
-                <span class="text-xs text-teal-700 font-semibold">{nextPart.count} verified questions</span>
+                <span class="text-xs text-teal-700 font-semibold">{nextPart.count} questions</span>
               </div>
               <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center font-bold text-lg group-hover:scale-105 transition-transform flex-shrink-0 shadow-xs">
                 →
@@ -337,7 +344,7 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
       <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-2xs">
         <div class="text-xl mb-2">🎯</div>
         <h4 class="font-bold text-slate-900 text-sm mb-1">Complete Library</h4>
-        <p class="text-xs text-slate-500 mb-3">Search through 78,000+ verified MCQs</p>
+        <p class="text-xs text-slate-500 mb-3">Search the practice question library</p>
         <a href="/mcqs" class="text-teal-700 font-bold text-xs hover:text-teal-900">Browse Library →</a>
       </div>
       <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-2xs">
@@ -376,7 +383,7 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
     },
     "provider": {
       "@type": "Organization",
-      "name": "ExamHub Academic Editorial Board",
+      "name": "ExamHub.pk",
       "url": "https://examhub.pk/about"
     },
     "hasPart": questions.map(q => ({

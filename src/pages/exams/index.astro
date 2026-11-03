@@ -15,7 +15,7 @@ const sortedExams = exams.sort((a, b) => {
 
 <BaseLayout
   title="Competitive Exams & Commission Recruitment Tests | FPSC, KPPSC, PPSC | ExamHub.pk"
-  description="Complete preparation guides, official syllabi breakdowns, past papers, and interactive practice mock tests for all major Pakistani competitive exams and public service commission tests."
+  description="Independent preparation guides, practice questions, and mock tests for selected Pakistani exams. Check current requirements with each commission."
 >
   <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-teal-950 text-white py-14 relative overflow-hidden">
     <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#0d9488_1px,transparent_1px)] [background-size:16px_16px]"></div>
@@ -30,12 +30,12 @@ const sortedExams = exams.sort((a, b) => {
       </h1>
 
       <p class="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
-        Comprehensive preparation materials, official syllabi breakdowns, and interactive mock tests for Pakistan's most competitive civil service, departmental, and professional examinations.
+        Independent preparation materials and interactive practice tests for selected Pakistani civil service, departmental, and professional examinations. Verify official requirements with each examining body.
       </p>
 
       <div class="flex flex-wrap gap-3 mt-8">
         <a href="/jobs" class="btn btn-primary inline-flex items-center gap-2">
-          <span>🏛️</span> Browse All Advertised Commission Posts
+          <span>🏛️</span> Browse Commission Exam Guides
         </a>
         <a href="/mcqs" class="btn btn-secondary inline-flex items-center gap-2">
           <span>📝</span> Practice MCQs by Subject
@@ -43,6 +43,12 @@ const sortedExams = exams.sort((a, b) => {
       </div>
     </div>
   </div>
+
+  <aside class="bg-amber-50 border-b border-amber-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-amber-950">
+      These are independent exam preparation guides, not live vacancy notices. Confirm current openings, eligibility, schedules, and syllabi with the relevant commission.
+    </div>
+  </aside>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     {sortedExams.length > 0 ? (

@@ -1,8 +1,7 @@
 ---
 title: "Islamic Studies for Competitive Examinations: Core Concepts, Seerah & Fiqh"
 description: "Authoritative study guide for Islamic Studies in CSS, PMS, PPSC, and FPSC. Seerat-un-Nabi chronology, compilation of the Holy Quran, Khilafat-e-Rashida governance, and Islamic jurisprudence."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Islamic Studies & Jurisprudence Wing"
+author: "ExamHub.pk"
 publishDate: "2026-03-25"
 updatedDate: "2026-10-28"
 readingTime: "10 min read"

@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import GuideLayout from '../../layouts/GuideLayout.astro';
+import { isSearchWorthyGuide } from '../../lib/content-quality';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
@@ -28,6 +29,7 @@ const { Content } = await guide.render();
   category={guide.data.category}
   targetExams={guide.data.targetExams}
   tags={guide.data.tags}
+  noindex={!isSearchWorthyGuide(guide)}
 >
   <Content />
 </GuideLayout>

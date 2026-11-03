@@ -1,8 +1,7 @@
 ---
 title: "Complete CSS Preparation Strategy 2026: Roadmap, Books & Schedule"
 description: "An authoritative, step-by-step master plan for qualifying the CSS Competitive Examination 2026. Covers compulsory syllabus strategy, high-scoring optional combinations, MPT screening, and daily timetables."
-author: "Tariq Mehmood, PAS (Civil Superior Services Mentor)"
-authorRole: "Former CSS Allocation Coach & Academic Director"
+author: "ExamHub.pk"
 publishDate: "2026-01-15"
 updatedDate: "2026-10-10"
 readingTime: "15 min read"

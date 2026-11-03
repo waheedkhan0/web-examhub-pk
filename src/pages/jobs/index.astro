@@ -36,7 +36,7 @@ const sortedJobs = allExams.sort((a, b) => {
 });
 
 const categories = [
-  { name: 'All Advertised Posts', filter: 'all' },
+  { name: 'All Exam Guides', filter: 'all' },
   { name: '🏛️ FPSC Federal', filter: 'fpsc' },
   { name: '🏔️ KPPSC Provincial', filter: 'kppsc' },
   { name: '🌾 Agriculture & Research', filter: 'agriculture' },
@@ -49,8 +49,8 @@ const categories = [
 ---
 
 <BaseLayout
-  title="Government Commission Jobs & Screening Tests Preparation | FPSC, KPPSC, PPSC | ExamHub.pk"
-  description="Comprehensive preparation guides, official syllabi breakdowns, past paper schemes, and online practice mock tests for jobs advertised by FPSC, KPPSC, PPSC, and Federal Ministries."
+  title="Commission Exam Preparation Guides"
+  description="Independent preparation guides and practice materials for Pakistani public service commission exams. Consult each commission for live vacancies, deadlines, and official syllabi."
 >
   <!-- Hero Section -->
   <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-teal-950 text-white py-14 relative overflow-hidden">
@@ -58,15 +58,15 @@ const categories = [
 
     <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-300 text-xs sm:text-sm font-semibold mb-4">
-        <span>🇵🇰</span> Public Service Commission Jobs (BS-11 to BS-19)
+        <span>🇵🇰</span> Public Service Commission Exam Preparation
       </div>
       
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 tracking-tight">
-        Federal & Provincial <span class="text-teal-400">Commission Posts & Mock Tests</span>
+        Federal & Provincial <span class="text-teal-400">Commission Exam Guides</span>
       </h1>
       
       <p class="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed mb-8">
-        Detailed test specifications, official syllabi, past paper analysis, and interactive mock tests for posts advertised by <strong>FPSC</strong>, <strong>KPPSC</strong>, <strong>PPSC</strong>, and Federal Ministries.
+        Independent study materials for selected recruitment tests. These pages are preparation guides, not current vacancy announcements; consult the relevant commission for live ads, eligibility, deadlines, and official syllabi.
       </p>
 
       <!-- Live Search Box -->
@@ -86,7 +86,7 @@ const categories = [
         <a href="/practice" class="btn btn-primary inline-flex items-center gap-2">
           <span>⚡ Take Syllabus Mock Tests</span>
         </a>
-        <a href="#jobs-grid" class="btn btn-secondary">Browse Advertised Posts</a>
+        <a href="#jobs-grid" class="btn btn-secondary">Browse Exam Guides</a>
         <a href="/mcqs" class="btn btn-secondary">Subject MCQs</a>
       </div>
 
@@ -97,8 +97,8 @@ const categories = [
           <div class="text-xs text-slate-300">Commission Posts Listed</div>
         </div>
         <div>
-          <div class="text-2xl font-black text-amber-400">100%</div>
-          <div class="text-xs text-slate-300">Official Syllabus Alignment</div>
+          <div class="text-2xl font-black text-amber-400">Official sources</div>
+          <div class="text-xs text-slate-300">Verify current details with the commission</div>
         </div>
         <div>
           <div class="text-2xl font-black text-sky-400">Free</div>
@@ -133,8 +133,8 @@ const categories = [
 
     <!-- Results Count Banner -->
     <div class="flex items-center justify-between text-xs sm:text-sm text-slate-500 mb-6 font-medium">
-      <span>Showing <strong id="visible-count" class="text-slate-900">{sortedJobs.length}</strong> advertised commission posts</span>
-      <span class="text-teal-700 font-semibold">Updated with Phase 2026 Advertisements</span>
+      <span>Showing <strong id="visible-count" class="text-slate-900">{sortedJobs.length}</strong> exam preparation guides</span>
+      <span class="text-slate-600">This is not a live vacancy list.</span>
     </div>
 
     <!-- Jobs Grid -->

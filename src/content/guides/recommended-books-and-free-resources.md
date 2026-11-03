@@ -1,8 +1,7 @@
 ---
 title: "Recommended Books, Authoritative Textbooks & Free Study Resources"
 description: "Curated bibliography of essential books, official government surveys, international think-tank repositories, and open academic resources for CSS, PMS, and PPSC preparation."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Research & Documentation Wing"
+author: "ExamHub.pk"
 publishDate: "2026-04-10"
 updatedDate: "2026-10-28"
 readingTime: "10 min read"

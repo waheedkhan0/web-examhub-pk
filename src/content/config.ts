@@ -5,8 +5,7 @@ const guides = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    author: z.string().default('ExamHub Academic Editorial Board'),
-    authorRole: z.string().default('Senior Competitive Exam Mentor'),
+    author: z.string().default('ExamHub.pk'),
     publishDate: z.string(),
     updatedDate: z.string(),
     readingTime: z.string().default('8 min read'),
@@ -14,6 +13,7 @@ const guides = defineCollection({
     targetExams: z.array(z.string()),
     tags: z.array(z.string()),
     featured: z.boolean().default(false),
+    editoriallyReviewed: z.boolean().default(false),
   }),
 });
 
@@ -26,7 +26,7 @@ const mcqs = defineCollection({
     subjectName: z.string(), // e.g. "Pakistan Studies"
     topic: z.string(), // slug e.g. "geography"
     topicName: z.string(), // e.g. "Geography & Borders"
-    author: z.string().default('ExamHub Academic Editorial Board'),
+    author: z.string().default('ExamHub.pk'),
     updatedDate: z.string(),
     difficulty: z.enum(['Basic', 'Intermediate', 'Advanced', 'Exam-Level']).default('Exam-Level'),
     targetExams: z.array(z.string()),
@@ -109,6 +109,7 @@ const blog = defineCollection({
     updatedDate: z.string(),
     tags: z.array(z.string()),
     category: z.string(),
+    editoriallyReviewed: z.boolean().default(false),
   }),
 });
 

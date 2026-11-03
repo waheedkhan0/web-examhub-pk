@@ -1,7 +1,7 @@
 ---
 title: "PPSC Tehsildar & Naib Tehsildar: Detailed Syllabus and Paper Pattern Analysis"
 description: "Comprehensive breakdown of the Punjab Revenue Department Tehsildar examination. In-depth analysis of Paper 1 (English Composition) and Paper 2 (General Knowledge & Punjab Land Revenue Act 1967)."
-author: "Academic Editorial Board"
+author: "ExamHub.pk"
 publishDate: "2026-09-12"
 updatedDate: "2026-10-28"
 tags: ["PPSC","Tehsildar","Land Revenue Act","Revenue Department","Past Papers","Punjab Jobs"]

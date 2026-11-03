@@ -659,7 +659,7 @@ export const EXAM_BLUEPRINTS: Record<string, ExamBlueprint> = {
       },
     ],
     tips: [
-      'FPSC general screening has no negative marking in standard preliminary phases.',
+      'Check the official advertisement and test instructions for the applicable marking rule; this practice blueprint does not set that rule.',
       'Speed arithmetic without calculators is essential to finish within the 50-100 minute window.',
     ],
   },
@@ -748,7 +748,7 @@ export const EXAM_BLUEPRINTS: Record<string, ExamBlueprint> = {
       },
     ],
     tips: [
-      'PPSC enforces negative marking (0.25 marks deducted per wrong MCQ). Never guess blindly!',
+      'Check the specific PPSC advertisement and test instructions for the applicable marking rule before deciding how to answer.',
       'Urdu and Basic Computer Science questions are unique differentiators in PPSC merit cutoffs.',
     ],
   },
@@ -899,7 +899,7 @@ export const EXAM_BLUEPRINTS: Record<string, ExamBlueprint> = {
       },
     ],
     tips: [
-      'CSS MPT requires only 33% (66/200 marks) to qualify for written exam, with no negative marking.',
+      'Check the current CSS MPT notice for qualifying marks and marking rules; this practice blueprint does not establish either.',
       'Do not spend excessive time on complex analytical puzzles; secure easy marks in English and Everyday Science first.',
     ],
   },

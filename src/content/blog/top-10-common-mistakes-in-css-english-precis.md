@@ -1,7 +1,7 @@
 ---
 title: "Top 10 Common Mistakes Candidates Make in the CSS English Précis Paper"
 description: "In-depth analysis of recurring errors highlighted in FPSC examiner reports regarding précis writing, comprehension, idiom usage, and vocabulary application."
-author: "Academic Editorial Board"
+author: "ExamHub.pk"
 publishDate: "2026-10-08"
 updatedDate: "2026-10-28"
 tags: ["CSS Précis","English Grammar","FPSC Examiner Report","Précis Writing","Competitive Exams"]

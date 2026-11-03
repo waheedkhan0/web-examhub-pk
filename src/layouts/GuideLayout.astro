@@ -13,12 +13,13 @@ interface Props {
   targetExams?: string[];
   tags?: string[];
   ogImage?: string;
+  noindex?: boolean;
 }
 
 const {
   title,
   description,
-  author = 'ExamHub Academic Editorial Board',
+  author = 'ExamHub.pk',
   publishDate,
   updatedDate,
   readingTime = '10 min read',
@@ -26,6 +27,7 @@ const {
   targetExams = [],
   tags = [],
   ogImage,
+  noindex = false,
 } = Astro.props;
 
 const isBlog = Astro.url.pathname.startsWith('/blog');
@@ -50,8 +52,9 @@ const toIsoDate = (d?: string | Date) => {
   return isNaN(dateObj.getTime()) ? undefined : dateObj.toISOString();
 };
 
-const authorName = author || 'ExamHub Academic Editorial Board';
+const authorName = author || 'ExamHub.pk';
 const isOrgAuthor =
+  authorName === 'ExamHub.pk' ||
   authorName.toLowerCase().includes('editorial') ||
   authorName.toLowerCase().includes('board') ||
   authorName.toLowerCase().includes('team') ||
@@ -116,7 +119,7 @@ const breadcrumbSchema = {
 };
 ---
 
-<BaseLayout title={title} description={description} ogImage={ogImage}>
+<BaseLayout title={title} description={description} ogImage={ogImage} noindex={noindex}>
   <!-- Breadcrumb Navigation -->
   <div class="bg-slate-50 border-b border-slate-200">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
@@ -129,6 +132,14 @@ const breadcrumbSchema = {
       </nav>
     </div>
   </div>
+
+  {noindex && (
+    <aside class="bg-amber-50 border-b border-amber-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-sm text-amber-950">
+        This article is awaiting a factual and source review. It is not promoted in search or ad serving while that review is pending. Check the relevant commission or primary source for current information.
+      </div>
+    </aside>
+  )}
 
   <!-- Article Header -->
   <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -169,7 +180,7 @@ const breadcrumbSchema = {
             </div>
             <div>
               <p class="font-medium text-slate-900">{author}</p>
-              <p class="text-xs text-slate-500">Educational Content</p>
+              <p class="text-xs text-slate-500">Publisher</p>
             </div>
           </div>
         )}
@@ -198,7 +209,7 @@ const breadcrumbSchema = {
     <!-- Last Updated Notice -->
     <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 my-8">
       <p class="text-sm text-blue-900">
-        <strong>Last updated:</strong> {formattedUpdatedDate} | This content is regularly reviewed and updated to maintain accuracy and relevance.
+        <strong>Content record date:</strong> {formattedUpdatedDate}. This date is not a claim that every fact was re-verified. Exam details and current-affairs facts can change; check primary sources before relying on them.
       </p>
     </div>
 

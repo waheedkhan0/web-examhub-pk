@@ -11,7 +11,7 @@ category: "agriculture"
 closingDate: "Consolidated Advertisement No. 02/2026"
 frequency: "Advertised under FPSC Consolidated Advertisements"
 eligibility: "Second Class or Grade 'C' Master's or BS/Bachelor's (16 years education) degree in Molecular Biology, Bio Informatics, Biochemistry, or an equivalent qualification from an HEC-recognized University."
-examFormat: "Objective Type Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: General Science / Bioscience Test (80 Marks). No negative marking."
+examFormat: "Objective Type Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: General Science / Bioscience Test (80 Marks). Scoring rules: check the current official notice."
 updatedDate: "2026-10-16"
 featuredSubjects: ["Molecular Biology","Bioinformatics","Biochemistry","Human Physiology","Immunology","Genomics","Drug Discovery","DNA & RNA Structure"]
 keyStats: [

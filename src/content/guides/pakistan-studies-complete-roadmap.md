@@ -1,8 +1,7 @@
 ---
 title: "Pakistan Studies & Constitutional History: Complete Chronological Roadmap"
 description: "Master Pakistan Studies for CSS, PMS, PPSC, and FPSC. Chronological framework from 1857 to 1947, early constitution-making, the 1973 Constitution, and key amendments."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Constitutional & Historical Studies Wing"
+author: "ExamHub.pk"
 publishDate: "2026-03-10"
 updatedDate: "2026-10-28"
 readingTime: "11 min read"

@@ -11,7 +11,7 @@ category: "engineering"
 closingDate: "Consolidated Advertisement No. 02/2026"
 frequency: "Advertised under FPSC Consolidated Advertisements"
 eligibility: "Bachelor's of Engineering (Electrical / Electronics) in Electro Medical Engineering from an HEC-recognized/registered University."
-examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Electrical & Biomedical Engineering (80 Marks). No negative marking."
+examFormat: "Objective Type Screening Test (100 MCQs in 100 Minutes). Part-I: English (20 Marks); Part-II: Professional Electrical & Biomedical Engineering (80 Marks). Scoring rules: check the current official notice."
 updatedDate: "2026-10-16"
 featuredSubjects: ["Electrical Engineering","Power Electronics","Digital Electronics","Electric Circuits","Semiconductor Devices","Operational Amplifiers","Logic Design","PCB Repair & Diagnostic Equipment"]
 keyStats: [

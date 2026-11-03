@@ -5,23 +5,19 @@ description: "Recruitment tests for federal officer positions including Assistan
 conductingBody: "Federal Public Service Commission (FPSC)"
 frequency: "Published via Consolidated Advertisements (Phases 1 through 12)"
 eligibility: "Second Class or Grade 'C' Bachelor's Degree in relevant discipline."
-examFormat: "100 MCQs (Part-I: English 20 Marks, Part-II: General Intelligence / Professional 80 Marks). No negative marking in standard screening."
+examFormat: "Format and scoring rules vary by post and advertisement; consult the current official notice."
 updatedDate: "2026-10-10"
 featuredSubjects: ["English Grammar","Basic Arithmetic","Everyday Science","Current Affairs","Pakistan Affairs","Relevant Departmental Acts"]
-keyStats: [{"label":"Test Questions","value":"100 MCQs"},{"label":"English Weightage","value":"20%"},{"label":"Professional / GK Weightage","value":"80%"},{"label":"Negative Marking","value":"No (Standard Phase)"}]
+keyStats: [{"label":"Publisher","value":"Independent prep"},{"label":"Post formats","value":"Vary by notice"},{"label":"Question types","value":"Notice dependent"},{"label":"Current rules","value":"Check FPSC notice"}]
 ---
 
-## FPSC Screening Examination Methodology
+## Preparing for FPSC Tests
 
-The Federal Public Service Commission conducts nationwide screening tests for high-impact federal executive positions such as Inspector Customs, Assistant Director FIA, Prevention Officers, and Valuation Officers.
+FPSC recruits for federal roles through notices that can specify different formats and requirements. ExamHub.pk is an independent practice publisher, not an FPSC source. Treat the current advertisement, syllabus, and candidate instructions as authoritative for your post.
 
-### Standard Test Scheme
+### Use the post-specific notice
 
-FPSC tests are divided into two distinct components:
-1. **Part-I: English (20 Marks):** Tests vocabulary, correct preposition usage, sentence structuring, and subject-verb agreement. Standard GRE/GAT level syntax is expected.
-2. **Part-II: General Intelligence (80 Marks):**
-   - **Basic Arithmetic (20 Marks):** Algebra, ratios, arithmetic mean, percentages, and simple equations.
-   - **Everyday Science (20 Marks):** Atomic structure, renewable energy, human biological systems, epidemics, and atmospheric sciences.
+Do not assume a shared question count, section weighting, duration, or penalty rule across FPSC posts. Start by downloading the notice for the exact case number. Make a checklist of the listed subjects, eligibility criteria, deadlines, and test instructions. Use our topic pages only as additional practice, then return to the official material to confirm coverage and scoring rules.
    - **Current Affairs & Pakistan Affairs (20 Marks):** Bilateral agreements, national economic indicators, CPEC developments, and post-1947 political history.
    - **Islamic Studies / Ethics (20 Marks):** Pillars of Islam, Sirat-un-Nabi, and Islamic economic principles.
 

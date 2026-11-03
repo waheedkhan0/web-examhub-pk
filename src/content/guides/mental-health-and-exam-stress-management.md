@@ -1,8 +1,7 @@
 ---
 title: "Mental Health & Stress Management for Competitive Exam Aspirants"
 description: "Practical psychological strategies to overcome imposter syndrome, chronic burnout, exam anxiety, and isolation during the long journey of CSS, PMS, and commission test preparation."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Candidate Wellness & Behavioral Guidance Wing"
+author: "ExamHub.pk"
 publishDate: "2026-01-20"
 updatedDate: "2026-10-28"
 readingTime: "9 min read"

@@ -1,8 +1,7 @@
 ---
 title: "NTS GAT General Quantitative Reasoning: Shortcuts, Formulas & Problem Archetypes"
 description: "Master the 35-mark Quantitative Reasoning section of the NTS Graduate Assessment Test (GAT General) and HEC HAT. Arithmetic shortcuts, algebraic models, and geometric principles."
-author: "ExamHub Academic Editorial Board"
-authorRole: "Quantitative & Analytical Aptitude Wing"
+author: "ExamHub.pk"
 publishDate: "2026-03-01"
 updatedDate: "2026-10-28"
 readingTime: "10 min read"

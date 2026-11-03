@@ -25,26 +25,26 @@ const { blueprint, initialMockTest } = Astro.props;
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200">
       <div>
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold mb-2">
-          <span>⚡</span> Official Syllabus Mock Examination Engine
+          <span>⚡</span> Syllabus Practice Mock Test
         </div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-          {blueprint.title} — Syllabus-Matched Mock Test
+          {blueprint.title} — Topic-Based Practice Test
         </h2>
         <p class="text-sm text-slate-600 mt-1 max-w-2xl">
-          Simulate official examination conditions. Questions are drawn in real time across the exact syllabus weightages set by {blueprint.conductingBody}.
+          Practice across selected topics. This independent test blueprint is a study aid and may not match the current format or weighting used by {blueprint.conductingBody}.
         </p>
       </div>
 
       <!-- Quick Stats Card -->
       <div class="flex items-center gap-3 bg-white p-3.5 rounded-2xl border border-slate-200/90 shadow-xs self-start md:self-auto">
         <div class="text-center px-2 border-r border-slate-100">
-          <p class="text-xs text-slate-400 font-medium">Passing</p>
+          <p class="text-xs text-slate-400 font-medium">Practice goal</p>
           <p class="text-base font-black text-teal-600">{blueprint.passingPercent}%</p>
         </div>
         <div class="text-center px-2 border-r border-slate-100">
-          <p class="text-xs text-slate-400 font-medium">Negative Marks</p>
+          <p class="text-xs text-slate-400 font-medium">Practice score setting</p>
           <p class="text-base font-black {blueprint.negativeMarking ? 'text-rose-600' : 'text-slate-700'}">
-            {blueprint.negativeMarking ? `-${blueprint.negativeMarkPerWrong}` : 'None'}
+            {blueprint.negativeMarking ? `-${blueprint.negativeMarkPerWrong} (illustrative)` : 'No penalty (illustrative)'}
           </p>
         </div>
         <div class="text-center px-2">
@@ -57,7 +57,7 @@ const { blueprint, initialMockTest } = Astro.props;
     <!-- Syllabus Sections Weightage Grid -->
     <div>
       <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
-        Official Examination Syllabus Scheme
+        Practice Topic Mix
       </h3>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {blueprint.sections.map((sec) => (
@@ -253,7 +253,7 @@ const { blueprint, initialMockTest } = Astro.props;
           <p class="text-slate-300 text-sm mt-1">
             Percentage: <span class="font-bold text-white" id="results-percentage-display">0%</span> • 
             Time Taken: <span class="font-medium text-slate-200" id="results-time-spent-display">0m</span> • 
-            Official Threshold: <span class="text-teal-300 font-bold">{blueprint.passingPercent}%</span>
+            Practice goal: <span class="text-teal-300 font-bold">{blueprint.passingPercent}%</span>
           </p>
         </div>
 
@@ -282,7 +282,7 @@ const { blueprint, initialMockTest } = Astro.props;
         Syllabus Performance Diagnostics
       </h3>
       <p class="text-xs text-slate-500 mb-5">
-        Breakdown of your accuracy across the official examination syllabus components:
+        Breakdown of your accuracy across the topics in this practice set:
       </p>
 
       <div class="space-y-4" id="results-sections-breakdown">
@@ -392,7 +392,7 @@ const { blueprint, initialMockTest } = Astro.props;
     // Start Test
     startBtn?.addEventListener('click', async () => {
       startBtn.disabled = true;
-      startBtn.innerHTML = 'Generating Official Syllabus Test...';
+      startBtn.innerHTML = 'Generating Practice Test...';
 
       try {
         const resp = await fetch(`/api/mock-test?exam=${encodeURIComponent(examSlug)}&count=${selectedQuestionCount}`);
@@ -500,7 +500,7 @@ const { blueprint, initialMockTest } = Astro.props;
       currentIndexDisplay.textContent = String(currentIndex + 1);
       sectionBadge.textContent = q.sectionName;
       cardSectionLabel.textContent = `${q.sectionName} (${q.sectionWeightage}%)`;
-      cardTestedLabel.textContent = Array.isArray(q.testedIn) && q.testedIn.length ? q.testedIn.join(' • ') : 'Official Syllabus Pool';
+      cardTestedLabel.textContent = 'Practice Question';
       cardQuestionText.textContent = q.question;
 
       // Update flag button
@@ -591,7 +591,7 @@ const { blueprint, initialMockTest } = Astro.props;
       const unanswered = questions.length - answered;
       const msg = unanswered > 0
         ? `You have answered ${answered} of ${questions.length} questions (${unanswered} unanswered).\n\nAre you sure you want to finish and submit your exam?`
-        : `You have answered all ${questions.length} questions!\n\nSubmit and view your official syllabus breakdown?`;
+        : `You have answered all ${questions.length} questions!\n\nSubmit and view your practice topic breakdown?`;
 
       if (confirm(msg)) {
         finishExam(false);
@@ -650,10 +650,10 @@ const { blueprint, initialMockTest } = Astro.props;
 
       const statusBadge = document.getElementById('results-status-badge')!;
       if (percentage >= 80) {
-        statusBadge.textContent = '🏆 Distinction - Merit Position Safe';
+        statusBadge.textContent = 'Strong Practice Score';
         statusBadge.className = 'inline-block px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider mb-2 bg-emerald-500 text-slate-900';
       } else if (isPassed) {
-        statusBadge.textContent = '✓ Passed Examination Threshold';
+        statusBadge.textContent = 'Practice Goal Reached';
         statusBadge.className = 'inline-block px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider mb-2 bg-teal-400 text-slate-900';
       } else {
         statusBadge.textContent = '✗ Needs Syllabus Revision';

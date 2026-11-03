@@ -10,8 +10,11 @@ const subjects = await getCollection('subjects');
 const exams = await getCollection('exams');
 const mcqSets = await getCollection('mcqs');
 
-const featuredGuides = guides.filter(g => g.data.featured).slice(0, 3);
-const latestBlog = blog.sort((a, b) => new Date(b.data.publishDate).getTime() - new Date(a.data.publishDate).getTime()).slice(0, 3);
+const featuredGuides = guides.filter(g => g.data.featured && g.data.editoriallyReviewed).slice(0, 3);
+const latestBlog = blog
+  .filter((post) => post.data.editoriallyReviewed)
+  .sort((a, b) => new Date(b.data.publishDate).getTime() - new Date(a.data.publishDate).getTime())
+  .slice(0, 3);
 
 // Show the subjects with the most practice questions first, so the six cards on
 // the homepage are the ones a candidate can actually study today.
@@ -26,7 +29,7 @@ const allSubjects = [...subjects]
 // Counts come from the content itself, so these can never drift out of date.
 const totalQuestions = mcqSets.reduce((sum, m) => sum + m.data.questions.length, 0);
 const totalTopics = mcqSets.length;
-const totalPages = guides.length + blog.length + subjects.length + exams.length + mcqSets.length;
+const editorialPages = guides.length + blog.length;
 
 const examOrder = [
   'fpsc-computer-operator',
@@ -51,7 +54,7 @@ const popularExams = examOrder
   .slice(0, 6);
 ---
 
-<BaseLayout title="ExamHub.pk - Pakistani Competitive Exam Preparation" description="Prepare for CSS, PMS, PPSC, FPSC, NTS and other Pakistani competitive exams with quality MCQs, guides, and resources.">
+<BaseLayout title="Pakistani Competitive Exam Study Resources" description="Browse independent exam preparation guides, subject hubs, and interactive practice questions for CSS, PMS, FPSC, PPSC, KPPSC, SPSC, and NTS tests.">
   <!-- Hero Section -->
   <section class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white py-20">
     <div class="absolute inset-0 overflow-hidden">
@@ -63,14 +66,14 @@ const popularExams = examOrder
         Master Pakistani <span class="text-gradient">Competitive Exams & Jobs</span>
       </h1>
       <p class="text-xl md:text-2xl text-slate-300 mb-8 max-w-3xl mx-auto">
-        High-quality MCQs, comprehensive guides, and expert resources for CSS, PMS, FPSC, KPPSC, FIA, Lecturers, Medical Officers, Civil Engineers, and more — every question with a worked explanation.
+        Independent study guides, subject hubs, and interactive practice questions for CSS, PMS, FPSC, PPSC, KPPSC, SPSC, and NTS candidates. Each question set includes answers and explanatory notes; the level of detail varies by set.
       </p>
       <div class="flex flex-wrap gap-4 justify-center mb-12">
         <a href="/practice" class="btn btn-primary text-lg inline-flex items-center gap-2">
           <span>⚡ Take Syllabus Mock Tests</span>
         </a>
         <a href="/jobs" class="btn bg-white/10 hover:bg-white/20 text-white text-lg font-semibold px-6 py-3 rounded-lg border border-white/20 transition">
-          Browse Job Posts (BS-16/17)
+          Commission Exam Guides
         </a>
         <a href="/exams" class="btn bg-white/10 hover:bg-white/20 text-white text-lg font-semibold px-6 py-3 rounded-lg border border-white/20 transition">Explore Exams</a>
         <a href="/mcqs" class="btn btn-secondary text-lg">Subject MCQs</a>
@@ -79,12 +82,12 @@ const popularExams = examOrder
       <!-- Stats -->
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
         <div class="bg-white/10 backdrop-blur rounded-lg p-6">
-          <div class="text-4xl font-bold text-teal-300">{totalPages}</div>
-          <div class="text-sm text-slate-300 mt-2">Published Pages</div>
+          <div class="text-4xl font-bold text-teal-300">{editorialPages}</div>
+          <div class="text-sm text-slate-300 mt-2">Guides and articles</div>
         </div>
         <div class="bg-white/10 backdrop-blur rounded-lg p-6">
           <div class="text-4xl font-bold text-teal-300">{totalQuestions}</div>
-          <div class="text-sm text-slate-300 mt-2">MCQs with Explanations</div>
+          <div class="text-sm text-slate-300 mt-2">Practice questions in the library</div>
         </div>
         <div class="bg-white/10 backdrop-blur rounded-lg p-6">
           <div class="text-4xl font-bold text-teal-300">{subjects.length}</div>
@@ -102,7 +105,7 @@ const popularExams = examOrder
   <section class="py-16 bg-slate-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Popular Exams</h2>
-      <p class="text-center text-slate-600 mb-12 max-w-2xl mx-auto">Comprehensive preparation materials for Pakistan's most competitive civil service and professional exams</p>
+      <p class="text-center text-slate-600 mb-12 max-w-2xl mx-auto">Browse preparation materials for selected civil service and professional exams.</p>
       
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         {popularExams.map(exam => (
@@ -154,7 +157,7 @@ const popularExams = examOrder
   <section class="py-16 bg-slate-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Study Guides</h2>
-      <p class="text-center text-slate-600 mb-12 max-w-2xl mx-auto">In-depth guides covering strategies, syllabus breakdown, and expert tips for each major exam</p>
+      <p class="text-center text-slate-600 mb-12 max-w-2xl mx-auto">Study guides covering preparation strategies and selected syllabus topics.</p>
       
       {featuredGuides.length > 0 ? (
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
@@ -173,7 +176,7 @@ const popularExams = examOrder
           ))}
         </div>
       ) : (
-        <p class="text-center text-slate-600 mb-8">Featured guides coming soon...</p>
+        <p class="text-center text-slate-600 mb-8">Study guides are being fact-checked and source-reviewed before promotion. Explore subject hubs and practice questions in the meantime.</p>
       )}
 
       <div class="text-center">
@@ -185,8 +188,8 @@ const popularExams = examOrder
   <!-- Latest Blog Posts -->
   <section class="py-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Latest Updates</h2>
-      <p class="text-center text-slate-600 mb-12 max-w-2xl mx-auto">Stay informed with exam news, strategy updates, and trending topics</p>
+      <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Exam Preparation Articles</h2>
+      <p class="text-center text-slate-600 mb-12 max-w-2xl mx-auto">Browse study advice and exam-related articles. Check primary sources for current rules and announcements.</p>
       
       {latestBlog.length > 0 ? (
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
@@ -202,7 +205,7 @@ const popularExams = examOrder
           ))}
         </div>
       ) : (
-        <p class="text-center text-slate-600 mb-8">Latest posts coming soon...</p>
+        <p class="text-center text-slate-600 mb-8">Articles are being fact-checked and source-reviewed. Existing posts remain available in the archive.</p>
       )}
 
       <div class="text-center">
@@ -223,7 +226,7 @@ const popularExams = examOrder
             Prepare On The Go with the <span class="text-teal-400">ExamHub App</span>
           </h2>
           <p class="text-lg text-slate-300 mb-6 leading-relaxed">
-            Take over 11,000+ solved MCQs, timed mock tests, and subject past papers wherever you are. Bookmark tricky questions, track your score percentages, and practice offline.
+            Find practice questions by subject, take timed mock tests, and bookmark items to revisit. Check the Play Store listing for current app features and availability.
           </p>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8 text-sm">
             <div class="flex items-center gap-2 text-slate-200">
@@ -269,19 +272,15 @@ const popularExams = examOrder
               E
             </div>
             <h3 class="text-xl font-bold text-white mb-1">ExamHub: MCQs & Quizzes</h3>
-            <p class="text-xs text-teal-400 font-medium mb-4">Official Competitive Exam Prep App</p>
-            <div class="grid grid-cols-3 gap-2 bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 text-xs mb-6">
+            <p class="text-xs text-teal-400 font-medium mb-4">Independent exam preparation resource</p>
+            <div class="grid grid-cols-2 gap-2 bg-slate-800/80 p-3 rounded-xl border border-slate-700/60 text-xs mb-6">
               <div>
-                <div class="font-bold text-white">11,000+</div>
-                <div class="text-slate-400 text-[11px]">MCQs</div>
+                <div class="font-bold text-white">{totalQuestions.toLocaleString()}+</div>
+                <div class="text-slate-400 text-[11px]">Web questions</div>
               </div>
               <div class="border-x border-slate-700">
-                <div class="font-bold text-teal-300">300+</div>
-                <div class="text-slate-400 text-[11px]">Topics</div>
-              </div>
-              <div>
-                <div class="font-bold text-white">4.8 ★</div>
-                <div class="text-slate-400 text-[11px]">Rating</div>
+                <div class="font-bold text-teal-300">{totalTopics.toLocaleString()}</div>
+                <div class="text-slate-400 text-[11px]">Question sets</div>
               </div>
             </div>
             <a
@@ -303,7 +302,7 @@ const popularExams = examOrder
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Excel?</h2>
       <p class="text-lg text-teal-100 mb-8 max-w-2xl mx-auto">
-        Join thousands of students using ExamHub.pk to prepare for competitive exams. Start with free practice today.
+        Start with a subject hub, review a preparation guide, or try a practice set.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <a href="/mcqs" class="btn bg-white text-teal-600 hover:bg-slate-100 font-semibold">Start Practicing</a>
@@ -328,45 +327,4 @@ const popularExams = examOrder
     }
   </script>
 
-  <!-- FAQPage Schema for Search Engines & LLMs -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is ExamHub.pk?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ExamHub.pk is Pakistan's premier competitive examination preparation platform offering 78,000+ verified MCQs with worked academic explanations, past papers, official syllabus blueprints, and timed mock tests for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, and NTS."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which Pakistani competitive exams are covered on ExamHub?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ExamHub provides comprehensive preparation modules for Federal Public Service Commission (FPSC), Punjab Public Service Commission (PPSC), Khyber Pakhtunkhwa Public Service Commission (KPPSC), Sindh Public Service Commission (SPSC), Central Superior Services (CSS MPT & Written), Provincial Management Services (PMS), National Testing Service (NTS), and departmental screenings (FIA, Lecturers, Police, Engineering, and Medical Officers)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are the MCQs and answers verified?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, every question is vetted by the ExamHub Academic Editorial Board against official commission answer keys, standard textbooks, and past papers. Each MCQ includes distractor analysis, key conceptual anchors, and examiner advisories to explain why the correct choice is valid."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I take timed mock tests according to official commission syllabi?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, the ExamHub Syllabus Mock Test engine at https://examhub.pk/practice lets candidates take timed tests conforming strictly to the official mark distribution, time limits, and section weightings of FPSC and provincial commissions."
-          }
-        }
-      ]
-    }
-  </script>
 </BaseLayout>

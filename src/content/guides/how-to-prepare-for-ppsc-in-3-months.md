@@ -1,8 +1,7 @@
 ---
 title: "How to Prepare for PPSC One-Paper MCQs in 3 Months: Complete Roadmap"
 description: "A pragmatic, high-yield 90-day blueprint to master the 100-mark PPSC General Recruitment examination. Covers past paper analysis, subject division, and avoiding negative marking."
-author: "Zubair Rafiq (PPSC Merit Topper & Tehsildar)"
-authorRole: "ExamHub Senior Contributor"
+author: "ExamHub.pk"
 publishDate: "2026-02-10"
 updatedDate: "2026-10-10"
 readingTime: "12 min read"
