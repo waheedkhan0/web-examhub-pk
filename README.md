@@ -115,6 +115,21 @@ examhub-pk/
 - **Purpose:** News, updates, tips, strategy articles
 - **Schema:** title, description, author, publishDate, updatedDate, category, tags
 
+## Content Quality Policy
+
+Every published MCQ set must have a substantive, question-specific explanation.
+The editorial gate lives in `src/lib/content-quality.ts`:
+
+- A set is **search-worthy** only if at least 80% of its questions have a real
+  explanation (>= 20 words, no templated boilerplate) and it has >= 5 questions.
+- Sets and articles that fail the gate are kept out of the sitemap, marked
+  `noindex`, and excluded from search, topic listings, and ad serving.
+- Sets whose explanations were templated filler were moved to `content-archive/`
+  (see `content-archive/README.md`) rather than published.
+
+When adding content, run `npm run build` and confirm the set appears in
+`dist/client/sitemap.xml`.
+
 ## SEO Implementation
 
 ### On Every Page

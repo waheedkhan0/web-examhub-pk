@@ -21,6 +21,8 @@ const { Content } = await subject.render();
 // Get MCQs for this subject
 const allMcqs = await getCollection('mcqs');
 const subjectMcqs = allMcqs.filter(mcq => mcq.data.subject === subject.slug);
+const totalSubjects = (await getCollection('subjects')).length;
+const examSlugs = new Set((await getCollection('exams')).map((e) => e.slug));
 
 const totalQuestions = subjectMcqs.reduce((sum, m) => sum + (m.data.questions?.length || 0), 0);
 const declaredSlugs = new Set(subject.data.subtopics.map((st: any) => st.slug));
@@ -276,14 +278,21 @@ const difficultyColors: Record<string, string> = {
               Questions from this discipline frequently appear in test papers for:
             </p>
             <div class="flex flex-wrap gap-2">
-              {subject.data.relatedExams.map((exam: string) => (
-                <a
-                  href={`/exams/${exam.toLowerCase()}`}
-                  class="px-3 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200/70 text-xs font-bold transition-colors"
-                >
-                  {exam}
-                </a>
-              ))}
+              {subject.data.relatedExams.map((exam: string) => {
+                const slug = exam.toLowerCase();
+                return examSlugs.has(slug) ? (
+                  <a
+                    href={`/exams/${slug}`}
+                    class="px-3 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200/70 text-xs font-bold transition-colors"
+                  >
+                    {exam}
+                  </a>
+                ) : (
+                  <span class="px-3 py-1.5 rounded-lg bg-slate-50 text-slate-600 border border-slate-200 text-xs font-semibold">
+                    {exam}
+                  </span>
+                );
+              })}
             </div>
           </div>
         )}
@@ -336,7 +345,7 @@ const difficultyColors: Record<string, string> = {
             href="/subjects"
             class="inline-flex items-center justify-between w-full px-3.5 py-2.5 rounded-xl border border-slate-200 hover:border-teal-400 text-slate-700 text-xs font-semibold hover:bg-slate-50 transition"
           >
-            <span>Browse All 43 Subjects</span>
+            <span>Browse All {totalSubjects} Subjects</span>
             <span>→</span>
           </a>
         </div>

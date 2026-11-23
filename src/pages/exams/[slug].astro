@@ -44,6 +44,13 @@ const officialCommissionUrl = commission === 'FPSC'
           ? 'https://www.bpsc.gob.pk/'
           : undefined;
 const blueprint = getExamBlueprint(exam.slug);
+// Only surface past-paper links whose question set actually exists, so we never
+// link to a topic that has been archived or is otherwise unpublished.
+const allMcqs = await getCollection('mcqs');
+const existingTopicKeys = new Set(allMcqs.map((m) => `${m.data.subject}/${m.data.topic}`));
+const pastPapers = blueprint
+  ? blueprint.pastPapers.filter((p) => existingTopicKeys.has(`${p.subjectSlug}/${p.topicSlug}`))
+  : [];
 const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
 ---
 
@@ -122,12 +129,12 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
             <span>⚡ Start Practice Mock Test</span>
           </a>
         )}
-        {blueprint && blueprint.pastPapers && blueprint.pastPapers.length > 0 && (
+        {pastPapers.length > 0 && (
           <a
             href="#past-papers-section"
             class="px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm transition inline-flex items-center gap-2 border border-white/20"
           >
-          <span>📚 Past Paper Practice ({blueprint.pastPapers.length})</span>
+          <span>📚 Past Paper Practice ({pastPapers.length})</span>
           </a>
         )}
         <a
@@ -155,7 +162,7 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
     )}
 
     <!-- 2. SOLVED PAST PAPERS SECTION -->
-    {blueprint && blueprint.pastPapers && blueprint.pastPapers.length > 0 && (
+    {pastPapers.length > 0 && (
       <section id="past-papers-section" class="scroll-mt-20">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-200">
           <div>
@@ -170,12 +177,12 @@ const canonicalUrl = `https://examhub.pk/exams/${exam.slug}`;
             </p>
           </div>
           <span class="text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 self-start sm:self-auto">
-              {blueprint.pastPapers.length} Past Paper Practice Sets
+              {pastPapers.length} Past Paper Practice Sets
           </span>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {blueprint.pastPapers.map((paper) => (
+          {pastPapers.map((paper) => (
             <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs hover:border-teal-500 hover:shadow-md transition-all flex flex-col justify-between group">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-3">

@@ -1,6 +1,6 @@
 import type { CollectionEntry } from 'astro:content';
 
-const MIN_QUESTIONS_FOR_SEARCH = 10;
+const MIN_QUESTIONS_FOR_SEARCH = 5;
 const MIN_EXPLANATION_WORDS = 20;
 const MIN_EXPLANATION_SHARE = 0.8;
 
