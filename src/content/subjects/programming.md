@@ -927,15 +927,22 @@ subtopics:
     slug: working-with-dates-and-times-in-ruby-part-2
     questionCount: 4
 ---
+## Programming in the Competitive Examinations
 
-## Programming & Software Development: Exam Syllabus & Strategy
+Programming and computer science form a core part of the technical and IT recruitment tests, and appear in the general knowledge of many papers. They are tested across the major languages and the underlying concepts of how software works — so the subject rewards a solid grasp of fundamentals more than memorising one particular language.
 
-Welcome to the **Programming & Software Development** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including FPSC, PPSC, NTS, NITB, PTS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Programming Fundamentals:** variables, data types, control structures, functions, and the building blocks common to all languages.
+- **Object-Oriented Programming:** classes, objects, inheritance, polymorphism, and encapsulation.
+- **The Major Languages:** the fundamentals of C, C++, C#, Java, Python, Ruby, PHP, and R, each tested on its core constructs.
+- **Data Structures & Algorithms:** arrays, stacks, queues, trees, and the design of efficient algorithms.
+- **Databases & Web:** database design and SQL, and the fundamentals of web programming and scripting.
+- **Programming Practice & Debugging:** writing correct code, debugging, and best practices.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Basic syntax and control structures, the principles of object-oriented programming, and simple output-prediction questions on code snippets are the most commonly asked.
+
+## Preparation Approach
+Build the fundamentals (data types, control flow, functions) firmly, then learn object-oriented programming as the organising idea. Practise the code-output and syntax questions, which dominate the papers.

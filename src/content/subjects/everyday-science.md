@@ -141,14 +141,21 @@ subtopics:
     slug: general-science-past-papers-part-8
     questionCount: 14
 ---
+## Everyday Science in General Knowledge Papers
 
-## Everyday Science: Demystifying the Natural World
+Everyday Science is a staple of the general knowledge section for the provincial and federal commissions and the CSS MPT. It is the science of the body and the natural world as it applies to daily life, and it is one of the most reliable scoring subjects for a candidate who studies it systematically.
 
-Everyday Science bridges fundamental school science and contemporary scientific phenomena affecting public life. Candidates are tested on their conceptual understanding of biological mechanisms, physical laws, and environmental dynamics.
+## Core Areas Covered
 
-### Essential Topic Coverage
+- **Human Physiology & Anatomy:** the body systems (digestive, circulatory, respiratory, nervous, excretory, skeletal, and endocrine) and how they work.
+- **Human Health & Disease:** common diseases, their causes, and their prevention; the immune system; and vitamins and nutrition.
+- **Physics in Daily Life:** light, sound, electricity, and the properties of matter as they appear in everyday devices.
+- **Chemistry in Daily Life:** common compounds, elements, and the chemistry of food, cleaning, and the body.
+- **General Natural Science:** the environment, the Earth, and basic physical phenomena.
 
-- **Human Anatomy & Medical Sciences:** Circulatory system, blood group typing (ABO and Rh systems), endocrinology, vitamin deficiencies (scurvy, rickets, beriberi), vaccines, and infectious pathogens (viruses, bacteria, fungi).
-- **Physical Sciences & Astronomy:** Solar system mechanics, planetary atmospheres, electromagnetic spectrum, Doppler effect, radioactivity, and renewable energy technologies.
-- **Environmental Sciences:** Atmosphere layers (Troposphere, Stratosphere, Mesosphere, Thermosphere), ozone layer depletion, greenhouse gas emissions, and global climate agreements.
+## High-Frequency Themes
 
+Vitamins and their deficiency diseases, the body systems and their functions, and basic physics and chemistry facts are the most repeated.
+
+## Preparation Approach
+Study the body systems one by one (structure, function, common disorders), then layer the applied physics and chemistry. Use short daily timed sets so the large number of facts stays fresh rather than overloaded.

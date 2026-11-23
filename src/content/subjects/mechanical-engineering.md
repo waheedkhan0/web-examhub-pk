@@ -120,15 +120,23 @@ subtopics:
     slug: workshop-technology-part-2
     questionCount: 40
 ---
+## Mechanical Engineering in Technical Examinations
 
-## Mechanical Engineering: Exam Syllabus & Strategy
+Mechanical engineering is one of the most widely tested technical subjects, appearing in engineering recruitment and general technical papers. It is a broad discipline that applies physics to machines, energy, and materials — so questions test both calculation ability and conceptual understanding of how things work.
 
-Welcome to the **Mechanical Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PAEC, NESCOM, PPSC, FPSC, WAPDA.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Engineering Mechanics:** statics and dynamics, forces, equilibrium, and friction.
+- **Thermodynamics:** the laws of thermodynamics, heat engines, and energy conversion.
+- **Fluid Mechanics & Hydraulics:** fluid properties, flow, and the behaviour of fluids at rest and in motion.
+- **Machine Design & Kinematics:** gears, levers, linkages, and the analysis of machine elements.
+- **Strength of Materials:** stress, strain, and failure.
+- **Manufacturing & Materials:** metals, heat treatment, and manufacturing processes.
+- **Applied Thermodynamics & Engines:** internal combustion engines and related power systems.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+The laws of thermodynamics, basic mechanics and equilibrium, and fundamental fluid and machine concepts are the most frequently asked.
+
+## Preparation Approach
+Build on mechanics and thermodynamics first — much of the subject reduces to applying their principles. Then practice the calculation and concept questions topic by topic.

@@ -9,6 +9,7 @@ category: "Strategy Guides"
 targetExams: ["CSS","PMS","PPSC","FPSC"]
 tags: ["Time Management","Study Schedule","Exam Hall Strategy","CSS Preparation","Productivity"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## The Triple Horizon of Exam Time Management
@@ -106,3 +107,16 @@ Standard 180-Minute Descriptive Pacing:
 ### The Golden Metric of Time Tracking
 
 Invest in a simple, silent analog wristwatch. Digital smartwatches are strictly prohibited in all FPSC and PPSC examination halls. Practice every single past paper at home with your analog watch beside you to develop an internal biological clock for pacing.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

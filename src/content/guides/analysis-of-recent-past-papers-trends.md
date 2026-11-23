@@ -9,6 +9,7 @@ category: "Exam Trends"
 targetExams: ["PPSC","FPSC","PMS","CSS"]
 tags: ["Past Papers","PPSC Trends","FPSC Analysis","Syllabus Changes","Competitive Exams"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## The Paradigm Shift in Pakistani Competitive Testing (2020–2026)
@@ -104,3 +105,16 @@ Geography & World GK     8 Marks     6 Marks    ↓ Consolidated
 2. **Prioritize Computer & Mental Math Daily:** Because these two sections now account for up to 25% of total marks, practice 20 math word problems and 15 IT shortcut drills daily on ExamHub.
 3. **Study with an Atlas:** Physical geography questions (straits, river tributaries, international boundaries) are best internalized visually through map study rather than rote list memorization.
 4. **Use ExamHub's Interactive Verification Engine:** Always review the **Detailed Academic Explanation** beneath every practice MCQ on ExamHub to ensure you understand why distractor options are incorrect.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

@@ -114,15 +114,23 @@ subtopics:
     slug: values-and-ethics-in-management-part-2
     questionCount: 38
 ---
+## Management in Administrative and Business Exams
 
-## Management Sciences: Exam Syllabus & Strategy
+Management is tested in administrative, commercial, and general recruitment, and underpins general knowledge questions on organisations. It blends classical management theory with the practical functions of planning, organising, leading, and controlling.
 
-Welcome to the **Management Sciences** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS, FPSC, PPSC, NTS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Evolution of Management Thought:** the classical (Taylor, Fayol, Weber), behavioural, and modern (systems, contingency) schools of thought.
+- **The Management Functions:** planning, organising, staffing, directing/leading, and controlling, and how they interact.
+- **Organisational Behaviour:** motivation (Maslow, Herzberg, McClelland), leadership styles, and group dynamics.
+- **Organisation Design & Structure:** span of control, centralisation and decentralisation, and organisational cultures.
+- **Decision Making & Problem Solving:** structured and unstructured problems, and decision-making models.
+- **Human Resource Management:** recruitment, selection, training, performance appraisal, and compensation.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Match the management theorists to their principles (Taylor and scientific management, Fayol's principles, Weber's bureaucracy), and know the classic functions and motivation theories.
+
+## Preparation Approach
+
+Learn the evolution of thought as a story, then drill the functions and theories with practice sets that test definitions, principles, and applications.

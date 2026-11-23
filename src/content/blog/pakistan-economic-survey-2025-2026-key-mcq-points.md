@@ -6,6 +6,7 @@ publishDate: "2026-09-28"
 updatedDate: "2026-10-28"
 tags: ["Economic Survey","Pakistan Economy","CSS Pakistan Affairs","Current Affairs","PPSC GK","FPSC"]
 category: "Study Summaries"
+editoriallyReviewed: true
 ---
 
 ## Why the Pakistan Economic Survey is Crucial for Competitive Exams
@@ -114,3 +115,14 @@ In FPSC and PPSC screening exams:
 * **Most Tested Fact:** Livestock's percentage within agriculture (**60.84%**).
 * **Most Tested Crop:** Leading agricultural contributor to export rebound (**Rice & Cotton**).
 * **Most Tested Macro Ratio:** Current Account Deficit reduction and Tax-to-GDP benchmark (**~10%**).
+
+---
+
+### Verify Against Official Sources
+
+Confirm the current version of these details on the relevant official site:
+
+- [Pakistan Economic Survey (official, Government of Pakistan)](https://www.survey.gov.pk/)
+- [State Bank of Pakistan (macro data)](https://www.sbp.org.pk/)
+
+Exam schedules, eligibility, and syllabi change, and ExamHub.pk is independent of the examining bodies.

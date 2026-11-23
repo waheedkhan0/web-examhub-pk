@@ -9,6 +9,7 @@ category: "Subject Roadmaps"
 targetExams: ["CSS","PMS","PPSC","FPSC","NTS"]
 tags: ["Pakistan Geography","Mountain Passes","Borders of Pakistan","Rivers & Dams","Indus Waters Treaty"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## Why Geography is the Foundation of Pakistan Studies
@@ -113,3 +114,17 @@ Do not attempt to memorize geography purely from text. Download a blank outline 
 1. Draw the courses of the 5 rivers and label the barrage locations.
 2. Mark the 8 mountain passes in red ink along the northern and western frontiers.
 3. Test yourself on ExamHub’s [Pakistan Studies Geography MCQs](/practice) to reinforce your spatial recall before test day.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+  - [National Testing Service (NTS)](https://www.nts.org.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

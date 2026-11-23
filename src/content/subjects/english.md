@@ -187,14 +187,22 @@ subtopics:
     slug: english-past-papers-part-6
     questionCount: 37
 ---
+## English in the Competitive Examinations
 
-## English: The Decisive Elimination Filter in Competitive Exams
+English is compulsory in the CSS and a fixed part of general knowledge and language papers for nearly every commission. It tests the practical command of the language — grammar, vocabulary, and comprehension — and is one of the most consistent, bankable scoring areas for a disciplined candidate.
 
-Examiner statistics reveal that the English papers—specifically English Essay and English Précis & Composition in CSS/PMS, along with the 20-mark grammar section in FPSC/PPSC—account for the majority of unsuccessful attempts. 
+## Core Areas Covered
 
-### Core Grammatical Disciplines Tested
+- **Grammar:** parts of speech, sentence structure, the major error types (agreement, tense, articles, prepositions), and the conversion of sentence forms.
+- **Vocabulary:** synonyms, antonyms, idioms and phrases, and word meaning in context.
+- **Comprehension:** reading a passage and answering inference and detail questions.
+- **Précis & Summary Writing:** condensing a passage while preserving meaning (a CSS speciality).
+- **Essay Writing:** structure, argument, and style in essay composition.
+- **English Language & Literature:** language usage and, in CSS, elements of literature.
 
-- **Appropriate Prepositions:** Fixed prepositions governed by verbs, adjectives, and nouns (e.g., 'abstain from', 'comply with', 'congruent with', 'bereft of').
-- **Subject-Verb Agreement & Syntax:** Subjunctive moods, inverted conditional sentences, split infinitives, dangling modifiers, and parallel structure.
-- **High-Yield Competitive Vocabulary:** GRE/GAT word roots, contextual antonyms, nuanced connotations, and homophones.
+## High-Frequency Themes
 
+Prepositions and article usage, sentence correction, and synonyms/antonyms are the single most repeated question types in screening papers.
+
+## Preparation Approach
+Build grammar accuracy daily with short error-correction and preposition drills, grow vocabulary in context rather than as isolated lists, and practise précis and essay on a timed basis. The explanations on each practice set are where the real learning happens — read why each wrong option is wrong.

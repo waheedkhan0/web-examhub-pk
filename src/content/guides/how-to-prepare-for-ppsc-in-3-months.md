@@ -9,6 +9,7 @@ category: "PPSC Strategy"
 targetExams: ["PPSC","PMS","FPSC"]
 tags: ["PPSC","One Paper MCQs","Tehsildar","Negative Marking","90 Days Study Plan"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## Why Most Aspirants Fail PPSC One-Paper Tests
@@ -58,3 +59,14 @@ This month builds the edge over average candidates:
 
 Never just re-read books. Use active recall. Create handwritten two-column notes or flashcards where the question is on one side and the factual answer on the other. Test yourself repeatedly until recall is instantaneous.
 
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

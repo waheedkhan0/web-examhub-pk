@@ -9,6 +9,7 @@ category: "Subject Roadmaps"
 targetExams: ["CSS","PMS","PPSC","FPSC","NTS"]
 tags: ["Pakistan Studies","Pakistan Affairs","1973 Constitution","Freedom Movement","18th Amendment"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## The Core Pillar of Pakistani Competitive Testing
@@ -114,3 +115,17 @@ Enacted on **August 14, 1973**, the current Constitution of Pakistan represents 
 * **Always Memorize Associated Article Numbers:** When writing descriptive answers on federalism, do not simply say *"the provinces have rights"*. Cite **Article 153 (Council of Common Interests)**, **Article 160 (National Finance Commission)**, and **Article 140A (Local Government devolution)**.
 * **Understand the Counter-Argument:** In descriptive CSS and PMS papers, avoid one-dimensional historical narratives. Acknowledge competing historiographical perspectives to demonstrate mature academic analysis.
 * **Practice on ExamHub:** Solidify your chronological mastery by practicing our curated [Pakistan Studies MCQs with Detailed Explanations](/practice).
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+  - [National Testing Service (NTS)](https://www.nts.org.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

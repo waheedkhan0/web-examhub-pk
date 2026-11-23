@@ -9,6 +9,7 @@ category: "CSS Guidelines"
 targetExams: ["CSS","PMS"]
 tags: ["CSS 2026","FPSC","Compulsory Papers","Study Schedule","Optional Selection"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## Introduction: The Reality of CSS 2026
@@ -98,3 +99,13 @@ Consistency over ten months outperforms last-minute cramming:
 
 The difference between successful allocations and unplaced candidates is written test endurance. During the final two months preceding the examination, write at least two complete 12-subject mock examination cycles under timed, examination-hall conditions. This builds physical stamina, refines handwriting pace, and completely eliminates exam anxiety.
 
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

@@ -131,15 +131,24 @@ subtopics:
     slug: rock-mechanics-and-roof-supporting-part-2
     questionCount: 16
 ---
+## Mining Engineering in Technical Recruitments
 
-## Mining Engineering: Exam Syllabus & Strategy
+Mining engineering is tested in mining, mineral-resources, and general engineering recruitment. It covers the entire chain from locating an orebody to extracting, processing, and safely handling the mined material, with a strong emphasis on safety and environmental responsibility.
 
-Welcome to the **Mining Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PPSC Mines, KPPSC, FPSC, BPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Introduction & Geology for Mining:** rock and mineral identification, ore geology, and exploration methods.
+- **Surface (Open-Pit) Mining:** open-pit methods, benches and slopes, and surface equipment.
+- **Underground Mining:** room-and-pillar, longwall, and other underground methods, plus ground support.
+- **Rock Mechanics & Ground Control:** rock mass classification and the prevention of falls of ground.
+- **Ventilation & Safety:** underground ventilation, mine safety, and the control of hazards.
+- **Processing of Ores:** crushing, grinding, and the separation of valuable minerals from waste.
+- **Environmental & Reclamation Aspects:** mine reclamation and environmental impact.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Distinguishing surface from underground methods, rock mechanics and ground control, and mine safety and ventilation are the recurring areas.
+
+## Preparation Approach
+
+Build a mental map from exploration to extraction to processing, and give special weight to safety — it is both heavily tested and the practical core of the discipline.

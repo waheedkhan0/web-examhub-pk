@@ -125,15 +125,24 @@ subtopics:
     slug: status-and-role-part-2
     questionCount: 10
 ---
+## Sociology in the Competitive Exam Landscape
 
-## Sociology: Exam Syllabus & Strategy
+Sociology is a popular optional subject in CSS and appears across general knowledge and political science papers. It asks candidates to describe and explain social structures, institutions, and change, and to evaluate competing sociological theories — so analytical clarity matters as much as factual recall.
 
-Welcome to the **Sociology** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS, PPSC, KPPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Basic Concepts:** culture, society, socialisation, deviance, status and role, and social stratification.
+- **Sociological Theory:** the classical foundations (Comte, Durkheim, Marx, Weber) and the major paradigms — functionalism, conflict theory, and symbolic interactionism.
+- **Social Institutions:** the family, marriage and kinship, religion, education, and the economy as institutions that shape behaviour.
+- **Social Structure & Groups:** social classes, caste and tribe, social groups, and social control.
+- **Population & Demography:** demographic transition, population growth, and migration.
+- **Urbanisation & Social Change:** rural-urban transformation, industrialisation, and the sociology of science and technology.
+- **Culture & Society:** values, norms, material and non-material culture, and cultural change.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Yield Themes
+
+Match theorists to their central concepts (Durkheim and social facts, Marx and class, Weber and authority), distinguish the three major paradigms, and know the key terms in kinship and stratification.
+
+## Preparation Approach
+
+Organise the subject around the three paradigms, then slot each institution and concept into the view each takes of it. Practice the comparative and theory-matching questions.

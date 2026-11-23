@@ -135,15 +135,22 @@ subtopics:
     slug: wireless-communication-part-2
     questionCount: 40
 ---
+## Electronics Engineering in Technical Tests
 
-## Electronics & Communications Engineering: Exam Syllabus & Strategy
+Electronics engineering is tested in engineering and technical recruitment. It focuses on the design and analysis of electronic circuits and systems, from discrete devices up to digital and communication circuits.
 
-Welcome to the **Electronics & Communications Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including FPSC, PPSC, PTA, PAEC, NTS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Electronic Devices:** the working of diodes, transistors, and related semiconductor devices.
+- **Analog Electronics:** amplifiers and basic analog circuits.
+- **Digital Electronics:** logic gates, Boolean algebra, and combinational and sequential circuits.
+- **Communication Systems:** the fundamentals of signal transmission.
+- **Electrical & Electronic Circuits:** circuit analysis across the field.
+- **Measurements & Instrumentation:** electronic measuring instruments.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Logic gates and Boolean algebra, the behaviour of diodes and transistors, and basic digital circuits are the most repeated areas.
+
+## Preparation Approach
+Start with the physical behaviour of the key devices (diode, transistor), then move to digital logic. Practise the circuit-analysis and the digital-logic questions, which dominate the papers.

@@ -9,6 +9,7 @@ category: "Provincial Portals"
 targetExams: ["PMS","PPSC"]
 tags: ["Punjab PMS","PPSC Syllabus","PMS Optionals","Subject Selection","Civil Services"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## What is the Punjab Provincial Management Service (PMS)?
@@ -117,3 +118,14 @@ Selecting the right optional combination is crucial for attaining competitive in
 3. **Opt for Punjabi if Eligible:** If you have even basic familiarity with spoken Punjabi, learning the Shahmukhi script and poetic traditions yields an unparalleled scoring advantage.
 4. **Learn the Art of Argumentation:** In descriptive papers, examiners penalize generic narrative summaries. Organize answers with numbered headings, analytical sub-headings, flowcharts, statistical citations, and clear concluding paragraphs.
 5. **Practice Timed Mock Tests:** Take full-length 3-hour mock tests for essay and precis writing to master your physical exam pacing.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

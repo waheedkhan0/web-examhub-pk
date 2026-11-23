@@ -9,6 +9,7 @@ category: "Strategy Guides"
 targetExams: ["CSS","PMS","PPSC","FPSC","NTS"]
 tags: ["Current Affairs","International Relations","FPSC MCQs","PPSC Current Affairs","Newspaper Reading"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## Why Current Affairs Stumbles Most Aspirants
@@ -87,3 +88,17 @@ Do not keep loose sheets of paper. Set up a digital notebook (e.g., Notion or On
    * *Avoid recording political speculation or opinionated television talk-show commentary.*
 3. **Monthly Consolidation:** At the end of every month, condense your daily notes into a **4-page Monthly Summary Sheet**.
 4. **Active Recall on ExamHub:** Every Sunday, practice ExamHub’s [Current Affairs MCQ Modules](/practice) to test your recall of recent developments against examiner distractor formats.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+  - [National Testing Service (NTS)](https://www.nts.org.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

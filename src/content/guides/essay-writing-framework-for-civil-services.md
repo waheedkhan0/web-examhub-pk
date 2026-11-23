@@ -9,6 +9,7 @@ category: "Writing Frameworks"
 targetExams: ["CSS","PMS"]
 tags: ["CSS Essay","Essay Outline","Thesis Statement","Academic Writing","Civil Services"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## The Ultimate Eliminator in Civil Service Examinations
@@ -114,3 +115,14 @@ Every body paragraph in your essay must follow the **P-E-E-L Framework (Point, E
 * **Memorized Academy Templates:** Examiners read hundreds of identical scripts beginning with the exact same cliché quotes (*"According to Nelson Mandela..."*). Write in an authentic, natural voice that demonstrates your own thinking.
 * **Grammatical Inaccuracies in the First 3 Pages:** If the first three pages contain basic subject-verb agreement errors, comma splices, or dangling modifiers, the examiner forms an immediate negative impression that is difficult to reverse.
 * **Unbalanced Pacing:** Writing 8 pages on the causes of a problem and only half a page on solutions. A balanced competitive essay allocates roughly **40% to causes and dimensions, 20% to counter-analysis, and 40% to pragmatic policy solutions and synthesis**.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

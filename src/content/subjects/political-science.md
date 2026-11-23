@@ -60,15 +60,22 @@ subtopics:
     slug: security-in-the-contemporary-world-part-2
     questionCount: 27
 ---
+## Political Science in CSS and General Recruitment
 
-## Political Science & International Relations: Exam Syllabus & Strategy
+Political science is a popular optional subject in the CSS and appears in general knowledge and administrative papers. It tests the theory and practice of the state, government, and political behaviour — blending concepts with the institutions of real-world politics.
 
-Welcome to the **Political Science & International Relations** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS, FPSC, PPSC, KPPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Political Theory:** the state, sovereignty, power, authority, liberty, equality, and justice.
+- **Political Thought:** the major thinkers (Hobbes, Locke, Rousseau, Marx, Mill, and the Islamic political philosophers) and their contrasting views.
+- **Comparative Politics:** the comparison of major political systems.
+- **International Relations:** sovereignty, diplomacy, alliances, and the theory of international relations.
+- **Pakistan's Political System:** the constitutional framework, federalism, and the institutions of the Pakistani state.
+- **Public Administration & Political Behaviour:** bureaucracy, elections, and the behaviour of political actors.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Key thinkers and their concepts (sovereignty, the social contract, liberty), the comparison of political systems, and the fundamentals of international relations are the most repeated.
+
+## Preparation Approach
+Learn each major thinker alongside the thinkers they argued with, then study Pakistan's own political system as the applied case. Practise the concept and comparative questions.

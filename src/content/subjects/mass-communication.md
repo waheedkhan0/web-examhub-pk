@@ -83,15 +83,22 @@ subtopics:
     slug: writing-and-printing-technology-part-2
     questionCount: 36
 ---
+## Mass Communication in the Competitive Examinations
 
-## Mass Communication & Journalism: Exam Syllabus & Strategy
+Mass Communication appears as an optional subject in the CSS and in media-focused recruitment. It covers the theory, history, and practice of the media — how messages are produced, distributed, and received — and it blends media theory with the practical and legal framework of journalism.
 
-Welcome to the **Mass Communication & Journalism** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS, PPSC, FPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Introduction to Communication:** the communication process, models, and the roles of sender, message, channel, and audience.
+- **Theories of Mass Communication:** the major media theories, including the hypodermic needle, agenda-setting, and uses-and-gratifications.
+- **Media & Society:** the effects of media on individuals and society, and the sociology of the media.
+- **Journalism & Reporting:** the principles of reporting, editing, and news values.
+- **Media Law & Ethics:** the legal framework governing the press, and the ethics of reporting.
+- **Electronic & New Media:** broadcasting, advertising, and the digital transformation of media.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+The major media theories and effects models, the communication process, and the basics of media law and ethics are the most repeated.
+
+## Preparation Approach
+Learn each media theory together with its main critic, then study the practical and legal dimensions of journalism. Practise the theory and the applied-media questions.

@@ -6,6 +6,7 @@ publishDate: "2026-09-12"
 updatedDate: "2026-10-28"
 tags: ["PPSC","Tehsildar","Land Revenue Act","Revenue Department","Past Papers","Punjab Jobs"]
 category: "Provincial Jobs"
+editoriallyReviewed: true
 ---
 
 ## The Administrative Role of Tehsildar & Naib Tehsildar
@@ -103,3 +104,14 @@ Candidates must also master key principles of the **Punjab Tenancy Act (XVI of 1
 1. **Bare Act Reading:** Download the original PDF text of *The Punjab Land Revenue Act 1967* as amended up to date. Read Sections 1 through 184 at least three times, making one-line summaries of powers and limitations.
 2. **Computerized Land Records (PLRA):** Familiarize yourself with the workflow of the *Punjab Land Records Authority (PLRA)*, including *Fard issuance*, biometric verification, and digital mutations through Arazi Record Centers (ARCs).
 3. **Practice on ExamHub:** Test your mastery on ExamHub's dedicated [PPSC Tehsildar & Revenue Laws MCQ Modules](/practice). Focus on time management to ensure you complete all 100 questions well within the 90-minute limit.
+
+---
+
+### Verify Against Official Sources
+
+Confirm the current version of these details on the relevant official site:
+
+- [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+- [PPSC revenue / tehsildar advertisements](https://www.ppsc.gop.pk/en/advertisements)
+
+Exam schedules, eligibility, and syllabi change, and ExamHub.pk is independent of the examining bodies.

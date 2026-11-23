@@ -9,6 +9,7 @@ category: "Subject Roadmaps"
 targetExams: ["CSS","PMS","PPSC","FPSC","NTS"]
 tags: ["Islamic Studies","Seerat-un-Nabi","Quranic Compilation","Khilafat-e-Rashida","Pillars of Islam"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## The Academic Scope of Islamic Studies in Competitive Exams
@@ -95,3 +96,17 @@ Candidates must understand the hierarchy of Islamic jurisprudence:
 * **Cite Authoritative Surah & Hadith References:** In descriptive papers, every major argument regarding human rights, economic justice, or women's rights should be supported by an authentic Quranic verse reference or verified Hadith citation.
 * **Draw Institutional Parallels:** When answering questions on the Khilafat-e-Rashida, connect historical governance practices with modern constitutional principles (rule of law, welfare state, separation of powers).
 * **Practice on ExamHub:** Solidify your factual dates and names through ExamHub's [Islamic Studies Practice Modules](/practice).
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+  - [National Testing Service (NTS)](https://www.nts.org.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

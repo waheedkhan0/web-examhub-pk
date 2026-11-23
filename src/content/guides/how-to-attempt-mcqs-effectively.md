@@ -9,6 +9,7 @@ category: "Strategy Guides"
 targetExams: ["PPSC","FPSC","NTS","CSS","PMS"]
 tags: ["MCQ Strategy","Elimination Technique","Exam Hall Psychology","Negative Marking","OMR Sheets"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## Why Subject Knowledge Alone is Insufficient

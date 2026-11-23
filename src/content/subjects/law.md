@@ -141,15 +141,22 @@ subtopics:
     slug: fia-act-and-past-papers-part-1
     questionCount: 25
 ---
+## Law in the Competitive Examinations
 
-## Law & Jurisprudence: Exam Syllabus & Strategy
+Law appears as a compulsory paper in the CSS and as a component of general knowledge and many administrative recruitment tests. It tests the fundamentals of the legal system, the Constitution, and the main bodies of law — and rewards precise understanding of rights, duties, and procedures.
 
-Welcome to the **Law & Jurisprudence** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including Civil Judge, ADPP, FPSC, PPSC, CSS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **The Constitution of Pakistan:** the fundamental rights, the distribution of legislative power, and the key constitutional bodies and articles.
+- **Constitutional & Administrative Law:** the structure of government and the limits on its power.
+- **Criminal Law:** the essentials of the law relating to offences and procedure.
+- **Civil Law:** contracts, torts, and the basics of civil procedure.
+- **Islamic Jurisprudence (Sharia):** the sources and principles of Islamic law as it relates to the state.
+- **Jurisprudence (Legal Theory):** the nature of law, and the major schools of legal thought.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Fundamental rights and the key constitutional articles, the division of power, and the basic principles of criminal and civil law are the most repeated.
+
+## Preparation Approach
+Anchor on the Constitution — the fundamental rights and the distribution of legislative power come up constantly. Then learn the principles of each branch of law, using practice questions to test the precise wording of rights and procedures.

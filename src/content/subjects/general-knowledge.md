@@ -276,14 +276,22 @@ subtopics:
     slug: ministry-of-interior-past-papers-part-1
     questionCount: 10
 ---
+## General Knowledge: The Foundation of Every Screening Paper
 
-## General Knowledge: Breadth, Fact Verification, and Retention
+General Knowledge is the most universally tested part of Pakistani competitive exams. It is the catch-all subject that every commission draws on for its screening paper, and it is the area where consistent, broad revision pays off most directly.
 
-General Knowledge is commonly viewed by candidates as the most daunting subject due to its expansive scope. However, examination trends reveal recurring patterns centered around physical geography, international governance structures, and historical turning points.
+## Core Areas Tested
 
-### Strategic Sub-Disciplines
+- **World & National Geography:** continents, countries, capitals, boundaries, rivers, mountains, and Pakistan's neighbours.
+- **History:** world history, the history of South Asia, and the history of Pakistan.
+- **Current Affairs:** national and international events, and current leaders and institutions.
+- **Islamic Knowledge:** the fundamental facts of Islam, its history, and its key figures.
+- **Sports:** major events, champions, and records.
+- **International Organisations & Facts:** the UN and major organisations, plus the facts and figures that recur year on year.
 
-- **Physical World Geography:** Maritime straits (Malacca, Hormuz, Bab-el-Mandeb, Gibraltar), international canals (Suez, Panama), major deserts (Sahara, Gobi, Thar, Atacama), and world's highest plateaus.
-- **International Institutions:** The United Nations and its principal organs (General Assembly, Security Council, ICJ, Secretariat), Bretton Woods institutions (World Bank, IMF), regional security and economic groups (NATO, SCO, ASEAN, SAARC, OIC).
-- **Global Capitals and Currencies:** Focus on frequently tested nations across Central Asia, Eastern Europe, Africa, and Latin America.
+## High-Frequency Themes
 
+World capitals and straits, the history of Pakistan, the fundamentals of Islamic knowledge, and the recurring current-affairs facts are the highest-yield areas.
+
+## Preparation Approach
+General knowledge rewards a steady, broad routine more than depth in any one area. Cycle through geography, history, and current affairs on a schedule, keep a dated notebook of recurring facts, and test yourself regularly with mixed timed sets.

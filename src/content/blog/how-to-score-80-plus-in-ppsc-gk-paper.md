@@ -6,6 +6,7 @@ publishDate: "2026-10-02"
 updatedDate: "2026-10-28"
 tags: ["PPSC GK","One Paper MCQs","Study Method","Merit List","Punjab Jobs"]
 category: "Preparation Tips"
+editoriallyReviewed: true
 ---
 
 ## Start With the Advertisement and Syllabus
@@ -117,3 +118,14 @@ When sitting in the examination hall with the question paper and bubble sheet:
    * Verify that your answer bubble numbers strictly match the question numbers on the paper. Leaving one line misaligned can invalidate an entire section.
 
 By replacing passive reading with this disciplined, metric-driven topic approach, scoring **80+ in PPSC** becomes a predictable, repeatable outcome.
+
+---
+
+### Verify Against Official Sources
+
+Confirm the current version of these details on the relevant official site:
+
+- [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+- [PPSC advertisements & test-pattern notices](https://www.ppsc.gop.pk/en/advertisements)
+
+Exam schedules, eligibility, and syllabi change, and ExamHub.pk is independent of the examining bodies.

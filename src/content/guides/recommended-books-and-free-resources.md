@@ -9,6 +9,7 @@ category: "Resource Banks"
 targetExams: ["CSS","PMS","PPSC","FPSC"]
 tags: ["CSS Books","Recommended Reading","Official Reports","Free Resources","Pakistan Studies"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## Why Book Selection Determines Exam Merit
@@ -80,3 +81,16 @@ Broaden your analytical perspective by following verified policy research platfo
 
 * **Avoid Resource Overload:** Gather no more than **two authoritative books per subject**. Reading two books three times each is infinitely more productive than skimming ten books once.
 * **Maintain a Fact Sheet:** As you read government reports, maintain a single digital or physical notebook listing verified statistics (GDP percentages, literacy rates, energy capacity, constitutional dates) to review during the final week before your exam.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

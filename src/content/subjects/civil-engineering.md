@@ -168,15 +168,24 @@ subtopics:
     slug: civil-engineering-past-papers-part-1
     questionCount: 15
 ---
+## Civil Engineering in Technical Recruitment
 
-## Civil Engineering: Exam Syllabus & Strategy
+Civil engineering is one of the most common technical recruitment subjects. It covers the design and construction of the built environment — buildings, roads, water and sewage systems — and tests both the analytical fundamentals and the practical construction knowledge a candidate needs.
 
-Welcome to the **Civil Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PPSC SDO, FPSC AEE, C&W, Irrigation, NTS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Engineering Mechanics & Strength of Materials:** forces, equilibrium, stress, strain, and the behaviour of materials.
+- **Structural Analysis & Design:** loads, determinate and indeterminate structures, and the design of common structural members.
+- **Concrete & Steel Design:** reinforced concrete and structural steel design principles.
+- **Surveying & Geotechnical Engineering:** surveying methods and the behaviour of soils and foundations.
+- **Hydraulics, Water Supply & Environmental Engineering:** fluid flow in channels and pipes, water treatment, and sewage.
+- **Transportation Engineering:** roads, pavements, and traffic.
+- **Building Construction & Estimation:** construction methods, and estimation and costing.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Strength of materials, structural analysis, surveying, and water/environmental engineering are the areas most often asked.
+
+## Preparation Approach
+
+Ground the subject in mechanics and strength of materials, then expand through structures, geotechnical, hydraulics, and transportation. Practise the numerical and the concept questions in each area.

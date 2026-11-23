@@ -70,6 +70,7 @@ activeTopics.sort((a: any, b: any) => b.realCount - a.realCount);
 
 const availableCount = activeTopics.length;
 const pastPaperCount = activeTopics.filter((t: any) => t.name.toLowerCase().includes('past paper')).length;
+const activeQuestionCount = subjectMcqs.reduce((sum, set) => sum + (set.data.questions?.length || 0), 0);
 
 const difficultyColors: Record<string, string> = {
   'Basic': 'bg-emerald-50 text-emerald-700 border-emerald-200',

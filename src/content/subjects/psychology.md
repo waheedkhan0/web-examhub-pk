@@ -113,15 +113,24 @@ subtopics:
     slug: thinking-and-language-in-psychology-part-2
     questionCount: 5
 ---
+## The Scope of Psychology in Competitive Exams
 
-## Psychology: Exam Syllabus & Strategy
+Psychology is an established optional subject in CSS and a recurring component of general knowledge, education, and HR-focused papers. It tests both the factual core of the discipline and the ability to apply psychological principles to real situations — making it as much a reasoning subject as a memory one.
 
-Welcome to the **Psychology** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS, PPSC, FPSC.
+## The Core Areas Tested
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Introduction to Psychology:** major schools (structuralism, functionalism, behaviourism, Gestalt, psychoanalysis, humanism, cognitive psychology) and their key figures — Wundt, Watson, Skinner, Maslow, Rogers.
+- **Learning & Conditioning:** classical conditioning (Pavlov) versus operant conditioning (Skinner), reinforcement schedules, and transfer of learning.
+- **Motivation & Emotion:** drives and incentives, Maslow's hierarchy, theories of emotion (James-Lange, Cannon-Bard, Schachter-Singer), and anxiety.
+- **Personality:** trait theories (Big Five / five-factor model), Freud's psychoanalytic structure (id, ego, superego), and defence mechanisms.
+- **Intelligence:** measurement, the factors of intelligence (Spearman's g, Thurstone's primary mental abilities), and the nature-versus-nurture debate.
+- **Sensation, Perception & Attention:** the visual and auditory pathways, perceptual constancy, and the psychology of attention.
+- **Memory & Forgetting:** the models of memory stores, types of forgetting, and mnemonics.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Conditioning examples (a classic Pavlov or Skinner scenario), the factors of intelligence, stages of child development, and matching psychologists to their theories are among the most commonly repeated question types.
+
+## Preparation Approach
+
+Pair every theory with its experiment and its critic. Practice the matching and application-style questions, and use the explanations to understand why the distractors are plausible.

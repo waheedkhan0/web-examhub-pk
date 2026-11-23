@@ -9,6 +9,7 @@ category: "Strategy Guides"
 targetExams: ["CSS","PMS","PPSC","FPSC"]
 tags: ["Mental Health","Exam Stress","Burnout Prevention","Study Psychology","Productivity"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## The Silent Crisis in Competitive Exam Preparation
@@ -71,3 +72,16 @@ A primary source of existential anxiety among aspirants is obsessing over variab
 * **Communicate Honestly with Family:** Have an open conversation with your family regarding the statistical realities of competitive exams. Establishing realistic expectations early removes immense psychological pressure.
 * **Cultivate One Accountable Study Partner:** Find one serious peer with whom you can share daily progress, discuss past paper outlines, and celebrate small milestones. Mutual accountability mitigates isolation.
 * **Remember the Larger Picture:** A civil service examination is a career opportunity; it is not a referendum on your human worth or intellectual value. Thousands of professionals who did not enter the civil services have built distinguished, impactful careers across academia, enterprise, law, and international organizations.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

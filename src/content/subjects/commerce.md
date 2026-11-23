@@ -132,15 +132,21 @@ subtopics:
     slug: accounting-past-papers-part-8
     questionCount: 2
 ---
+## Commerce in Business and Administrative Recruitment
 
-## Commerce & Accounting: Exam Syllabus & Strategy
+Commerce is tested in commerce, business, and administrative recruitment, and it underlies the business section of many general knowledge papers. It unites the fundamentals of accounting, business organisation, and trade into a practical professional subject.
 
-Welcome to the **Commerce & Accounting** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including FPSC Senior Auditor, PPSC, NTS, PMS, CSS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Accounting & Financial Statements:** the accounting cycle, ledgers and trial balance, and the interpretation of balance sheets and income statements.
+- **Business Organisation & Management:** forms of business, and the management of commercial enterprises.
+- **Economics of Business:** the economics underlying commercial decision-making.
+- **Trade & Commerce:** the mechanics of trade, pricing, and exchange.
+- **Business Law & Practice:** the legal framework of commercial activity.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Accounting fundamentals, financial-statement interpretation, and the basics of business organisation are the most frequently asked.
+
+## Preparation Approach
+Build from accounting basics up through the financial statements, then add business organisation and the economics of trade. Practice both the factual and the calculation-based questions.

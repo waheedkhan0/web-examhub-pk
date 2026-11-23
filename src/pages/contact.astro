@@ -4,77 +4,113 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="Contact Us | ExamHub.pk"
-  description="Get in touch with the ExamHub.pk team. We'd love to hear from you!"
+  description="Contact the ExamHub.pk editorial team with questions, corrections, or feedback about our exam preparation content. We reply within two business days."
 >
   <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white py-12">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <h1 class="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
-      <p class="text-xl text-slate-300">
-        Have questions? We're here to help!
+      <p class="text-xl text-slate-300 max-w-2xl">
+        Questions, corrections, or a suggestion about our study material? Send us a message and a member of the editorial team will read it.
       </p>
     </div>
   </div>
 
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-      <!-- Contact Form -->
+      <!-- Contact Form (mailto-backed so it works on every hosting setup) -->
       <div>
-        <h2 class="text-2xl font-bold text-slate-900 mb-6">Send us a Message</h2>
-        <form class="space-y-4" name="contact" method="POST" netlify>
+        <h2 class="text-2xl font-bold text-slate-900 mb-2">Send us a Message</h2>
+        <p class="text-sm text-slate-500 mb-6">
+          Filling this in opens your own email app with your message pre-addressed to our support inbox. Press send there and we're notified.
+        </p>
+        <form id="contact-form" class="space-y-4">
           <div>
-            <label class="block text-sm font-medium text-slate-700 mb-1">Name</label>
-            <input type="text" name="name" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent" />
+            <label for="cf-name" class="block text-sm font-medium text-slate-700 mb-1">Your name</label>
+            <input id="cf-name" type="text" name="name" required
+              class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+              placeholder="e.g. Ayesha Khan" />
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
-            <input type="email" name="email" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent" />
+            <label for="cf-email" class="block text-sm font-medium text-slate-700 mb-1">Your email</label>
+            <input id="cf-email" type="email" name="email" required
+              class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+              placeholder="you@example.com" />
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 mb-1">Subject</label>
-            <input type="text" name="subject" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent" />
+            <label for="cf-subject" class="block text-sm font-medium text-slate-700 mb-1">Subject</label>
+            <input id="cf-subject" type="text" name="subject" required
+              class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+              placeholder="e.g. Correction on a Pakistan Studies question" />
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-700 mb-1">Message</label>
-            <textarea name="message" rows="5" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"></textarea>
+            <label for="cf-message" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required
+              class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+              placeholder="Include the page URL and, for a correction, the question number and what you believe the right answer is."></textarea>
           </div>
           <button type="submit" class="btn btn-primary w-full">Send Message</button>
+          <p id="cf-note" class="text-xs text-slate-400 hidden">Your email app should now be open with your message ready to send.</p>
         </form>
       </div>
 
       <!-- Contact Info -->
       <div>
         <h2 class="text-2xl font-bold text-slate-900 mb-6">Get in Touch</h2>
-        
         <div class="space-y-6">
           <div class="card">
             <h3 class="font-bold text-slate-900 mb-2">📧 Email</h3>
             <p class="text-slate-600">
               <a href="mailto:support@examhub.pk" class="text-teal-600 hover:text-teal-700">support@examhub.pk</a>
+              <span class="block text-xs text-slate-400 mt-1">Corrections, questions, and general support.</span>
             </p>
           </div>
 
           <div class="card">
             <h3 class="font-bold text-slate-900 mb-2">🕐 Response Time</h3>
             <p class="text-slate-600">
-              We aim to respond to inquiries as soon as reasonably possible.
+              We read every message and aim to reply within <strong>two business days</strong>. Factual corrections on live pages are prioritized.
             </p>
           </div>
 
           <div class="card">
-            <h3 class="font-bold text-slate-900 mb-2">💬 Feedback</h3>
-            <p class="text-slate-600">
-              Your feedback helps us improve. Whether it's a suggestion, correction, or question about our content, we'd love to hear it!
+            <h3 class="font-bold text-slate-900 mb-2">✏️ Reporting a Correction</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Our practice questions are independent study aids, not official answer keys. If an explanation looks wrong or outdated, send the
+              page URL, the question number, and (if you have it) a primary-source reference. It genuinely helps us fix it faster.
             </p>
           </div>
 
           <div class="card">
-            <h3 class="font-bold text-slate-900 mb-2">❓ Study Guides & FAQs</h3>
-            <p class="text-slate-600">
-              Browse our <a href="/guides" class="text-teal-600 hover:text-teal-700 font-medium underline">preparation guides</a> for guidance on test patterns, syllabus changes, and exam strategies.
+            <h3 class="font-bold text-slate-900 mb-2">📚 Before You Write</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              For live vacancies, deadlines, eligibility, and syllabi, the authoritative source is always the commission itself — see the
+              official links on our <a href="/about" class="text-teal-600 hover:text-teal-700 font-medium underline">About page</a>. Our
+              <a href="/guides" class="text-teal-600 hover:text-teal-700 font-medium underline">guides</a> cover strategy and preparation.
             </p>
           </div>
         </div>
       </div>
     </div>
   </div>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const note = document.getElementById('cf-note');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = form.elements['name'].value.trim();
+        const email = form.elements['email'].value.trim();
+        const subject = form.elements['subject'].value.trim();
+        const message = form.elements['message'].value.trim();
+        const body = `${message}\n\n— ${name}\n${email}`;
+        const href =
+          `mailto:support@examhub.pk` +
+          `?subject=${encodeURIComponent(`[ExamHub.pk] ${subject}`)}` +
+          `&body=${encodeURIComponent(body)}`;
+        window.location.href = href;
+        if (note) note.classList.remove('hidden');
+      });
+    }
+  </script>
 </BaseLayout>

@@ -9,6 +9,7 @@ category: "Federal Portals"
 targetExams: ["FPSC","FIA","Customs"]
 tags: ["FPSC Screening","Customs Inspector","FIA Assistant Director","FIA Act 1974","Customs Act 1969"]
 featured: true
+editoriallyReviewed: true
 ---
 
 ## Overview of Premier Federal Executive Posts
@@ -114,3 +115,13 @@ Preparing deeply for your objective screening test lays the factual foundation f
 1. **Daily 30-Minute Math Drills:** Practice solving 15 quantitative problems without a calculator, focusing on fast mental cancellation.
 2. **Bare Act Flashcards:** Write one-line summaries of every Section number in the Customs Act 1969 and FIA Act 1974.
 3. **Timed Practice on ExamHub:** Utilize ExamHub's [FPSC Mock Tests and Past Papers Engine](/practice) to test your timing and accuracy under real 100-minute examination conditions.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

@@ -359,14 +359,24 @@ subtopics:
     slug: maths-past-papers-part-7
     questionCount: 30
 ---
+## Mathematics in Competitive Examinations
 
-## Quantitative Ability: Logic, Speed, and Precision
+Mathematics — or its applied form, quantitative reasoning — is a fixed component of almost every competitive exam in Pakistan, from the CSS MPT to provincial general recruitment tests. It is one of the most reliable sources of marks for a candidate who builds accuracy under time pressure.
 
-The General Ability section is the highest-scoring opportunity in competitive examinations. Unlike subjective essays, mathematics offers objective, verifiable marks that significantly elevate merit standing.
+## Core Areas Tested
 
-### Core Mathematical Disciplines
+- **Arithmetic:** percentages, ratio and proportion, averages, profit and loss, and simple and compound interest.
+- **Algebra:** equations, inequalities, sequences and series, and functions.
+- **Geometry & Mensuration:** plane and solid geometry, angles, and area and volume.
+- **Trigonometry:** ratios, identities, and applications.
+- **Data Interpretation:** reading and analysing charts, graphs, and tables.
+- **Number Systems & Simplification:** factors, primes, LCM and HCF, and quick simplification.
+- **Probability, Permutation & Combination:** counting and chance.
 
-- **Arithmetic Foundations:** Percentages, profit and loss calculations, simple and compound interest, ratios and direct/inverse proportions.
-- **Time, Speed & Work:** Relative velocity problems, train crossing equations, pipe and cistern filling rates, and combined worker efficiency.
-- **Algebra & Basic Statistics:** Linear equations, arithmetic and geometric progressions, mean, median, mode, and standard deviation.
+## High-Frequency Themes
 
+Percentage, ratio and proportion, time-and-work, and data interpretation appear in nearly every paper and are the fastest areas to bank marks.
+
+## Preparation Approach
+
+Build speed through daily timed arithmetic practice, then move to the harder algebra and DI sets. Track your mistakes in a log — in mathematics, the same slip repeats until it is consciously fixed.

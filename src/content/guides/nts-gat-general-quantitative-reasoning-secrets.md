@@ -9,6 +9,7 @@ category: "Test Mechanics"
 targetExams: ["NTS","GAT","HEC HAT"]
 tags: ["NTS GAT","Quantitative Reasoning","Math Shortcuts","HEC Scholarships","Aptitude Test"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## Conquering the Quantitative Section in NTS GAT & HEC HAT
@@ -99,3 +100,13 @@ NTS tests basic geometric formulas rather than complex formal proofs:
 1. **The 60-Second Rule:** GAT General allocates roughly **72 seconds per question** across 100 questions. If a math calculation takes longer than 60 seconds without a clear path to the solution, mark a tentative guess, place a circle on your question paper, and continue.
 2. **Back-Solve from Options:** When algebraic equations seem complex, test the four multiple-choice options directly. Start by testing **Option B or C** (the middle values). If it's too large or too small, you instantly eliminate two options in one step.
 3. **Practice on ExamHub:** Enhance your calculation speed with ExamHub's [Quantitative Reasoning Practice Modules](/practice) to build confidence under real timed conditions.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [National Testing Service (NTS)](https://www.nts.org.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

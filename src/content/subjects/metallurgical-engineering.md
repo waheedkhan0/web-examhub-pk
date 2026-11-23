@@ -119,15 +119,23 @@ subtopics:
     slug: welding-metallurgy
     questionCount: 37
 ---
+## Metallurgical Engineering in Technical Tests
 
-## Metallurgical Engineering: Exam Syllabus & Strategy
+Metallurgical engineering appears in engineering and industry-related recruitment. It spans the extraction of metals from ores to the science of how metals are processed, alloyed, and fail — a blend of chemistry, materials science, and process engineering.
 
-Welcome to the **Metallurgical Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PAEC, NESCOM, HIT, FPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Extractive Metallurgy:** ore processing, concentration, and the extraction of ferrous and non-ferrous metals (pyrometallurgy and hydrometallurgy).
+- **Physical Metallurgy:** crystal structures, phases and phase diagrams (the iron-carbon / iron-cementite system in particular), and heat treatment.
+- **Iron & Steelmaking:** the blast furnace, basic oxygen process, and the production and grading of steel.
+- **Non-Ferrous Metals:** aluminium, copper, and the principal alloys and their properties.
+- **Casting, Forming & Welding:** metal-forming processes, defects, and joining.
+- **Corrosion & Materials Selection:** corrosion mechanisms, prevention, and choosing the right material for a service.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+The iron-carbon system and heat treatment, extractive processes for major metals, and corrosion and its control are the most frequently asked.
+
+## Preparation Approach
+
+Understand the iron-carbon phase diagram and heat treatment as the backbone, then learn each metal's extraction route. Practice the properties-and-processes questions.

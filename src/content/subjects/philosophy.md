@@ -87,15 +87,23 @@ subtopics:
     slug: western-social-and-political-philosophy-part-2
     questionCount: 40
 ---
+## What Philosophy Covers in Competitive Exams
 
-## Philosophy: Exam Syllabus & Strategy
+Philosophy appears as an optional subject in the CSS and as a component of general knowledge and analytical papers in several commission tests. It is rarely tested as memorized definitions; instead, candidates are asked to reason about arguments, distinguish positions, and apply concepts to short passages.
 
-Welcome to the **Philosophy** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS.
+## The Sub-fields You Should Know
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Metaphysics:** the nature of reality, being, substance, and the mind-body problem.
+- **Epistemology:** the theory of knowledge — empiricism versus rationalism, justification, skepticism, and the limits of what can be known.
+- **Ethics (Moral Philosophy):** normative theories such as utilitarianism, deontology, virtue ethics, and contractarianism, and how they resolve moral dilemmas.
+- **Logic:** the structure of valid and invalid arguments, formal and informal fallacies, and symbolic reasoning.
+- **Political & Social Philosophy:** the social contract, rights, justice, and the legitimacy of political authority (Plato, Aristotle, Hobbes, Locke, Rousseau, Mill, Kant).
+- **Aesthetics & Philosophy of Religion:** beauty and value, and the classic arguments for and against the existence of God (cosmological, teleological, ontological).
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Yield Themes
+
+Exam boards favour the major thinkers and the contrast between them: Plato's idealism against Aristotle's empiricism, Descartes' rationalism against Hume's skepticism, Kant's synthesis of the two, and the utilitarian versus deontological split in ethics.
+
+## Preparation Approach
+
+Learn each thinker in pairs (who argued what, against whom), and drill logic and fallacies with practice sets — a single fallacy question is frequently lost through imprecision rather than lack of knowledge.

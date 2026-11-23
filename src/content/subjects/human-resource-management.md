@@ -28,34 +28,22 @@ subtopics:
     slug: hrm-misc-part-4
     questionCount: 11
 ---
+## Human Resource Management in Administrative Recruitment
 
-## Human Resource Management: Functions, Not Definitions
+Human Resource Management is tested in administrative, public-service, and some commercial recruitment. It covers the management of people in organisations — from recruitment and development to performance, compensation, and the law governing employment.
 
-HRM papers are won by candidates who can place a practice inside the right function. An examiner who asks about a job description is really testing whether you separate it from job analysis; one who asks about a selection test is testing whether you know validity from reliability.
+## Core Areas Covered
 
-### What These 171 Questions Cover
+- **HRM Fundamentals & Planning:** the role of HR in the organisation and workforce planning.
+- **Recruitment & Selection:** attracting and selecting the right people.
+- **Training & Development:** building employee capability and career growth.
+- **Performance Management:** appraisal systems and the management of performance.
+- **Compensation & Benefits:** the design of pay and reward.
+- **Employee Relations & Industrial Law:** labour relations and the legal framework of employment.
 
-- **Scope of the function:** personnel management versus strategic HRM, and the manager's role in human-resource activities.
-- **Workforce planning:** human resource planning and demand forecasting techniques.
-- **Job analysis:** methods of analysis, and the difference between a job description and a job specification.
-- **Recruitment & selection:** sources of recruitment, interview formats, aptitude testing, and the psychometric ideas of validity and reliability — the single densest area in this bank.
-- **Training & development:** induction and orientation, and the distinction between training and development.
-- **Performance appraisal:** the concept and its purpose (the bank touches this lightly).
-- **Employee turnover & morale:** job satisfaction, absenteeism, and turnover as measurable outcomes.
-- **Industrial relations:** trade unions and collective bargaining.
+## High-Frequency Themes
 
-### Still Missing From This Page
+The HR functions (recruitment, training, performance appraisal, compensation) and the fundamentals of employee relations are the most frequently asked.
 
-Motivation and leadership theory (Maslow, Herzberg, Theory X and Y, leadership styles) is largely absent, along with grievance handling and discipline, delegation and line-versus-staff authority, incentive and wage structures, and the specifics of Pakistani labour law — the Industrial Relations Act 2012, EOBI and the Workers' Welfare Fund. Several of those are examinable in establishment and HR-manager posts, so work them from your own notes until sets covering them are added.
-
-### How to Use These Sets
-
-Read the explanation even when you answer correctly — the distinction being tested is usually hiding in the wrong options.
-
-### Distinctions to Memorise
-
-- Reliability is consistency of a measure; validity is whether it measures what it is supposed to.
-- A job description states the duties; a job specification states the person required for them.
-- Job analysis comes first; recruitment follows it and never precedes it.
-- Induction happens when an employee joins; training addresses a current skill gap; development prepares for a future role.
-- Collective bargaining covers wages, hours and working conditions; grievance handling and discipline are individual matters.
+## Preparation Approach
+Learn the HR functions in sequence and the key theories of motivation that underpin them, then practise the concept and the applied HR questions.

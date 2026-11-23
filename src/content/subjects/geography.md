@@ -63,15 +63,22 @@ subtopics:
     slug: world-environment-and-ecology
     questionCount: 36
 ---
+## Why Geography Is a Must-Revise Subject
 
-## Geography: Exam Syllabus & Strategy
+Geography scores well for steady candidates because it mixes concrete facts (capitals, rivers, boundaries) with conceptual understanding (climatic, economic, and physical processes). It is a fixture of general knowledge papers for nearly every commission and a compulsory element of Pakistan Affairs.
 
-Welcome to the **Geography** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including CSS, PMS, PPSC, FPSC, KPPSC.
+## Core Areas Tested
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Physical Geography:** the Earth and its motions, latitude and longitude, time zones, climatic zones, weathering, rock cycles, earthquakes and volcanism, and plate tectonics.
+- **Pakistan's Physical Geography:** the Indus basin, the mountain ranges (Himalaya, Karakoram, Hindu Kush, Sulaiman), deserts, climate regions, natural resources, and the country's boundaries and neighbours.
+- **Economic & Human Geography:** agriculture, mining and minerals, industries, trade, and population distribution.
+- **World Geography:** continents, oceans, major straits and canals, climate zones, and the geography of major regions.
+- **Maps, Cartography & Tools:** map scale, map symbols, and basic remote sensing and GIS concepts.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Pakistan's boundaries and passes, the course of the Indus and its tributaries, climatic regions, world straits and canals, and capital cities are repeated test favourites.
+
+## Preparation Approach
+
+Use maps actively — trace boundaries, passes, and river systems rather than reading them in lists. Drill the concrete world-geography facts (straits, canals, capitals) with short timed sets.

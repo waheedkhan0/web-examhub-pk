@@ -71,15 +71,21 @@ subtopics:
     slug: resource-management-and-consumer-issues-part-2
     questionCount: 40
 ---
+## Home Science in Teacher and General Recruitment
 
-## Home Economics & Nutrition: Exam Syllabus & Strategy
+Home Science appears mainly in teacher recruitment and some general knowledge papers. It is an applied subject covering the science of the household — nutrition, child development, housing, and family resource management.
 
-Welcome to the **Home Economics & Nutrition** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PPSC, FPSC, KPPSC, SPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Nutrition:** the food groups, nutrients and their functions, dietary requirements across the life cycle, and common nutritional disorders.
+- **Child Development & Care:** growth and development stages, and the care of infants, children, and adolescents.
+- **Food Science & Management:** food preservation, processing, and safe handling.
+- **Family Resource Management:** budgeting, housing, textiles, and the management of household resources.
+- **Consumer Education:** making informed choices about products and services.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Nutrients and their deficiency diseases, child development stages, and basic food science are the most commonly asked areas.
+
+## Preparation Approach
+Organise by life cycle (infancy through old age) so the nutrition and development content connects, then drill the factual questions on nutrients and growth stages.

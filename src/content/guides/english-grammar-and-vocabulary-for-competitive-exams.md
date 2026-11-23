@@ -9,6 +9,7 @@ category: "Linguistic Mastery"
 targetExams: ["CSS","PMS","PPSC","FPSC","NTS"]
 tags: ["English Grammar","Sentence Correction","Vocabulary","Idioms","CSS English Précis"]
 featured: false
+editoriallyReviewed: true
 ---
 
 ## Why English Determines Competitive Merit in Pakistan
@@ -125,3 +126,17 @@ Attempting to memorize thousands of dictionary words alphabetically is ineffecti
 1. **10 Minutes: Sentence Correction Drills:** Solve 15 sentence correction questions on ExamHub, analyzing the specific rule triggered by each question.
 2. **10 Minutes: Root-Word Flashcards:** Learn 2 new root words daily and write down 5 derived vocabulary terms with example sentences.
 3. **10 Minutes: Reading Quality Prose:** Read 2 editorial columns from *Dawn*, actively circling fixed prepositions and complex sentence structures.
+
+---
+
+### Verify Against Official Sources
+
+Exam details, schedules, eligibility, and answer keys change. Before relying on anything in this guide, confirm the current information on the relevant official site:
+
+  - [Central Superior Services (conducted by FPSC)](https://fpsc.gov.pk/)
+  - [Provincial Management Services (see the relevant provincial commission)](https://www.ppsc.gop.pk/)
+  - [Punjab Public Service Commission (PPSC)](https://www.ppsc.gop.pk/)
+  - [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+  - [National Testing Service (NTS)](https://www.nts.org.pk/)
+
+These links go to the examining bodies themselves; ExamHub.pk is independent and not affiliated with them.

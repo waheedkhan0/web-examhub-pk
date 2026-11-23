@@ -146,15 +146,24 @@ subtopics:
     slug: recombinant-dna-technology-part-2
     questionCount: 18
 ---
+## Biotechnology: Scope in Science and Professional Exams
 
-## Biotechnology Engineering: Exam Syllabus & Strategy
+Biotechnology is a fast-moving optional and professional subject that draws on molecular biology, genetics, and applied engineering. It is tested in science-heavy papers and in the professional components of biotechnology and life-science recruitment, favouring both concepts and the practical methods of the field.
 
-Welcome to the **Biotechnology Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PPSC, FPSC, NIH, NTS.
+## Core Areas Tested
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Fundamentals:** the history of biotechnology, genetic engineering, recombinant DNA, and the central dogma.
+- **Molecular Biology & Genetics:** DNA structure and replication, gene expression, cloning, and gene mapping.
+- **Microbiology:** microbial metabolism, fermentation, and the role of microorganisms in industry.
+- **Cell & Enzyme Engineering:** cell culture, enzyme immobilisation, and biocatalysis.
+- **Bioprocess & Industrial Biotechnology:** fermentation, scale-up, and the products of industrial biotechnology.
+- **Biotech Applications:** food biotechnology, plant and animal biotechnology, and environmental biotechnology.
+- **Bioinformatics & Biosensors:** computational tools and biosensing in modern biotech.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Recombinant DNA technique, the tools of genetic engineering (restriction enzymes, vectors, ligases), and the applications across food, medicine, and the environment are heavily repeated.
+
+## Preparation Approach
+
+Anchor the subject on the central dogma and recombinant-DNA workflow, then branch into each application area. Use practice questions to lock in the technical vocabulary.

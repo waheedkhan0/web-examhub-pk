@@ -56,7 +56,22 @@ subtopics:
     slug: charge-nurse-past-papers-part-1
     questionCount: 15
 ---
+## Why Nursing Matters in Competitive Examinations
 
-## Nursing & Health Sciences: Exam Syllabus & Strategy
+Nursing is one of the fastest-growing professional tracks in Pakistan's health services, and it appears in both dedicated nursing officer/charge nurse recruitment tests and the general knowledge portions of broader health-sector exams. Candidates are tested on fundamentals of patient care, anatomy and physiology, medical-surgical nursing, community health, and the professional and legal responsibilities of the nurse.
 
-Preparation hub for PPSC Staff Nurse, FPSC, Rescue 1122, Health Dept.
+## Core Areas You Will Be Tested On
+
+- **Foundations of Nursing:** the nursing process (assessment, diagnosis, planning, implementation, evaluation), Maslow's hierarchy of needs, and the historical development of nursing from Florence Nightingale to modern practice.
+- **Anatomy & Physiology basics:** body systems, homeostasis, and the physiology behind common clinical conditions.
+- **Medical-Surgical Nursing:** pre- and post-operative care, infection control, aseptic and sterile technique, vital signs, and the care of patients across the adult lifespan.
+- **Community & Public Health:** epidemiology, communicable disease control, immunization, nutrition, maternal and child health (ANC and PNC), and the role of the nurse in primary healthcare.
+- **Nursing Research & Professional Issues:** ethics, the nurse-patient relationship, legal responsibilities, documentation, and research methods used to improve practice.
+
+## How It Is Tested
+
+Nursing exams favour applied, scenario-based MCQs: a short clinical vignette followed by a single best action. High-frequency themes include infection control, vital signs interpretation, drug calculation, and the correct sequence of nursing process steps.
+
+## Preparation Approach
+
+Build on solid anatomy and physiology first, then layer the clinical and community-health content. Practice with timed questions and read every explanation — nursing MCQs reward understanding the rationale, not just memorizing the correct option.

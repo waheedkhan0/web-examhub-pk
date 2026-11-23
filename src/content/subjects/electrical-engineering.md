@@ -286,15 +286,24 @@ subtopics:
     slug: voltage-current-and-resistance
     questionCount: 34
 ---
+## Electrical Engineering in Technical Tests
 
-## Electrical Engineering: Exam Syllabus & Strategy
+Electrical engineering is a heavily tested technical subject in engineering recruitment and technical papers. It spans the fundamentals of electrical and electronic circuits to the machinery, power systems, and electronics that run modern infrastructure.
 
-Welcome to the **Electrical Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including WAPDA, NTDC, IESCO, LESCO, PPSC, FPSC.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Circuit Theory:** DC and AC circuits, Ohm's law, Kirchhoff's laws, and network theorems.
+- **Electrical Machines:** transformers, DC machines, and induction and synchronous motors.
+- **Power Systems:** generation, transmission, distribution, and the operation of power systems.
+- **Electronic Devices & Circuits:** diodes, transistors, amplifiers, and basic electronic circuits.
+- **Electrical Measurements & Instrumentation:** measuring instruments and testing.
+- **Control Systems & Drives:** control-system fundamentals and motor drives.
+- **Electrical & Electronics Engineering Principles:** the unifying concepts across the field.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Circuit theorems, transformer and machine operation, and the behaviour of diodes and transistors are the most repeated question areas.
+
+## Preparation Approach
+
+Master DC and AC circuit analysis first, since it is the foundation for everything else. Then move through machines, electronics, and power systems, practicing the calculation-heavy questions.

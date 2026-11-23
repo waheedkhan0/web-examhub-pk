@@ -103,15 +103,24 @@ subtopics:
     slug: wheels-and-tires-part-2
     questionCount: 40
 ---
+## Automobile Engineering in Technical Recruitment Tests
 
-## Automobile Engineering: Exam Syllabus & Strategy
+Automobile (and general mechanical/technical) engineering is tested in technical recruitment and some engineering-specific examinations. It combines fundamental vehicle-system knowledge with the practical, diagnostic reasoning that a technician must apply on the job.
 
-Welcome to the **Automobile Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PPSC, FPSC, Transport Dept.
+## Core Systems Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Engine Fundamentals:** the four-stroke and two-stroke cycles, engine components, ignition and fuel systems, and air-pollution control.
+- **Fuel & Ignition:** carburetion and fuel injection, spark-ignition and compression-ignition systems, and ignition timing.
+- **Chassis & Drivetrain:** the transmission system (clutch, gearbox, propeller shaft, differential, drive axles), and the overall chassis layout.
+- **Suspension, Steering & Braking:** independent and rigid axles, steering geometries, and hydraulic/pneumatic braking systems.
+- **Electrical Systems:** the battery, charging and starting systems, and vehicle electrical circuits.
+- **Maintenance & Troubleshooting:** routine maintenance schedules and common-fault diagnosis.
+- **Tools & Instruments:** measuring instruments and workshop tooling.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Engine cycles, the components of the drivetrain, suspension types, and basic electrical circuits are among the most frequently asked areas.
+
+## Preparation Approach
+
+Learn each system as an input-to-output chain (what goes in, how it is transformed, what comes out) so diagnostic questions become straightforward. Reinforce with practice sets that test each system in isolation.

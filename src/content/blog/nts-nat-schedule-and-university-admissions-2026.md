@@ -6,6 +6,7 @@ publishDate: "2026-09-20"
 updatedDate: "2026-10-28"
 tags: ["NTS","NAT 2026","University Admissions","Aptitude Test","Higher Education"]
 category: "Admissions & Tests"
+editoriallyReviewed: true
 ---
 
 ## What is the National Aptitude Test (NAT)?
@@ -111,3 +112,15 @@ Over 35 higher education institutions in Pakistan accept the NAT score for admis
 * **Master Analytical Logic First:** Do not leave Analytical Reasoning to luck. Practice 10 scenario puzzles daily to train your mind to sketch logic diagrams within 60 seconds.
 * **Pace Yourself:** 90 questions in 120 minutes allows roughly **80 seconds per question**. Never spend more than 2 minutes on a single arithmetic problem—mark it, move on, and return if time permits.
 * **Practice on ExamHub:** Sharpen your skills with timed modules across [Verbal, Quantitative, and Analytical Reasoning on ExamHub](/practice).
+
+---
+
+### Verify Against Official Sources
+
+Confirm the current version of these details on the relevant official site:
+
+- [National Testing Service (NTS)](https://www.nts.org.pk/)
+- [Higher Education Commission (HEC)](https://www.hec.gov.pk/)
+- [NTS NAT test schedule](https://www.nts.org.pk/nat)
+
+Exam schedules, eligibility, and syllabi change, and ExamHub.pk is independent of the examining bodies.

@@ -137,15 +137,22 @@ subtopics:
     slug: stoichiometry-part-2
     questionCount: 40
 ---
+## Chemical Engineering in Technical Examinations
 
-## Chemical Engineering: Exam Syllabus & Strategy
+Chemical engineering is tested in engineering recruitment and related technical papers. It is a process-focused subject: candidates must understand how raw materials are converted into products through unit operations and unit processes, and the principles behind separation, reaction, and transport.
 
-Welcome to the **Chemical Engineering** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including FPSC, PPSC, PAEC, OGDCL.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Unit Operations:** fluid and particle mechanics, heat and mass transfer, and the major separation processes (distillation, absorption, extraction, crystallisation).
+- **Unit Processes (Chemical Reaction Engineering):** reaction kinetics, reactor design (batch, CSTR, PFR), and catalysis.
+- **Thermodynamics:** the laws of thermodynamics, enthalpy, and phase equilibrium.
+- **Process Principles:** material and energy balances, the behaviour of gases and fluids, and heat exchangers.
+- **Industrial Chemistry & Analytical Methods:** key industrial processes and the analytical techniques used to control them.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Unit operations and their defining equations, reactor types and their behaviour, and the fundamentals of thermodynamics are the recurring question areas.
+
+## Preparation Approach
+
+Master the unit operations first — most questions reduce to recognising which operation applies and why. Then practice the calculation-based reactor and balance problems.

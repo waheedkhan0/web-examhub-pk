@@ -6,6 +6,7 @@ publishDate: "2026-09-01"
 updatedDate: "2026-10-28"
 tags: ["CSS 2026","MPT Screening","FPSC News","Syllabus Update","Civil Services Pakistan"]
 category: "Exam Alerts"
+editoriallyReviewed: true
 ---
 
 ## What is the CSS MCQ-Based Preliminary Test (MPT)?
@@ -93,3 +94,14 @@ Do not treat the MPT as a detached distraction from your written CSS study. **Th
 4. The Islamic Studies section reinforces compulsory objective marks in the **Islamiat** paper.
 
 By dedicating structured morning study sessions to multiple-choice revision on [ExamHub’s CSS Practice Portal](/practice), you simultaneously prepare for the MPT screening while solidifying your factual mastery for the main competitive written stage.
+
+---
+
+### Verify Against Official Sources
+
+Confirm the current version of these details on the relevant official site:
+
+- [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+- [CSS/PMS syllabus & notifications (FPSC)](https://fpsc.gov.pk/civil_services_exam)
+
+Exam schedules, eligibility, and syllabi change, and ExamHub.pk is independent of the examining bodies.

@@ -6,6 +6,7 @@ publishDate: "2026-10-08"
 updatedDate: "2026-10-28"
 tags: ["CSS Précis","English Grammar","FPSC Examiner Report","Précis Writing","Competitive Exams"]
 category: "Academic Writing"
+editoriallyReviewed: true
 ---
 
 ## Official Context: Why the Précis Paper Decides CSS Success
@@ -130,3 +131,14 @@ Before submitting your answer script, conduct a 60-second review against this ru
 - [ ] Are all personal opinions, examples, and statistics removed?
 - [ ] Is the voice strictly third person with consistent tense?
 - [ ] Is the word count summary clearly recorded at the bottom?
+
+---
+
+### Verify Against Official Sources
+
+Confirm the current version of these details on the relevant official site:
+
+- [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/)
+- [CSS English paper pattern (FPSC)](https://fpsc.gov.pk/civil_services_exam)
+
+Exam schedules, eligibility, and syllabi change, and ExamHub.pk is independent of the examining bodies.

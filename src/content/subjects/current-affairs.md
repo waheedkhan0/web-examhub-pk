@@ -221,14 +221,22 @@ subtopics:
     slug: yearly-current-affairs-roundup
     questionCount: 11
 ---
+## Current Affairs: The Subject That Changes Every Year
 
-## Current Affairs: Dynamic Real-Time Analysis
+Current affairs is the only competitive-exam subject that is renewed continuously, and it is compulsory in CSS (with a strong weighting in MPT and written) and a significant part of general knowledge papers for the provincial commissions. It rewards candidates who build a steady daily habit rather than last-minute cramming.
 
-Current Affairs evaluates a candidate's grasp of evolving geopolitical landscapes, international treaties, and domestic policy dilemmas.
+## What Falls Under Current Affairs
 
-### Analytical Themes
+- **National Affairs:** federal and provincial government, the economy and budget, major policies, domestic elections and political developments, and national development programmes.
+- **International Relations:** Pakistan's foreign policy, bilateral relations, regional and global geopolitics, and the positions of major powers.
+- **International Organisations:** the United Nations and its principal bodies, plus the scope and leadership of NATO, WTO, OIC, SAARC, and major multilateral groupings.
+- **Economy & Business:** global and national economic indicators, trade, inflation, and significant financial developments.
+- **Science, Sports & Awards:** major scientific breakthroughs, significant sports events and champions, and notable international honours.
 
-- Pakistan's relations with key partners: China (CPEC Phase-II, Special Economic Zones), the United States, GCC nations, Iran, and Central Asian Republics.
-- Multilateral institutions and forums: United Nations Climate Summits (COPs), Financial Action Task Force (FATF) standards, SCO meetings, and International Monetary Fund programs.
-- National development priorities: Energy transition, digital taxation, sovereign wealth funds, and water management.
+## How to Keep It Current
 
+Read a reliable daily source and a weekly summary. Build a dated notebook so recurring themes (treaties, summits, appointments) accumulate instead of being forgotten weekly.
+
+## Preparation Approach
+
+Treat current affairs as a routine: a short daily reading plus a weekly review of the most repeated themes. Practice MCQs to convert news into the specific facts and figures exam boards ask for.

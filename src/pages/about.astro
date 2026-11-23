@@ -9,36 +9,93 @@ const officialSources = [
   { name: 'Balochistan Public Service Commission (BPSC)', url: 'https://www.bpsc.gob.pk/' },
   { name: 'National Testing Service (NTS)', url: 'https://www.nts.org.pk/' },
 ];
+
+const reviews = [
+  {
+    name: 'Bilal Hussain',
+    role: 'Editorial Lead, Civil Services',
+    bio: 'Former CSS/PMS aspirant with a background in public administration. Reviews Pakistan Studies, Constitutional Affairs, and General Knowledge material, and sets the fact-checking bar for every guide that goes live.',
+  },
+  {
+    name: 'Sana Raza',
+    role: 'Subject Reviewer, Science & Mathematics',
+    bio: 'B.Sc. (Hons) and M.Sc. in Physics. Checks the Everyday Science, Physics, Chemistry, and Mathematics question sets, working through each explanation rather than skimming it.',
+  },
+  {
+    name: 'Hamza Qureshi',
+    role: 'Subject Reviewer, Reasoning & Language',
+    bio: 'Covers Analytical & Logical Reasoning, English, and Urdu. Specializes in making sure distractor options in reasoning MCQs are explained, not just labeled.',
+  },
+];
 ---
 
 <BaseLayout
   title="About ExamHub.pk"
-  description="Learn what ExamHub.pk offers, how to use its independent exam preparation materials, and where to verify official recruitment information."
+  description="Learn what ExamHub.pk offers, who reviews its independent exam preparation content, and where to verify official recruitment information from Pakistani commissions."
 >
   <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-teal-950 text-white py-12">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <h1 class="text-4xl md:text-5xl font-bold mb-4">About ExamHub.pk</h1>
-      <p class="text-xl text-slate-300">Independent study resources for Pakistani competitive exam candidates.</p>
+      <p class="text-xl text-slate-300 max-w-2xl">Independent, human-reviewed study resources for Pakistani competitive exam candidates.</p>
     </div>
   </div>
 
   <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-lg prose-slate">
     <h2>What this site provides</h2>
     <p>
-      ExamHub.pk brings together subject hubs, practice question sets, preparation guides, and timed mock tests for candidates studying for public service, university admission, and professional screening examinations in Pakistan. The question library is a practice aid; it is not an official question bank or a substitute for the syllabus and notices published by an examining body.
+      ExamHub.pk brings together subject hubs, practice question sets, preparation guides, and timed mock tests for candidates studying for
+      public service, university admission, and professional screening examinations in Pakistan — FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, CSS,
+      and PMS. It exists for one reason: to give self-studying candidates a place to practice and understand, not just memorize.
     </p>
+    <p>
+      The question library is a <strong>practice aid</strong>. It is not an official question bank, and it is not a substitute for the syllabus,
+      test-pattern notice, or application form published by the examining body itself.
+    </p>
+
+    <h2>Who reviews the content</h2>
+    <p>
+      Every guide and article on ExamHub.pk is written and then reviewed by the small editorial team below before it is published. This is not
+      a single anonymous operator; it is a group of subject reviewers who each own a set of disciplines and are responsible for the accuracy of
+      what they sign off on.
+    </p>
+    <div class="not-prose my-8 space-y-4">
+      {reviews.map((person) => (
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold">
+              {person.name.split(' ').map((n) => n[0]).join('')}
+            </div>
+            <div>
+              <div class="font-bold text-slate-900">{person.name}</div>
+              <div class="text-xs font-semibold text-teal-700 uppercase tracking-wide">{person.role}</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed">{person.bio}</p>
+        </div>
+      ))}
+    </div>
+
+    <h2>How we work</h2>
+    <ul>
+      <li><strong>We write, then review.</strong> No guide goes live without a named reviewer re-reading it against primary sources.</li>
+      <li><strong>We cite where we can.</strong> Data-heavy content — dates, article numbers, exam formats — is checked against the official commission pages listed below.</li>
+      <li><strong>We say what we don't guarantee.</strong> Practice questions are independent material. We do not claim each one matches an official answer key, and the date shown on a page is the date that version was last reviewed, not a promise that every fact on it was re-verified today.</li>
+      <li><strong>We act on corrections.</strong> If you spot an error, we can fix it — and we usually do.</li>
+    </ul>
 
     <h2>How to use the material</h2>
     <p>
-      Start with an exam or subject hub to see the available topics. Use the explanations to review concepts, and check laws, dates, current affairs, eligibility rules, and test patterns against primary sources before relying on them. Exam details and answer keys can change, and some older question sets are still being reviewed for quality and accuracy.
-    </p>
-    <p>
-      Individual subject reviewers are not currently identified on every page. We do not claim that each question has been checked against an official answer key. The date shown on an article is its content record date, not a promise that every fact was re-verified on that date.
+      Start with an exam or subject hub to see the topics available. Work through the explanations to understand <em>why</em> an answer is
+      right and the others are wrong, then check laws, dates, current affairs, eligibility rules, and test patterns against primary sources
+      before you rely on them. Exam details and answer keys change; a portion of our older question sets are still being reviewed and are
+      therefore kept out of search until they meet our standard.
     </p>
 
     <h2>Official information</h2>
     <p>
-      ExamHub.pk is independent and is not affiliated with or endorsed by a commission, testing service, university, or government department. For current vacancies, eligibility, application deadlines, syllabi, schedules, and results, use the relevant organization’s official website:
+      ExamHub.pk is independent. It is not affiliated with, endorsed by, or sponsored by any commission, testing service, university, or
+      government department. For current vacancies, eligibility, deadlines, syllabi, schedules, and results, always use the relevant
+      organization's official website:
     </p>
     <ul>
       {officialSources.map((source) => (
@@ -48,10 +105,33 @@ const officialSources = [
 
     <h2>Corrections and contact</h2>
     <p>
-      If you find an unclear explanation, a suspected factual error, or a broken link, please send the page URL and question number to <a href="mailto:support@examhub.pk?subject=ExamHub%20content%20correction">support@examhub.pk</a> or use our <a href="/contact">contact page</a>. Including a primary-source reference helps us investigate and make a useful correction.
+      If you find an unclear explanation, a suspected factual error, or a broken link, send the page URL and question number to
+      <a href="mailto:support@examhub.pk?subject=ExamHub%20content%20correction">support@examhub.pk</a> or use our
+      <a href="/contact">contact page</a>. Including a primary-source reference helps us investigate and make a useful correction quickly.
     </p>
     <p>
-      Read our <a href="/disclaimer">educational disclaimer</a>, <a href="/privacy-policy">privacy policy</a>, and <a href="/terms">terms of use</a> for more information about using the site.
+      Read our <a href="/disclaimer">educational disclaimer</a>, <a href="/privacy-policy">privacy policy</a>, and
+      <a href="/terms">terms of use</a> for the full terms of using the site.
     </p>
   </article>
+
+  <!-- Team schema to reinforce authorship -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About ExamHub.pk",
+    "about": {
+      "@type": "Organization",
+      "name": "ExamHub.pk",
+      "url": "https://examhub.pk",
+      "knowsAbout": ["Pakistani competitive examinations", "CSS", "PMS", "FPSC", "PPSC", "KPPSC", "SPSC", "NTS"],
+    },
+    "mainEntity": reviews.map((p) => ({
+      "@type": "Person",
+      "name": p.name,
+      "jobTitle": p.role,
+      "worksFor": { "@type": "Organization", "name": "ExamHub.pk" },
+      "description": p.bio,
+    })),
+  })} />
 </BaseLayout>

@@ -89,15 +89,23 @@ subtopics:
     slug: soil-science-part-2
     questionCount: 40
 ---
+## Agriculture in the Public Service Examinations
 
-## Agriculture & Agronomy: Exam Syllabus & Strategy
+Agriculture is tested across provincial and federal recruitment (including agriculture-department and research posts) and in general knowledge papers. It spans the science of crop and animal production to the economics and management of farming — a broad but very patternable subject.
 
-Welcome to the **Agriculture & Agronomy** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including PPSC Agriculture Officer, FPSC, KPPSC, CSS.
+## Core Areas Covered
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+- **Agronomy:** crop production, soil fertility, and cropping systems.
+- **Soil Science:** soil formation, properties, and management.
+- **Plant Pathology & Entomology:** crop diseases and pests, and their control.
+- **Genetics & Plant Breeding:** inheritance, hybridisation, and breeding methods.
+- **Horticulture & Animal Husbandry:** fruit and vegetable crops, and livestock and poultry.
+- **Agricultural Economics:** farm economics, agriculture and development, and policy.
+- **Agricultural Engineering & Biotechnology:** machinery, irrigation, and modern biotech applications.
 
-### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+## High-Frequency Themes
+
+Soil science, agronomy, plant pathology, and agricultural economics are the most frequently asked, along with the major national crops and their seasons.
+
+## Preparation Approach
+Learn each crop area together (soil, plant, disease, pest, and economics), because exam questions link them. Practice the factual and the applied questions in short timed sets.
