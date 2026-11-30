@@ -341,14 +341,14 @@ questions:
       - CSS
       - NTS
   - id: 26
-    question: "The circular measure of an angle of an isosceles triangle is $$\\frac{{5\\pi }}{9}$$, circular measure of one of the other angles must be:"
+    question: 'The circular measure of an angle of an isosceles triangle is $$\frac{{5\pi }}{9}$$, circular measure of one of the other angles must be:'
     options:
       - $$\frac{{5\pi }}{{18}}$$
       - $$\frac{{5\pi }}{9}$$
       - $$\frac{{2\pi }}{9}$$
       - $$\frac{{4\pi }}{9}$$
     answer: 2
-    explanation: $$\frac{{2\pi }}{9}$$ is the correct answer to “The circular measure of an angle of an isosceles triangle is $$\frac{{5\pi }}{9}$$, circular measure of one of the other angles must be:”. This question is standard in competitive examination syllabi for Circular Measurement Of Angle.
+    explanation: In an isosceles triangle two angles are equal. If 5π/9 were a base angle, the remaining angle would be π − 2(5π/9) = −π/9, which is impossible. Therefore 5π/9 must be the vertex angle, and each of the other two angles is (π − 5π/9) / 2 = 2π/9.
     keyConcept: Circular Measurement Of Angle
     testedIn:
       - CSS

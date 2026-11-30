@@ -55,7 +55,7 @@ Cache-Control = "public, max-age=3600, must-revalidate"
 for = "/*"
 
 [headers.values]
-Content-Security-Policy = "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; script-src 'self' https: 'unsafe-inline' 'unsafe-eval' www.googletagmanager.com www.google-analytics.com; img-src 'self' https: data:; style-src 'self' https: 'unsafe-inline'; font-src 'self' https: data:;"
+Content-Security-Policy = "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; script-src 'self' https: 'unsafe-inline' 'unsafe-eval' www.googletagmanager.com www.google-analytics.com pagead2.googlesyndication.com tpc.googlesyndication.com www.googletagservices.com adservice.google.com www.google.com partner.googleadservices.com securepubads.g.doubleclick.net; img-src 'self' https: data:; style-src 'self' https: 'unsafe-inline'; font-src 'self' https: data:; frame-src 'self' https: tpc.googlesyndication.com googleads.g.doubleclick.net securepubads.g.doubleclick.net www.google.com; connect-src 'self' https: pagead2.googlesyndication.com www.google-analytics.com region1.google-analytics.com;"
 
 # Forms
 [[redirects]]
@@ -64,9 +64,5 @@ to = "/.netlify/functions/contact"
 status = 200
 
 # Enable gzip compression
-[build.environment]
+[env.production]
 ASTRO_TELEMETRY_DISABLED = "true"
-
-# Astro settings
-[env.production.build]
-command = "npm run build"

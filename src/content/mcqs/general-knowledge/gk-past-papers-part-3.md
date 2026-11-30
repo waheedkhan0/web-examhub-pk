@@ -551,10 +551,10 @@ questions:
     options:
       - October 12
       - October 14
-      - October 12
+      - October 10
       - None of the above
     answer: 0
-    explanation: "World Arthritis Day is observed on 12 October Theme 2022 : It is in your hands, take action. Theme 2023 : Living with an RMD at all stages of life."
+    explanation: 'World Arthritis Day is observed on 12 October Theme 2022 : It is in your hands, take action. Theme 2023 : Living with an RMD at all stages of life.'
     keyConcept: General Knowledge — Commission Past Papers
     testedIn:
       - PPSC

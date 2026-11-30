@@ -380,14 +380,14 @@ questions:
       - PPSC SDO
       - FPSC AEE
   - id: 29
-    question: "When exposed to fire, concrete has very little strength left after:"
+    question: 'When exposed to fire, concrete has very little strength left after:'
     options:
       - 500°C
       - 300°C
       - 200°C
       - 600°C
     answer: 3
-    explanation: 600°C is the correct answer to “When exposed to fire, concrete has very little strength left after:”. This question is standard in competitive examination syllabi for Building Maintenance.
+    explanation: Concrete progressively loses compressive strength as it is heated. By about 600°C the cement paste has largely dehydrated and the aggregate begins to spall, leaving the member with very little residual strength, which is why fire protection must keep concrete below that temperature.
     keyConcept: Building Maintenance
     testedIn:
       - PPSC SDO

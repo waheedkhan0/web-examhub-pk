@@ -270,9 +270,9 @@ questions:
     question: Which symbol is used to separate more than one command in the same command line?
     options:
       - $
-      - "#"
-      - ":"
-      - ""
+      - '#'
+      - ':'
+      - ;
       - None of the above
     answer: 3
     explanation: In Unix, the semicolon ( ; ) symbol is used to separate more than one command in the same command line. This allows you to execute multiple commands sequentially on a single command line. So, ; is the symbol used to separate more than one command in the same command line.

@@ -31,11 +31,11 @@ questions:
     question: Main Convention of UN HR include _____?
     options:
       - Convention on the Prevention and Punishment of the Crime of Genocide (1948)
-      - Convention on the Rights of Persons with Disabilities (2006)
+      - Universal Declaration of Human Rights (1948)
       - Convention on the Rights of Persons with Disabilities (2006)
       - All of these
     answer: 3
-    explanation: "The main conventions of the United Nations Human Rights include : Convention on the Prevention and Punishment of the Crime of Genocide (1948) Universal Declaration of Human Rights (1948) International Convention on the Elimination of All Forms of Racial Discrimination (1965) International Covenant on Civil and Political Rights (1966) International Covenant on Economic, Social and Cultural Rights (1966) Convention on the Elimination of All Forms of Discrimination Against Women (1979) Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (1984) Convention on the Rights of the Child (1989) Convention on the Rights of Persons with Disabilities (2006) These conventions form the foundation of international human rights law, setting standards for protecting and promoting human rights globally."
+    explanation: 'The main conventions of the United Nations Human Rights include : Convention on the Prevention and Punishment of the Crime of Genocide (1948) Universal Declaration of Human Rights (1948) International Convention on the Elimination of All Forms of Racial Discrimination (1965) International Covenant on Civil and Political Rights (1966) International Covenant on Economic, Social and Cultural Rights (1966) Convention on the Elimination of All Forms of Discrimination Against Women (1979) Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (1984) Convention on the Rights of the Child (1989) Convention on the Rights of Persons with Disabilities (2006) These conventions form the foundation of international human rights law, setting standards for protecting and promoting human rights globally.'
     keyConcept: Airport Security Force (ASF) Act 1975
     testedIn:
       - FPSC ASF Inspector
@@ -270,10 +270,10 @@ questions:
     options:
       - Brig Saleem Zia
       - GP Capt M.Y Khan
-      - Brig Saleem Zia
+      - Brig Muzaffar Ali Khan
       - Maj General Abid Latif Khan HI(M)
     answer: 1
-    explanation: "Captain Muhammad Yahiya Khan was the first Director General of the Airport Security Force (ASF) Tenure: July 1976 – April 1977 Sr Name of DG From To 1 GP Capt M.Y Khan Jul-76 Apr-77 2 Brig Saleem Zia Apr-77 Jul-77 3 Brig Muzaffar Ali Khan Jul-77 Jan-80 4 Brig Saleem Zia Jan-80 Oct-81 5 Brig Tariq Rafi Nov-81 Nov-86 6 Brig Khawar Latif But Nov-86 Dec-89 7 Brig Muneeb Ur Rehman Farooqui, SI(M) Dec-89 Dec-92 8 Brig Rashid Ali Malik Dec-92 Nov-96 9 Brig Manzoor Iqbal Bangesh Nov-96 Mar-99 10 Brig Naveed Nasar Khan 1-Apr-99 1-Jul-02 11 Brig Javed Iqbal Sattar 27-Jun-02 10-Feb-06 12 Brig Fiaz Ahmed Satti 10-Jan-06 30-Mar-09 13 Brig Sahir Aslam Butt 30-Mar-09 4-Jul-11 14 Brig Muhammad Azam Tiwana 10-Jan-11 29-Dec-14 15 Maj General Sohail Ahmad Khan, HI(M) Sep-14 Apr-17 16 Maj General Ali Abbas Hayder HI(M), S.BT May-17 29-Sep-18 17 Maj General Zafar ul Haq, HI(M) Oct-18 23-May-21 18 Maj General Abid Latif Khan HI(M) Jun-21 Present"
+    explanation: 'Captain Muhammad Yahiya Khan was the first Director General of the Airport Security Force (ASF) Tenure: July 1976 – April 1977 Sr Name of DG From To 1 GP Capt M.Y Khan Jul-76 Apr-77 2 Brig Saleem Zia Apr-77 Jul-77 3 Brig Muzaffar Ali Khan Jul-77 Jan-80 4 Brig Saleem Zia Jan-80 Oct-81 5 Brig Tariq Rafi Nov-81 Nov-86 6 Brig Khawar Latif But Nov-86 Dec-89 7 Brig Muneeb Ur Rehman Farooqui, SI(M) Dec-89 Dec-92 8 Brig Rashid Ali Malik Dec-92 Nov-96 9 Brig Manzoor Iqbal Bangesh Nov-96 Mar-99 10 Brig Naveed Nasar Khan 1-Apr-99 1-Jul-02 11 Brig Javed Iqbal Sattar 27-Jun-02 10-Feb-06 12 Brig Fiaz Ahmed Satti 10-Jan-06 30-Mar-09 13 Brig Sahir Aslam Butt 30-Mar-09 4-Jul-11 14 Brig Muhammad Azam Tiwana 10-Jan-11 29-Dec-14 15 Maj General Sohail Ahmad Khan, HI(M) Sep-14 Apr-17 16 Maj General Ali Abbas Hayder HI(M), S.BT May-17 29-Sep-18 17 Maj General Zafar ul Haq, HI(M) Oct-18 23-May-21 18 Maj General Abid Latif Khan HI(M) Jun-21 Present'
     keyConcept: Airport Security Force (ASF) Act 1975
     testedIn:
       - FPSC ASF Inspector

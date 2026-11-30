@@ -227,9 +227,9 @@ questions:
   - id: 16
     question: The UN will Celebrate its 81st Anniversary in which year?
     options:
-      - "2025"
-      - "2026"
-      - "2026"
+      - '2025'
+      - '2024'
+      - '2026'
       - None of these
     answer: 2
     explanation: The United Nations (UN) will celebrate its 81st anniversary in 2026. Marking eight decades since its founding on June 26, 1945. The UN Charter was signed in San Francisco on that date, officially establishing the organization. ***

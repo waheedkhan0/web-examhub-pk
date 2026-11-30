@@ -45,7 +45,7 @@ questions:
     question: A fixed territory in which authority can be exercised is?
     options:
       - Jurisprudence
-      - Juristic
+      - Juristic person
       - Juristic
       - Jurisdiction
     answer: 3

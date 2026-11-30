@@ -57,14 +57,14 @@ questions:
       - PPSC
       - FPSC
   - id: 4
-    question: Average of 10 values is 200. Sum of nine them is 1850. find 10th rule.
+    question: Average of 10 values is 200. Sum of nine of them is 1850. Find the 10th value.
     options:
-      - "200"
-      - "150"
-      - "200"
-      - "250"
+      - '200'
+      - '150'
+      - '100'
+      - '250'
     answer: 1
-    explanation: "Average of 10 values = 200 Total sum = Average × Number of values = 200 × 10 = 2000 Sum of 9 values = 1850 10th value = 2000 − 1850 = 150 1069.31x900.979 (Original: 1080x91"
+    explanation: Average of 10 values = 200 Total sum = Average × Number of values = 200 × 10 = 2000 Sum of 9 values = 1850 10th value = 2000 − 1850 = 150
     keyConcept: General Mathematics & Basic Arithmetic
     testedIn:
       - CSS GSA

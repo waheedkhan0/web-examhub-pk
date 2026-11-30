@@ -356,12 +356,12 @@ questions:
   - id: 27
     question: In a linear race of 500 m, A can beat B by 50 m and in a race of 600 m, B can beat C by 60 m. By how many metres will A beat C in a race of 400 m?
     options:
-      - "70"
-      - "68"
-      - "76"
-      - "72"
+      - '70'
+      - '68'
+      - '76'
+      - '72'
     answer: 2
-    explanation: 76 is the correct answer to “In a linear race of 500 m, A can beat B by 50 m and in a race of 600 m, B can beat C by 60 m. By how many metres will A beat C in a race of 400 m”. This question is standard in competitive examination syllabi for Races And Games.
+    explanation: 'When A runs 500 m, B runs 450 m, so A : B = 500 : 450 = 10 : 9. When B runs 600 m, C runs 540 m, so B : C = 600 : 540 = 10 : 9. Hence A : B : C = 100 : 90 : 81. In a 400 m race, C covers 400 × 81/100 = 324 m, so A beats C by 400 − 324 = 76 m.'
     keyConcept: Races And Games
     testedIn:
       - CSS

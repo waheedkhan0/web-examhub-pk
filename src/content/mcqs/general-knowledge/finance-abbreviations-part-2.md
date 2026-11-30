@@ -413,7 +413,7 @@ questions:
       - Flow and Surge
       - Financial Linked Systematic Assesment
     answer: 1
-    explanation: Foreign Liabilities and Assets Survey is the correct answer to “What is the full form of "FLAS"”. This question is standard in competitive examination syllabi for Finance Abbreviations.
+    explanation: FLAS stands for Foreign Liabilities and Assets Survey. In Pakistan it is compiled by the State Bank of Pakistan to record the country's external liabilities and assets, making it a key instrument for tracking the external position of the economy and its foreign-currency obligations.
     keyConcept: Finance Abbreviations
     testedIn:
       - PPSC
@@ -426,7 +426,7 @@ questions:
       - New Business Contracts
       - Native Business Credit
     answer: 1
-    explanation: Non-Banking Companies is the correct answer to “What is the full form of "NBC"”. This question is standard in competitive examination syllabi for Finance Abbreviations.
+    explanation: In this finance context NBC stands for Non-Banking Companies. These are firms that carry out financial activities such as lending, leasing, or investment management without holding a full banking licence, and they are regulated under a separate framework from commercial banks.
     keyConcept: Finance Abbreviations
     testedIn:
       - PPSC

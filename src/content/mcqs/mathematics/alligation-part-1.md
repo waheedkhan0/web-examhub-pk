@@ -57,12 +57,12 @@ questions:
   - id: 4
     question: In what ratio must a mixture of 30% alcohol strength be mixed with that of 50% alcohol strength so as to get a mixture of 45% alcohol strength?
     options:
-      - "1 : 2"
-      - "1 : 3"
-      - "2 : 1"
-      - "3 : 1"
+      - '1 : 2'
+      - '1 : 3'
+      - '2 : 1'
+      - '3 : 1'
     answer: 1
-    explanation: "1 : 3 is the correct answer to “In what ratio must a mixture of 30% alcohol strength be mixed with that of 50% alcohol strength so as to get a mixture of 45% alcohol strength”. This question is standard in competitive examination syllabi for Alligation."
+    explanation: 'Use alligation. The ratio of the weaker 30% mixture to the stronger 50% mixture is (50 − 45) : (45 − 30), which is 5 : 15 or 1 : 3. So mix one part of the 30% liquid with three parts of the 50% liquid to obtain the required 45% strength.'
     keyConcept: Alligation
     testedIn:
       - CSS

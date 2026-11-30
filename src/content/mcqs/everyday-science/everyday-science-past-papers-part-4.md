@@ -426,9 +426,9 @@ questions:
       - Femur
       - Stapes
       - Tibia
-      - Femur
+      - Sternum
     answer: 0
-    explanation: "The largest bone in the human body is th e femur (the thighbone) It is located in the upper leg, between the hip and the knee. It supports the weight of the body and helps you walk, run, and stand It is about 48 centimeters (18 inches) long . Additional information : The lowest part of the backbone is called the sacrum. The smallest bone is the stirrup (stapes). The strongest bone for its size is the lower jaw or mandible. Last updated by NA on 09-09-2026"
+    explanation: 'The largest bone in the human body is th e femur (the thighbone) It is located in the upper leg, between the hip and the knee. It supports the weight of the body and helps you walk, run, and stand It is about 48 centimeters (18 inches) long . Additional information : The lowest part of the backbone is called the sacrum. The smallest bone is the stirrup (stapes). The strongest bone for its size is the lower jaw or mandible. Last updated by NA on 09-09-2026'
     keyConcept: Everyday Science — Past Papers
     testedIn:
       - CSS

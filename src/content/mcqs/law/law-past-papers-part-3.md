@@ -61,7 +61,7 @@ questions:
     options:
       - Private defense
       - Protection of property
-      - Protection of property
+      - Public defense
       - Self defense
     answer: 0
     explanation: Section 96 PPC states that acts done in private defense are not offences. It provides a legal justification for protecting oneself or property. This right is subject to limitations under law. It applies in situations of immediate threat or danger. Last updated by NS on 16-April-2026

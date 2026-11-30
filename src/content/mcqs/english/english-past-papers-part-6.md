@@ -519,14 +519,14 @@ questions:
       - FPSC
       - CSS
   - id: 37
-    question: "Choose the correct sentence: A) I brought five dozens mangoes. B) I brought five dozen mangoes. C) I brought five dozen of mangoes. D) I brought five dozens of mangoes."
+    question: 'Choose the correct sentence: A) I brought five dozens mangoes. B) I brought five dozen mangoes. C) I brought five dozen of mangoes. D) I brought five dozens of mangoes.'
     options:
       - I brought five dozens mangoes.
-      - I brought five dozens mangoes.
+      - I brought five dozen mangoes.
       - I brought five dozen of mangoes.
       - I brought five dozens of mangoes.
     answer: 1
-    explanation: "I brought five dozen mangoes. After a s pecific number, dozen remains singular. Correct: five dozen mangoes. Incorrect: five dozens mangoes. We use “dozen of” when the quantity is not preceded by a specific number."
+    explanation: 'I brought five dozen mangoes. After a s pecific number, dozen remains singular. Correct: five dozen mangoes. Incorrect: five dozens mangoes. We use “dozen of” when the quantity is not preceded by a specific number.'
     keyConcept: General English — Past Papers
     testedIn:
       - PPSC

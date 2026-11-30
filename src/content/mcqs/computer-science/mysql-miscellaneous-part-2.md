@@ -44,12 +44,12 @@ questions:
   - id: 3
     question: Which of the following characters cannot be used as a delimiter?
     options:
-      - ","
+      - ','
       - .
-      - ""
+      - ;
       - \
     answer: 3
-    explanation: ", → The comma character is commonly used as a delimiter, especially in contexts like separating column names in SQL queries or values in CSV (Comma-Separated Values) files. . → The period character is not typically used as a delimiter in SQL queries; instead, it is often used in contexts like specifying schema.table or table.column in SQL statements. ; → The semicolon character is widely used as a delimiter to terminate SQL statements in MySQL and many other SQL database systems. \\ → The backslash character is not used as a delimiter in SQL queries; it's often used for escaping special characters or indicating special sequences in strings. Therefore, the character that cannot be used as a delimiter is Option D: ."
+    explanation: ', → The comma character is commonly used as a delimiter, especially in contexts like separating column names in SQL queries or values in CSV (Comma-Separated Values) files. . → The period character is not typically used as a delimiter in SQL queries; instead, it is often used in contexts like specifying schema.table or table.column in SQL statements. ; → The semicolon character is widely used as a delimiter to terminate SQL statements in MySQL and many other SQL database systems. \ → The backslash character is not used as a delimiter in SQL queries; it''s often used for escaping special characters or indicating special sequences in strings. Therefore, the character that cannot be used as a delimiter is Option D: .'
     keyConcept: Mysql Miscellaneous
     testedIn:
       - PPSC
@@ -461,12 +461,12 @@ questions:
   - id: 36
     question: The character that the MySQL client program recognizes as a statement delimiter is . . . . . . . .
     options:
-      - ":"
+      - ':'
       - .
-      - ""
-      - ","
+      - ;
+      - ','
     answer: 2
-    explanation: ": → This option is incorrect. The colon (:) character is not recognized as a statement delimiter by the MySQL client program. It's not a standard delimiter in MySQL. . → This option is incorrect. The period (.) character is not recognized as a statement delimiter by the MySQL client program. It's typically used as a separator in schema-qualified object names, such as database_name.table_name. ; → This is the correct option. The semicolon (;) character is universally recognized as the statement delimiter in MySQL. It signifies the end of an SQL statement and is required to execute statements correctly. , → This option is incorrect. The comma (,) character is not recognized as a statement delimiter by the MySQL client program. It's used to separate values in a list or columns in a SELECT statement's column list. Therefore, the character recognized by the MySQL client program as a statement delimiter is Option C: ; ."
+    explanation: ': → This option is incorrect. The colon (:) character is not recognized as a statement delimiter by the MySQL client program. It''s not a standard delimiter in MySQL. . → This option is incorrect. The period (.) character is not recognized as a statement delimiter by the MySQL client program. It''s typically used as a separator in schema-qualified object names, such as database_name.table_name. ; → This is the correct option. The semicolon (;) character is universally recognized as the statement delimiter in MySQL. It signifies the end of an SQL statement and is required to execute statements correctly. , → This option is incorrect. The comma (,) character is not recognized as a statement delimiter by the MySQL client program. It''s used to separate values in a list or columns in a SELECT statement''s column list. Therefore, the character recognized by the MySQL client program as a statement delimiter is Option C: ; .'
     keyConcept: Mysql Miscellaneous
     testedIn:
       - PPSC

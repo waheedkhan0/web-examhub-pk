@@ -32,11 +32,11 @@ questions:
     question: Which character is used to indicate the end of a statement in C?
     options:
       - .
-      - ""
-      - ":"
-      - ","
+      - ;
+      - ':'
+      - ','
     answer: 1
-    explanation: "The character used to indicate the end of a statement in C is ; . This semicolon is a crucial part of C syntax as it separates statements and tells the compiler where one statement ends and the next one begins. So, the correct answer is: Option B: ; In C programming, you terminate a statement with a semicolon. For example: #include <stdio.h> int main() { int x = 5; printf(\"Hello, World!\"); return 0; } In the above code, the semicolon at the end of each line signifies the end of the respective statement."
+    explanation: 'The character used to indicate the end of a statement in C is ; . This semicolon is a crucial part of C syntax as it separates statements and tells the compiler where one statement ends and the next one begins. So, the correct answer is: Option B: ; In C programming, you terminate a statement with a semicolon. For example: #include <stdio.h> int main() { int x = 5; printf("Hello, World!"); return 0; } In the above code, the semicolon at the end of each line signifies the end of the respective statement.'
     keyConcept: C Fundamentals
     testedIn:
       - FPSC
@@ -213,12 +213,12 @@ questions:
   - id: 16
     question: Which character is used to represent a comment in C code?
     options:
-      - "#"
+      - '#'
       - //
       - /*
-      - ""
+      - ;
     answer: 1
-    explanation: "The character used to represent a comment in C code is Option B: // . In C, the double forward slash ( // ) is used to begin a single-line comment. Comments are used for adding explanations or notes within the code that are ignored by the compiler and are solely for human readability. So, the correct answer is: Option B: // Here's an example of a single-line comment in C: int main() { // This is a single-line comment printf(\"Hello, World!\"); return 0; }"
+    explanation: 'The character used to represent a comment in C code is Option B: // . In C, the double forward slash ( // ) is used to begin a single-line comment. Comments are used for adding explanations or notes within the code that are ignored by the compiler and are solely for human readability. So, the correct answer is: Option B: // Here''s an example of a single-line comment in C: int main() { // This is a single-line comment printf("Hello, World!"); return 0; }'
     keyConcept: C Fundamentals
     testedIn:
       - FPSC

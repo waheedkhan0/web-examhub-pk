@@ -478,7 +478,7 @@ questions:
       - Technology and Product
       - Trading and Packaging
     answer: 0
-    explanation: Targeted Accounts Program is the correct answer to “What is the full form of "TAP"”. This question is standard in competitive examination syllabi for Marketing Abbreviations.
+    explanation: Here TAP means Targeted Accounts Program. It is a sales-coverage model in which the sales force is organised around a set of specific, carefully selected accounts rather than around broad geographic territories, so each team concentrates on the most valuable prospects.
     keyConcept: Marketing Abbreviations
     testedIn:
       - PPSC
@@ -491,7 +491,7 @@ questions:
       - Consumer Location System
       - Consumer Level System
     answer: 2
-    explanation: Consumer Location System is the correct answer to “What is the full form of "CLS"”. This question is standard in competitive examination syllabi for Marketing Abbreviations.
+    explanation: CLS stands for Consumer Location System. It is a marketing reference for systems that track or segment consumers by geographic location, allowing campaigns, promotions, and store-level messaging to be tailored to where the customers actually are.
     keyConcept: Marketing Abbreviations
     testedIn:
       - PPSC
@@ -504,7 +504,7 @@ questions:
       - Suspects Prospects Opportunities Customers
       - Sales and Promotional Offers for Consumers
     answer: 2
-    explanation: Suspects Prospects Opportunities Customers is the correct answer to “What is the full form of "SPOC"”. This question is standard in competitive examination syllabi for Marketing Abbreviations.
+    explanation: SPOC stands for Suspects, Prospects, Opportunities, Customers. It is the classic sales-funnel taxonomy that sorts a pipeline into the four successive stages a lead passes through, moving from an unqualified suspect toward a converted customer.
     keyConcept: Marketing Abbreviations
     testedIn:
       - PPSC
@@ -517,7 +517,7 @@ questions:
       - Department for Marketing
       - Maintain Dividend Factor
     answer: 1
-    explanation: Media Data Form is the correct answer to “What is the full form of "MDF"”. This question is standard in competitive examination syllabi for Marketing Abbreviations.
+    explanation: MDF here refers to the Media Data Form. In a marketing context it is the standard form or data structure used to capture and report media-placement details — which medium, when it ran, and the resulting coverage — so campaign performance can be measured.
     keyConcept: Marketing Abbreviations
     testedIn:
       - PPSC

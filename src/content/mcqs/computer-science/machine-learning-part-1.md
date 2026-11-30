@@ -508,12 +508,12 @@ questions:
   - id: 39
     question: The probability that a person owns a sports car given that they subscribe to automotive magazine is 40%. We also know that 3% of the adult population subscribes to automotive magazine. The probability of a person owning a sports car given that they don't subscribe to automotive magazine is 30%. Use this information to compute the probability that a person subscribes to automotive magazine given that they own a sports car
     options:
-      - "0.0398"
-      - "0.0389"
-      - "0.0368"
-      - "0.0396"
+      - '0.0398'
+      - '0.0389'
+      - '0.0368'
+      - '0.0396'
     answer: 3
-    explanation: 0.0396 is the correct answer to “The probability that a person owns a sports car given that they subscribe to automotive magazine is 40%. We also know that 3% of the adult population subscribes to automotive magazine. The probability of a person owning a sports car given that they don't subscribe to automotive magazine is 30%. Use this information to compute the probability that a person subscribes to automotive magazine given that they own a sports car”. This question is standard in competitive examination syllabi for Machine Learning.
+    explanation: Apply Bayes' theorem. First find P(owns) = P(owns|subs)P(subs) + P(owns|not)P(not) = 0.40(0.03) + 0.30(0.97) = 0.303. Then P(subs|owns) = P(owns|subs)P(subs) / P(owns) = 0.012 / 0.303, which is about 0.0396, so a sports-car owner has only roughly a 4% chance of subscribing to the magazine.
     keyConcept: Machine Learning
     testedIn:
       - PPSC
@@ -526,7 +526,7 @@ questions:
       - identify the model which gives the best performance using the greedy approximation (option (b)) with the smallest partition scheme
       - identify the model which gives performance close to the best greedy approximation performance (option (b)) with the smallest partition scheme
     answer: 1
-    explanation: identify the best approximation of the above by the greedy approach (to identifying the partitions) is the correct answer to “Which among the following statements best describes our approach to learning decision trees”. This question is standard in competitive examination syllabi for Machine Learning.
+    explanation: Enumerating every possible partition of the input space is computationally intractable, so the tree is built one split at a time. At each step the algorithm greedily chooses the partition that best fits the data, which is exactly what is meant by identifying the best approximation through the greedy approach to finding the partitions.
     keyConcept: Machine Learning
     testedIn:
       - PPSC

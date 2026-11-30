@@ -244,9 +244,9 @@ questions:
       - Interpreter
       - Compiler
       - CPU
-      - Interpreter
+      - Assembler
     answer: 0
-    explanation: "A computer program that translates one program instruction at a time into machine language is called an Interpreter . Interpreters are commonly associated with languages such as Python, JavaScript, and BASIC . Additional information : Compiler : Translates the complete program before execution. Assembler : Converts assembly language into machine code. Machine Language : Uses binary instructions understood directly by the computer."
+    explanation: 'A computer program that translates one program instruction at a time into machine language is called an Interpreter . Interpreters are commonly associated with languages such as Python, JavaScript, and BASIC . Additional information : Compiler : Translates the complete program before execution. Assembler : Converts assembly language into machine code. Machine Language : Uses binary instructions understood directly by the computer.'
     keyConcept: General Science — Past Papers
     testedIn:
       - CSS GSA

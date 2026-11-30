@@ -412,10 +412,10 @@ questions:
     options:
       - Khanpur Shansi
       - Khan Garh Gujjar Kot
-      - Khan Garh Gujjar Kot
+      - Lahore
       - None of these
     answer: 0
-    explanation: "Old name: Khanpur Shansi . Famous industries: Utensils, iron products, safes, and rice processing . Location: Punjab, Pakistan . Popular title: City of Wrestlers ."
+    explanation: 'Old name: Khanpur Shansi . Famous industries: Utensils, iron products, safes, and rice processing . Location: Punjab, Pakistan . Popular title: City of Wrestlers .'
     keyConcept: Pakistan Studies — Commission Past Papers
     testedIn:
       - PPSC

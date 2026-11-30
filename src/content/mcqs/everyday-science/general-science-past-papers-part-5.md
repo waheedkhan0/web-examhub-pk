@@ -145,7 +145,7 @@ questions:
     options:
       - 200gm
       - 20g
-      - 200gm
+      - 2000g
       - None of these
     answer: 0
     explanation: 1 kilogram (Kg) = 1000 grams (g) So, 0.2 Kg = 0.2 × 1000 g = 200 g Mass is a measure of matter in an object.

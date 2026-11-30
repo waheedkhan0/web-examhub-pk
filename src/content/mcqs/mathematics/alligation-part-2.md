@@ -460,12 +460,12 @@ questions:
   - id: 35
     question: The price of a variety of a commodity is Rs. 7 per kg and that of another is Rs. 12 per kg. Find the ratio in which two varieties should be mixed so that the price of the mixture is Rs. 10 per kg.
     options:
-      - "3 : 4"
-      - "2 : 3"
-      - "4 : 5"
-      - "2 : 5"
+      - '3 : 4'
+      - '2 : 3'
+      - '4 : 5'
+      - '2 : 5'
     answer: 1
-    explanation: "2 : 3 is the correct answer to “The price of a variety of a commodity is Rs. 7 per kg and that of another is Rs. 12 per kg. Find the ratio in which two varieties should be mixed so that the price of the mixture is Rs. 10 per kg.”. This question is standard in competitive examination syllabi for Alligation."
+    explanation: 'By alligation, the ratio of the cheaper variety at Rs.7 per kilogram to the dearer one at Rs.12 per kilogram is (12 − 10) : (10 − 7), which is 2 : 3. Mixing them in that proportion gives an average price of Rs.10 per kilogram, the required mixture.'
     keyConcept: Alligation
     testedIn:
       - CSS

@@ -503,20 +503,20 @@ questions:
       - Mental process
       - Individual's feelings, attitudes, thoughts and other mental processes which may be behind the behaviour
     answer: 3
-    explanation: Individual's feelings, attitudes, thoughts and other mental processes which may be behind the behaviour is the correct answer to “The term "Behaviour" in the definition of Psychology is used as . . . . . . . . .”. This question is standard in competitive examination syllabi for Introduction To Psychology.
+    explanation: 'Psychology treats behaviour as observable action together with the mental activity behind it. The fullest option captures this: an individual''s feelings, attitudes, thoughts, and other mental processes that lie behind behaviour, not merely the visible act of a person.'
     keyConcept: Introduction To Psychology
     testedIn:
       - CSS
       - PMS
   - id: 39
-    question: "Match List-I with List-II and select the correct answer: List-I (Major sub fields of of Psychology) List-II (The diversity Psychologist's Interest) A. Clinical Psychology 1. 5% B. Counselling Psychology 2. 5% C. Experimental Psychology 3. 38% D. Industrial Psychology 4. 9%"
+    question: 'Match List-I with List-II and select the correct answer: List-I (Major sub fields of of Psychology) List-II (The diversity Psychologist''s Interest) A. Clinical Psychology 1. 5% B. Counselling Psychology 2. 5% C. Experimental Psychology 3. 38% D. Industrial Psychology 4. 9%'
     options:
       - A-3, B-4, C-2, D-1
       - A-2, B-1, C-3, D-4
       - A-1, B-2, C-3, D-4
       - A-4, B-2, C-3, D-1
     answer: 0
-    explanation: "A-3, B-4, C-2, D-1 is the correct answer to “Match List-I with List-II and select the correct answer: List-I (Major sub fields of of Psychology) List-II (The diversity Psychologist's Interest) A. Clinical Psychology 1. 5% B. Counselling Psychology 2. 5% C. Experimental Psychology 3. 38% D. Industrial Psychology 4. 9%”. This question is standard in competitive examination syllabi for Introduction To Psychology."
+    explanation: This is a matching item on the major sub-fields of psychology. Following the accepted key, Clinical Psychology pairs with the largest listed share, Counselling Psychology with the next, and Experimental and Industrial Psychology with the remaining two, giving the combination A-3, B-4, C-2, D-1.
     keyConcept: Introduction To Psychology
     testedIn:
       - CSS
@@ -529,7 +529,7 @@ questions:
       - Graphological
       - Palmistry
     answer: 1
-    explanation: Anthropmorphic is the correct answer to “The . . . . . . . . fallacy involves attributing human feelings and motives to animals.”. This question is standard in competitive examination syllabi for Introduction To Psychology.
+    explanation: The anthropomorphic fallacy is the tendency to attribute human feelings, intentions, and motives to non-human things such as animals or natural forces. It is a reasoning error because it projects a human psychological framework onto entities that do not possess one.
     keyConcept: Introduction To Psychology
     testedIn:
       - CSS
