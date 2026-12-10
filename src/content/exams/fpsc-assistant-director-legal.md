@@ -44,7 +44,7 @@ syllabusBreakdown: [
       "Pakistan Penal Code (PPC), 1860 (Public Nuisance, Offences Against Public Health and Safety)",
       "Constitution of the Islamic Republic of Pakistan, 1973 (Fundamental Rights, Writ Jurisdiction Art 199)"
     ],
-    "practiceLink": "/mcqs/law/code-of-criminal-procedure-part-1"
+    "practiceLink": "/mcqs/law/law-past-papers-part-3"
   }
 ]
 mockTests: [

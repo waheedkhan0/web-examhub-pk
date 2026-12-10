@@ -35,7 +35,7 @@ syllabusBreakdown: [
       "Parole Regulations: The Good Conduct Prisoners' Probational Release Act, 1926 & Parole Board procedures",
       "Juvenile Justice: The Juvenile Justice System Act (JJSA), 2018 (Juvenile Courts, Diversion, Observation Homes, Rehabilitation Centers)"
     ],
-    "practiceLink": "/mcqs/sociology/social-institutions-part-1"
+    "practiceLink": "/mcqs/law/law-past-papers-part-3"
   }
 ]
 mockTests: [

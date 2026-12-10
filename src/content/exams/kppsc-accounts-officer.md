@@ -33,7 +33,7 @@ syllabusBreakdown: [
       "Financial Management: Time value of money, NPV, IRR, payback period, working capital management, financial ratios (Liquidity, Solvency, Profitability)",
       "Taxation & Public Finance: Sales tax, withholding income tax rules in Pakistan, royalty collections on minerals, treasury rules"
     ],
-    "practiceLink": "/mcqs/accounting/accounting-fundamentals-part-1"
+    "practiceLink": "/mcqs/accounting/accounting-additional-part-1"
   }
 ]
 mockTests: [

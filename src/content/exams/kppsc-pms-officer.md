@@ -40,7 +40,7 @@ syllabusBreakdown: [
       "Current Affairs: China-Pakistan Economic Corridor (CPEC), Foreign Policy, Afghanistan Relations, Climate Action in KP",
       "Khyber Pakhtunkhwa Geopolitics: Merged Tribal Districts (NMDs) integration, hydropower, mineral resources"
     ],
-    "practiceLink": "/mcqs/pakistan-studies/pakistan-studies-past-papers-part-1"
+    "practiceLink": "/mcqs/pakistan-studies/pak-study-past-papers-part-1"
   },
   {
     "part": "Compulsory Paper 6 (100 Marks)",
@@ -48,7 +48,7 @@ syllabusBreakdown: [
     "marks": "100 Marks",
     "description": "Core concepts of Islam, Quranic worldview, Seerah of the Holy Prophet (PBUH), Islamic governance system, and comparative human rights.",
     "topics": ["Pillars of Islam", "Seerah of Holy Prophet (PBUH) in Medina", "Islamic Legal System (Ijma, Qiyas, Ijtihad)", "Human Rights in Islam vs Universal Declaration of Human Rights", "Islamic Economic Principles (Zakat, Riba-free Banking)"],
-    "practiceLink": "/mcqs/islamiat/islamiat-past-papers-part-1"
+    "practiceLink": "/mcqs/islamiat/islamic-studies-past-papers-part-1"
   }
 ]
 mockTests: [

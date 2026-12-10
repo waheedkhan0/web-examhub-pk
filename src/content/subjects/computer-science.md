@@ -741,13 +741,21 @@ subtopics:
     questionCount: 40
 ---
 
-## Computer Science & IT: Modern Administrative Essentials
+## Computer Science & IT: Modern Administrative & Technical Essentials
 
-With civil administration and public service delivery rapidly transitioning to e-governance systems in Pakistan, public service commissions have made IT literacy a mandatory examination component.
+With federal and provincial departments transitioning to e-governance, digital record-keeping, and automated public-service delivery, **Computer Science and Information Technology** has become a permanent 10–15% pillar in PPSC, FPSC, KPPSC, and NTS general recruitment papers — and the core 80–100% syllabus for **Computer Operator (BS-16), Assistant Director IT, Lecturer Computer Science, and Software/Network Engineer** posts.
 
-### Key Examination Focus
+### Key Examination Focus Areas
 
-- **Productivity Software:** Standard Microsoft Word, Excel, and PowerPoint shortcuts, spreadsheet formulas (VLOOKUP, SUMIF, nested functions), and document formatting.
-- **Hardware Architecture & Storage:** Memory hierarchies (Registers, L1/L2/L3 Cache, RAM, ROM, SSDs), CPU fetch-execute cycles, and bus systems.
-- **Networking & Protocols:** The 7-layer OSI model, TCP/IP stack, IP addressing (IPv4 vs. IPv6), DNS resolution, SSL/TLS certificates, and cybersecurity concepts (firewalls, malware, phishing).
+- **Productivity Software & MS Office Shortcuts:** High-frequency Microsoft Word, Excel, and PowerPoint keyboard shortcuts (`Ctrl+K`, `F2`, `F4`, `Alt+=`), Excel formulas (`VLOOKUP`, `SUMIF`, `COUNTIF`, `IF`), mail merge, and document formatting.
+- **Computer Architecture & Memory Hierarchy:** CPU fetch-decode-execute cycle, ALU/CU roles, registers, L1/L2/L3 cache, RAM vs. ROM (SRAM, DRAM, EEPROM), SSD vs. HDD storage, and system buses.
+- **Operating Systems & Process Management:** CPU scheduling (FCFS, SJF, Round Robin), deadlocks (Coffman conditions), virtual memory, paging, and Linux/Windows file-system basics.
+- **Database Management Systems (DBMS) & SQL:** Normalization (1NF, 2NF, 3NF, BCNF), ER diagrams, primary/foreign keys, ACID properties, and SQL queries (`JOIN`, `GROUP BY`, `HAVING`).
+- **Networking, Protocols & Cybersecurity:** The 7-layer OSI model, TCP/IP stack, IPv4/IPv6 addressing, DNS, HTTP/HTTPS, SMTP, SSL/TLS, firewalls, symmetric vs. asymmetric encryption, and common attack vectors (phishing, SQL injection, DDoS).
+- **Data Structures & Algorithms:** Stacks, queues, trees (BST, AVL, B-Trees), heaps, hashing, graph traversals (BFS/DFS), and Big-O time/space complexity.
+
+### Study Approach by Target Exam
+
+- **For One-Paper GK / Computer Operator Tests:** Prioritize MS Office shortcuts, basic hardware/memory units, networking ports/protocols, and past-paper IT sets.
+- **For Lecturer / Technical Officer Tests:** Focus deeply on Data Structures, Operating Systems, DBMS normalization, and Software Engineering SDLC models.
 

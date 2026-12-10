@@ -43,7 +43,7 @@ syllabusBreakdown: [
       "Basic Arithmetic & Computer/IT Skills: Ratios, percentages, averages, MS Office (Word, Excel, PowerPoint), email protocols",
       "FIA Departmental Knowledge: The FIA Act, 1974 & FIA (Inquiry and Investigation) Rules, 1975 (Powers, Jurisdiction, Schedule Offences)"
     ],
-    "practiceLink": "/mcqs/human-resource-management/hrm-fundamentals-part-1"
+    "practiceLink": "/mcqs/management/human-resource-management-hrm-part-1"
   }
 ]
 mockTests: [

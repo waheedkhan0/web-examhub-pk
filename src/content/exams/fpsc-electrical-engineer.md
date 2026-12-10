@@ -46,7 +46,7 @@ syllabusBreakdown: [
       "Use of Specialized Diagnostic Test Equipment (Oscilloscopes, Spectrum Analyzers, Multimeters, Defibrillator Testers)",
       "RF Devices (Transmission Lines, Waveguides, Antennas, RF EMI/EMC Shielding in Medical Equipment)"
     ],
-    "practiceLink": "/mcqs/electronics-engineering/electronic-devices-and-circuits-part-1"
+    "practiceLink": "/mcqs/electronics-engineering/radio-receivers"
   }
 ]
 mockTests: [

@@ -49,7 +49,7 @@ syllabusBreakdown: [
       "Everyday Science: Human body organs, vitamins, solar system, basic measurements",
       "Current Affairs: National leaders, regional news, sports events, international organizations"
     ],
-    "practiceLink": "/mcqs/general-knowledge/world-geography-part-1"
+    "practiceLink": "/mcqs/general-knowledge/basic-general-knowledge-part-1"
   },
   {
     "part": "Paper 4 (50 Marks)",

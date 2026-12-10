@@ -413,9 +413,9 @@ questions:
   - id: 31
     question: Which of following is not a valid name for a C variable?
     options:
-      - Examveda
-      - Exam_veda
-      - Exam veda
+      - ExamHub
+      - Exam_hub
+      - Exam hub
       - Both A and B
       - None of these
     answer: 2

@@ -35,7 +35,7 @@ syllabusBreakdown: [
       "Sampling Techniques: Simple Random Sampling (with/without replacement), Stratified Random Sampling, Systematic Sampling, Cluster Sampling",
       "Regression, Correlation & Time Series: OLS assumptions, Pearson's r, Spearman's rank correlation, components of time series"
     ],
-    "practiceLink": "/mcqs/agriculture/agricultural-statistics-part-1"
+    "practiceLink": "/mcqs/agriculture/agronomy-part-1"
   }
 ]
 mockTests: [

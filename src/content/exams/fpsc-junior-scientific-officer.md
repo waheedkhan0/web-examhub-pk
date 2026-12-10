@@ -48,7 +48,7 @@ syllabusBreakdown: [
       "Chromosomes & Chromatin (Nucleosomes, Histones, Epigenetic Modifications)",
       "Denaturation & Renaturation (Melting Temperature Tm, Cot Curve Analysis, Hyperchromic Effect)"
     ],
-    "practiceLink": "/mcqs/biotechnology/recombinant-dna-technology-part-1"
+    "practiceLink": "/mcqs/biology/cell-biology-part-7"
   }
 ]
 mockTests: [

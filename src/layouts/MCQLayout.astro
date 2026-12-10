@@ -80,6 +80,23 @@ const canonicalUrl = `https://examhub.pk/mcqs/${subject}/${topic}`;
 const prevUrl = prevPart ? `https://examhub.pk/mcqs/${prevPart.subject}/${prevPart.topic}` : undefined;
 const nextUrl = nextPart ? `https://examhub.pk/mcqs/${nextPart.subject}/${nextPart.topic}` : undefined;
 const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] : null;
+const uniqueConcepts = Array.from(
+  new Set(
+    questions
+      .map((q) => q.keyConcept?.trim())
+      .filter((c): c is string => Boolean(c))
+  )
+).slice(0, 12);
+const uniqueTips = Array.from(
+  new Set(
+    questions
+      .map((q) => q.examTip?.trim())
+      .filter((t): t is string => Boolean(t))
+  )
+).slice(0, 4);
+const hasLatex = questions.some((q) =>
+  /\$\$|\\frac|\\sqrt|\\sum|\\int|\\\(|\\\[/.test(`${q.question} ${q.options.join(' ')} ${q.explanation}`)
+);
 ---
 
 <BaseLayout
@@ -281,6 +298,44 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
       </div>
     )}
 
+    <!-- Visible Study Notes & Key Concepts Summary -->
+    <section class="mt-8 p-6 bg-white border border-slate-200 rounded-2xl shadow-2xs">
+      <h2 class="text-lg font-bold text-slate-900 mb-2">
+        Study Notes &amp; Key Concepts: {topicName}
+      </h2>
+      <p class="text-sm text-slate-600 leading-relaxed mb-4">
+        This {difficulty.toLowerCase()} practice set covers <strong>{totalQuestions}</strong> {subjectName} questions on <strong>{topicName}</strong>, tailored for candidates preparing for {targetExams.join(', ')}. Use <strong>Instant Study</strong> mode above to check each worked explanation immediately after answering, or switch to <strong>Mock Test</strong> mode to simulate timed exam conditions.
+      </p>
+
+      {uniqueConcepts.length > 0 && (
+        <div class="mb-4">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
+            Core Concepts Tested
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            {uniqueConcepts.map((concept) => (
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium border border-slate-200/80">
+                {concept}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {uniqueTips.length > 0 && (
+        <div class="mt-4 pt-4 border-t border-slate-100">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
+            Exam Preparation Notes
+          </h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-600">
+            {uniqueTips.map((tip) => (
+              <li>{tip}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+
     <!-- Pedagogical Guidance Box -->
     <section class="mt-8 p-6 bg-slate-50 border border-slate-200 rounded-2xl">
       <h3 class="font-bold text-slate-900 text-sm mb-2 flex items-center gap-2">
@@ -441,4 +496,27 @@ const fallbackNextSet = relatedSets && relatedSets.length > 0 ? relatedSets[0] :
       }
     ]
   })} />
+
+  {hasLatex && (
+    <>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+      <script is:inline defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+      <script is:inline defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+      <script is:inline>
+        window.addEventListener('DOMContentLoaded', function () {
+          if (typeof renderMathInElement === 'function') {
+            var target = document.getElementById('mcq-interactive-container') || document.body;
+            renderMathInElement(target, {
+              delimiters: [
+                { left: '$$', right: '$$', display: false },
+                { left: '\\(', right: '\\)', display: false },
+                { left: '\\[', right: '\\]', display: true }
+              ],
+              throwOnError: false
+            });
+          }
+        });
+      </script>
+    </>
+  )}
 </BaseLayout>

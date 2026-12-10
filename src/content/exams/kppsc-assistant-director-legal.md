@@ -34,7 +34,7 @@ syllabusBreakdown: [
       "Code of Criminal Procedure (CrPC), 1898: Summary trials, challan submission for traffic and transport violations, magistrate powers",
       "Administrative Law & Constitutional Law: Natural Justice (*Audi Alteram Partem*), Ultra Vires doctrine, Writ Jurisdiction under Article 199"
     ],
-    "practiceLink": "/mcqs/law/motor-vehicle-act-part-1"
+    "practiceLink": "/mcqs/law/law-past-papers-part-3"
   }
 ]
 mockTests: [

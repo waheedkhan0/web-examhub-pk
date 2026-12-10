@@ -277,12 +277,22 @@ subtopics:
 
 ## Analytical & Logical Reasoning: Exam Syllabus & Strategy
 
-Welcome to the **Analytical & Logical Reasoning** preparation hub on ExamHub.pk. This section covers syllabus requirements for competitive examinations across Pakistan, including NTS, CSS, PPSC, FPSC, PMS, HEC-HAT.
+Analytical and Logical Reasoning is one of the highest-leverage sections in Pakistani competitive and university admission exams, carrying **15–35% weightage** in **NTS NAT, NTS GAT General, HEC HAT, CSS General Science & Ability (GSA), and FPSC/PPSC screening tests**. Unlike rote-memory subjects, reasoning scores depend on repeatable problem-solving frameworks rather than memorization.
 
-### Syllabus Scope & Preparation Strategy
-- Master conceptual foundations before testing speed with interactive MCQ drills.
-- Focus on high-frequency topics and past paper recurring themes.
-- Carefully review detailed answer explanations to understand distractor rationale.
+### Core Question Categories Tested
+
+- **Logic Games & Analytical Scenarios:** Seating arrangements (linear and circular), scheduling, grouping/team selection, and multi-condition constraint puzzles where one setup drives 4–5 linked questions.
+- **Series & Pattern Recognition:** Number series (prime differences, alternating progressions, squares/cubes), letter series, and continuous alphanumeric patterns.
+- **Coding-Decoding & Symbol Logic:** Letter-shift ciphers, reverse-alphabet mapping, and conditional operator substitutions.
+- **Blood Relations & Direction Sense:** Multi-generation family trees and cardinal-direction path tracking using Pythagoras' theorem.
+- **Syllogisms, Arguments & Critical Reasoning:** Venn-diagram validity checks, strong vs. weak arguments, and assumption/conclusion evaluation.
+- **Data Interpretation:** Reading bar charts, pie charts, and comparative tables for percentage growth, ratios, and averages.
+
+### Proven Test-Day Strategy
+
+1. **Diagram Every Constraint First:** Never hold 5–6 conditions in your head. Sketch a quick table, slot line, or family tree before looking at the options.
+2. **Eliminate Violating Choices:** In logic games, checking each option against the strictest constraint often eliminates 2–3 choices in under 15 seconds.
+3. **Time-Box Difficult Puzzles:** If a single standalone series or puzzle stalls you for more than 75 seconds, mark it and move on so you don't sacrifice easy verbal or data-interpretation marks.
 
 ### Question Bank & Practice Sets
-Practice topic-wise interactive MCQs below with immediate scoring and pedagogical feedback.
+Practice topic-wise interactive MCQs below with immediate scoring and step-by-step worked solutions.
