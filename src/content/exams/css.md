@@ -28,5 +28,15 @@ The examination is systematically structured into four core evaluation phases:
 
 ### Essential Strategic Advice for Aspirants
 
-Success in CSS demands academic rigor rather than superficial memorization. The examiner reports consistently criticize candidate papers for rote-learned clichés, weak grammatical syntax, and absence of analytical argument. Make reading standard international periodicals (such as Foreign Affairs and The Economist) and daily domestic editorials (Dawn) a daily discipline.
+Success in CSS demands academic rigor rather than superficial memorization. The examiner reports consistently criticize candidate papers for rote-learned clichés, weak grammatical syntax, and absence of analytical argument. Make reading standard international periodicals (such as *Foreign Affairs* and *The Economist*) and daily domestic editorials (*Dawn*) a daily discipline.
 
+### Practical 6-to-9-Month Preparation Roadmap
+
+1. **Foundation & MPT Readiness (Months 1–2):** Build consistent habits in English grammar, vocabulary, Urdu comprehension, Islamiat fundamentals, and quantitative reasoning. Complete timed practice sets on ExamHub's [English](/subjects/english), [Mathematics](/subjects/mathematics), and [Analytical Reasoning](/subjects/analytical-reasoning) hubs to keep speed and accuracy sharp.
+2. **Compulsory Core Depth (Months 3–5):** Draft structured outlines for English Essay, practice weekly precis writing and comprehension passages, and compile issue-based notes for Current Affairs and Pakistan Affairs linked to constitutional articles, treaties, and verified economic indicators.
+3. **Optional Subject Mastery (Months 5–7):** Choose optional subjects based on your academic background, overlapping syllabus value, and genuine interest rather than rumors of "high scoring" subjects. Balance theoretical frameworks with Pakistan-specific case studies.
+4. **Past Papers & Full-Length Mock Writing (Months 7–9):** Practice writing complete three-hour papers under exam conditions. Focus on legibility, concise headings, evidence-backed paragraphs, and strict time allocation across questions.
+
+### Official Verification
+
+Exam rules, age limits, fee schedules, group allocations, and syllabi are governed exclusively by the [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/). Always download the latest CSS rules and syllabus PDF directly from FPSC before applying or finalizing optional subjects.

@@ -89,3 +89,17 @@ The screening test comprises 45 objective MCQs based on:
 - **Constitutional Writs (Article 199):**
   - Writs of Mandamus, Prohibition, and Certiorari against public statutory regulators.
 - **Civil Procedure (CPC):** Notice under Section 80 CPC before instituting suits against government departments, and bar on injunctions interfering with public infrastructure under Order 39.
+
+---
+
+### High-Yield Preparation Strategy for Legal Candidates
+
+- **Read Bare Acts Directly:** Departmental legal screening tests frequently lift exact phrases, section numbers, and exceptions from bare acts rather than textbook summaries. Focus on the Provincial Motor Vehicles Ordinance 1965, CPC 1908, CrPC 1898, and Qanun-e-Shahadat Order 1984.
+- **Distinguish Statutory Authorities & Remedies:** Be ready to differentiate appellate, revisional, and review jurisdictions, as well as the specific grounds for issuing writs of *Mandamus*, *Prohibition*, *Certiorari*, *Quo Warranto*, and *Habeas Corpus* under Article 199 of the Constitution.
+- **Practice Core Legal MCQs:** Reinforce procedural codes and constitutional principles using ExamHub's [Law](/subjects/law) subject hub alongside past paper practice sets.
+- **Time Management (45 MCQs / 45 Minutes):** Read negation words (*except*, *unless*, *not*, *shall not*) carefully—legal MCQs often hinge on a single statutory exception or mandatory versus directory word (*shall* vs. *may*).
+
+### Official Verification
+
+Always verify active case details, enrollment requirements, test dates, and official syllabi on the [KPPSC official website](https://www.kppsc.gov.pk/) and consult current provincial statutes notified by the Government of Khyber Pakhtunkhwa.
+

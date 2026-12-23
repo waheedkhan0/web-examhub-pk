@@ -104,5 +104,12 @@ Unlike FPSC's 100-mark format, KPPSC general departmental recruitments utilize a
 
 ### Proven Preparation Approach
 
-- **Focus on Provincial Agro-Ecological Zones:** KPPSC frequently includes questions relevant to Khyber Pakhtunkhwa's climate zones (Northern mountainous, Central valley, Southern arid plains).
-- **Practice Under Exact Time Limits:** 45 questions in 45 minutes leaves only 60 seconds per question. Train with ExamHub's interactive timer!
+- **Focus on Provincial Agro-Ecological Zones:** KPPSC frequently includes questions relevant to Khyber Pakhtunkhwa's climate zones (Northern mountainous, Central valley, Southern arid plains), major crops (wheat, maize, sugarcane, tobacco, orchards), and soil salinity challenges.
+- **Revise Experimental Design Fundamentals:** Research Officer tests regularly ask when to choose CRD vs. RCBD vs. Split-Plot designs, degrees of freedom formulas in ANOVA, and coefficient of variation (CV) interpretation.
+- **Practice Under Exact Time Limits:** 45 questions in 45 minutes leaves only 60 seconds per question. Combine domain revision with ExamHub's [Agriculture](/subjects/agriculture) and [Biology](/subjects/biology) practice modules to keep recall fast.
+- **Interview Readiness:** Candidates shortlisted after the objective test face a Viva Voce emphasizing practical research methodology, thesis defense, current food-security challenges in Pakistan, and extension services.
+
+### Official Verification
+
+Confirm active advertisement details, specialization eligibility, test schedules, and syllabus updates directly with the [KPPSC official website](https://www.kppsc.gov.pk/).
+

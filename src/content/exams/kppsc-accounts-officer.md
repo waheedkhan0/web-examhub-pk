@@ -92,3 +92,17 @@ The screening examination comprises 45 MCQs testing core financial competencies:
 #### 4. Financial Management & Working Capital (approx. 10 Questions)
 - Capital budgeting evaluation: Net Present Value (NPV), Internal Rate of Return (IRR), Profitability Index (PI).
 - Ratio analysis: Current ratio, Quick ratio, Debt-to-Equity ratio, Return on Capital Employed (ROCE).
+
+---
+
+### High-Yield Preparation Tips for Accounts Officer Candidates
+
+- **Master Journal Entries & Adjustments:** Double-entry adjustments for accrued expenses, prepaid items, bad debts, and depreciation appear frequently in departmental accounting tests. Practice them until you can trace debit/credit impacts mentally.
+- **Know Public Sector Accounting Frameworks:** Beyond commercial IFRS/IAS rules, review how the Auditor General of Pakistan (AGP), Controller General of Accounts (CGA), and Public Accounts Committee (PAC) operate under Articles 168–171 of the Constitution.
+- **Keep Formulas Crisp:** Write a one-page formula sheet covering break-even analysis, EOQ, inventory turnover, current/quick ratios, NPV/IRR decision rules, and standard costing variances, and drill them with ExamHub's [Accounting](/subjects/accounting), [Commerce](/subjects/commerce), and [Finance](/subjects/finance) practice hubs.
+- **Pace for 45 Minutes:** A 45-MCQ test leaves one minute per question. Answer conceptual and theory questions first, mark multi-step numerical calculations, and return to them after completing the paper.
+
+### Official Verification
+
+Always verify active advertisements, prescribed degree equivalencies, age relaxations, and screening-test syllabi directly on the [KPPSC official website](https://www.kppsc.gov.pk/).
+

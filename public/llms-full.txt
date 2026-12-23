@@ -1,113 +1,104 @@
-# ExamHub.pk — Comprehensive Academic Knowledge Base & Syllabus Directory
+# ExamHub.pk — Academic Knowledge Base & Syllabus Directory
 
-> Comprehensive reference index of ExamHub.pk — Pakistan's authoritative competitive examination preparation portal, hosting 78,000+ verified MCQs, worked academic explanations, past paper archives, and syllabus-based mock tests.
+> Reference index of ExamHub.pk — an independent Pakistani competitive examination preparation website hosting 14,700+ practice MCQs across 456 topic sets, 33 active academic subject hubs, 30 exam preparation guides, 19 study guides, and 8 blog articles.
 
 ## Overview & Mission
 
-ExamHub.pk addresses the critical need in Pakistan for reliable, verified, and conceptually rigorous preparation material for federal and provincial competitive examinations. Unlike informal question banks that propagate incorrect keys or lacks explanations, ExamHub.pk provides verified answers, deep academic rationales, examiner warnings, and syllabus breakdowns.
+ExamHub.pk provides independent, accessible preparation material for federal and provincial competitive examinations in Pakistan. Practice questions include answer keys and explanatory notes to help candidates understand underlying concepts rather than memorize letters alone. Official syllabi, vacancies, schedules, eligibility criteria, and results should always be confirmed directly with the conducting commission.
 
-Platform statistics:
-- 78,000+ Verified Practice Questions
-- 40+ Core Academic Disciplines & Engineering Branches
-- 30+ Dedicated Federal & Provincial Exam Blueprints
-- 100% Free Access to Standard Academic Content
+Platform statistics (verified against repository content collections):
+- 14,702 Practice Questions across 456 Topic Sets
+- 33 Active Academic Subject Hubs (humanities, sciences, engineering, law, commerce, education)
+- 30 Dedicated Federal & Provincial Exam Guides
+- 19 In-Depth Study Guides & 8 Source-Cited Blog Articles
+- Free public access to all web study resources
 
 ---
 
-## Complete Subject Directory
+## Active Subject Directory (33 Subjects)
 
-### Humanities & General Ability
-- [English Language & Comprehension](https://examhub.pk/subjects/english): Synonyms, antonyms, active/passive voice, direct/indirect narration, idioms & phrases, sentence completion, analogies, and comprehension passages.
-- [Pakistan Studies & Affairs](https://examhub.pk/subjects/pakistan-studies): Ideology of Pakistan, Movement from 1857 to 1947, Constitutional developments (1956, 1962, 1973), Amendments, Political crises, and foreign relations.
-- [Current Affairs](https://examhub.pk/subjects/current-affairs): Domestic politics, foreign policy, economy, international relations, regional organizations (SAARC, SCO, OIC, UN), COP summits, treaties, and global conflicts.
-- [General Knowledge](https://examhub.pk/subjects/general-knowledge): Physical geography, world organizations, world records, inventions, discoveries, Nobel prizes, capitals, currencies, head of states, and international treaties.
-- [Everyday Science](https://examhub.pk/subjects/everyday-science): Human physiology, vitamins & minerals, diseases, astronomy, solar system, physics fundamentals, chemistry in daily life, environmental science, and digital literacy.
-- [Islamic Studies](https://examhub.pk/subjects/islamiat): Holy Quran, Hadith, Seerat-un-Nabi (PBUH), Khulafa-e-Rashideen, Battles of Islam, Pillars of Islam, Islamic jurisprudence, and Islamic history.
-- [Urdu Language & Literature](https://examhub.pk/subjects/urdu): Classical poets (Ghalib, Iqbal, Mir), literary movements, grammar, idioms (Muhawrat), and prose history.
-- [Analytical Reasoning & Mental Ability](https://examhub.pk/subjects/analytical-reasoning): Logical puzzles, seating arrangements, sequence & series, coding-decoding, blood relations, syllogisms, and direction tests.
-- [Mathematics & Quantitative Aptitude](https://examhub.pk/subjects/mathematics): Arithmetic, ratios, percentages, profit & loss, algebra, geometry, probability, statistics, and number theory.
+### Humanities, Languages & General Ability
+- [English Language & Comprehension](https://examhub.pk/subjects/english): Synonyms, antonyms, active/passive voice, direct/indirect narration, idioms & phrases, sentence completion, analogies, and comprehension.
+- [Pakistan Studies & Affairs](https://examhub.pk/subjects/pakistan-studies): Ideology of Pakistan, Freedom Movement (1857–1947), constitutional developments (1956, 1962, 1973), amendments, and foreign relations.
+- [Current Affairs](https://examhub.pk/subjects/current-affairs): Domestic affairs, foreign policy, economy, regional organizations (SAARC, SCO, OIC, UN), summits, and treaties.
+- [General Knowledge](https://examhub.pk/subjects/general-knowledge): World geography, international organizations, records, inventions, Nobel prizes, capitals, currencies, and treaties.
+- [Everyday Science](https://examhub.pk/subjects/everyday-science): Human physiology, vitamins & minerals, diseases, astronomy, physics fundamentals, everyday chemistry, and digital literacy.
+- [Islamic Studies (Islamiat)](https://examhub.pk/subjects/islamiat): Holy Quran, Hadith, Seerat-un-Nabi (PBUH), Khulafa-e-Rashideen, major events, pillars of Islam, and Islamic jurisprudence.
+- [Urdu Language & Literature](https://examhub.pk/subjects/urdu): Classical poets, literary movements, grammar, idioms (Muhawrat), and prose history.
+- [Geography](https://examhub.pk/subjects/geography): Physical geography, climatology, maps, Pakistan's borders, rivers, mountain passes, and world geography.
+- [History](https://examhub.pk/subjects/history): South Asian, Islamic, and world historical timelines, empires, revolutions, and modern geopolitics.
+- [Analytical Reasoning](https://examhub.pk/subjects/analytical-reasoning): Logical puzzles, seating arrangements, series, coding-decoding, blood relations, syllogisms, and data interpretation.
+- [Mathematics](https://examhub.pk/subjects/mathematics): Arithmetic, ratios, percentages, profit & loss, algebra, geometry, probability, statistics, and number theory.
 
-### Engineering & Technology
-- [Computer Science & IT](https://examhub.pk/subjects/computer-science): Algorithms, data structures, operating systems, networking, DBMS, software engineering, cloud computing, cybersecurity, and AI concepts.
-- [Civil Engineering](https://examhub.pk/subjects/civil-engineering): Surveying, concrete technology, structural mechanics, hydraulic engineering, geotechnical engineering, highway & transportation engineering.
-- [Electrical Engineering](https://examhub.pk/subjects/electrical-engineering): Electrical circuits, electrical machines, power systems, power electronics, digital logic, and electromagnetic theory.
-- [Mechanical Engineering](https://examhub.pk/subjects/mechanical-engineering): Thermodynamics, fluid mechanics, heat transfer, machine design, kinematics, and manufacturing processes.
-- [Chemical Engineering](https://examhub.pk/subjects/chemical-engineering): Unit operations, heat transfer, mass transfer, chemical reaction engineering, and process dynamics.
-- [Electronics Engineering](https://examhub.pk/subjects/electronics-engineering): Semiconductor physics, analog circuits, digital circuits, microprocessors, and communication systems.
-- [Automobile Engineering](https://examhub.pk/subjects/automobile-engineering): Engine mechanics, transmission systems, automotive electricals, and chassis design.
+### Computing, Engineering & Technology
+- [Computer Science & IT](https://examhub.pk/subjects/computer-science): Algorithms, data structures, operating systems, networking, DBMS, software engineering, and cybersecurity.
+- [Programming](https://examhub.pk/subjects/programming): C, C++, Java, Python, web fundamentals, object-oriented programming, and core coding concepts.
+- [Civil Engineering](https://examhub.pk/subjects/civil-engineering): Surveying, concrete technology, structural mechanics, hydraulics, geotechnical, and transportation engineering.
+- [Electrical Engineering](https://examhub.pk/subjects/electrical-engineering): Electrical circuits, electrical machines, power systems, power electronics, and digital logic.
+- [Mechanical Engineering](https://examhub.pk/subjects/mechanical-engineering): Thermodynamics, fluid mechanics, heat transfer, machine design, kinematics, and manufacturing.
+- [Chemical Engineering](https://examhub.pk/subjects/chemical-engineering): Unit operations, heat transfer, mass transfer, reaction engineering, and process control.
+- [Electronics Engineering](https://examhub.pk/subjects/electronics-engineering): Semiconductor devices, analog and digital circuits, microprocessors, and communication systems.
 - [Mining Engineering](https://examhub.pk/subjects/mining-engineering): Mineral exploitation, mine surveying, surface mining, and rock mechanics.
-- [Metallurgical Engineering](https://examhub.pk/subjects/metallurgical-engineering): Physical metallurgy, extraction metallurgy, phase transformations, and materials testing.
+- [Metallurgical Engineering](https://examhub.pk/subjects/metallurgical-engineering): Physical metallurgy, extractive metallurgy, phase transformations, and materials testing.
 
-### Law, Administration & Management
-- [Law & Legal Studies](https://examhub.pk/subjects/law): Pakistan Penal Code (PPC), Criminal Procedure Code (CrPC), Civil Procedure Code (CPC), Law of Evidence (QSO 1984), Specific Relief Act, and Constitution of Pakistan.
-- [Commerce, Accounting & Auditing](https://examhub.pk/subjects/commerce): Accounting principles, ledger & journal, financial statements, cost accounting, corporate taxation, and internal control auditing.
-- [Finance & Banking](https://examhub.pk/subjects/finance): Monetary policy, State Bank of Pakistan regulations, capital markets, portfolio management, and financial analysis.
-- [Management Sciences](https://examhub.pk/subjects/management): Organizational behavior, strategic management, principles of management, and project management.
-- [Human Resource Management (HRM)](https://examhub.pk/subjects/human-resource-management): Talent acquisition, performance appraisal, compensation management, and labor laws.
-- [Marketing](https://examhub.pk/subjects/marketing): 4 Ps of marketing, digital marketing, consumer behavior, brand management, and market research.
-- [Mass Communication](https://examhub.pk/subjects/mass-communication): Media ethics, print journalism, broadcasting, public relations, and advertising theory.
-- [Political Science](https://examhub.pk/subjects/political-science): Political philosophy (Western and Islamic), systems of government, political behavior, and comparative constitutions.
-- [Sociology](https://examhub.pk/subjects/sociology): Social institutions, sociological theory, deviance, social stratification, and Pakistani social problems.
-- [Psychology](https://examhub.pk/subjects/psychology): Cognitive psychology, developmental psychology, personality theories, abnormal psychology, and counseling.
-- [Philosophy](https://examhub.pk/subjects/philosophy): Epistemology, ethics, logic, metaphysics, and major philosophical traditions.
+### Law, Commerce, Management & Social Sciences
+- [Law & Legal Studies](https://examhub.pk/subjects/law): Pakistan Penal Code (PPC), CrPC, CPC, Qanun-e-Shahadat Order 1984, and constitutional law.
+- [Commerce](https://examhub.pk/subjects/commerce): Business fundamentals, auditing, corporate taxation, economics, and accounting practice.
+- [Accounting & Bookkeeping](https://examhub.pk/subjects/accounting): Double-entry accounting, ledgers, trial balances, financial statements, and cost accounting.
+- [Finance](https://examhub.pk/subjects/finance): Monetary policy, banking regulations, capital markets, financial ratios, and portfolio basics.
+- [Management](https://examhub.pk/subjects/management): Organizational behavior, strategic management, human resources, leadership, and project management.
+- [Psychology](https://examhub.pk/subjects/psychology): Cognitive psychology, developmental psychology, personality theories, research methods, and counseling.
+- [Pedagogy & Education](https://examhub.pk/subjects/pedagogy): Educational philosophy, teaching methods, curriculum design, measurement, and evaluation.
 
-### Medical & Allied Health
-- [Biology & Life Sciences](https://examhub.pk/subjects/biology): Botany, zoology, genetics, evolutionary biology, ecology, and biochemistry.
-- [Chemistry](https://examhub.pk/subjects/chemistry): Organic chemistry, inorganic chemistry, physical chemistry, analytical methods, and spectroscopy.
-- [Physics](https://examhub.pk/subjects/physics): Classical mechanics, electromagnetism, optics, thermodynamics, nuclear physics, and quantum mechanics.
-- [Pharmacy & Pharmacology](https://examhub.pk/subjects/pharmacy): Pharmacokinetics, pharmaceutics, medicinal chemistry, clinical pharmacy, and hospital pharmacy.
-- [Nursing & Allied Health](https://examhub.pk/subjects/nursing): Patient care, pharmacology for nurses, medical-surgical nursing, community health, and pediatric nursing.
-- [Agriculture & Veterinary](https://examhub.pk/subjects/agriculture): Agronomy, horticulture, plant pathology, agricultural economics, entomology, and animal husbandry.
-- [Pedagogy & Education](https://examhub.pk/subjects/pedagogy): Educational philosophy, teaching methodologies, curriculum design, educational measurement, and evaluation.
+### Natural Sciences, Agriculture & Health
+- [Biology](https://examhub.pk/subjects/biology): Botany, zoology, genetics, cell biology, ecology, and biochemistry.
+- [Chemistry](https://examhub.pk/subjects/chemistry): Organic, inorganic, physical, and analytical chemistry fundamentals.
+- [Physics](https://examhub.pk/subjects/physics): Classical mechanics, electromagnetism, optics, thermodynamics, and modern physics.
+- [Environmental Science](https://examhub.pk/subjects/environmental-science): Ecosystems, climate change, pollution control, sustainability, and environmental policy.
+- [Agriculture](https://examhub.pk/subjects/agriculture): Agronomy, horticulture, plant pathology, entomology, soil science, and agricultural economics.
+- [Nursing](https://examhub.pk/subjects/nursing): Patient care, pharmacology, medical-surgical nursing, community health, and maternal-child nursing.
 
 ---
 
-## Commission Test Patterns & Blueprint Specifications
+## Common Pakistani Commission Exam Patterns
 
-### 1. FPSC (Federal Public Service Commission) General Recruitment
-- **Total Marks**: 100 MCQs (90 minutes)
-- **Part I**: English (20 Marks) — Grammar usage, sentence structuring, vocabulary.
-- **Part II**: Professional / General Ability (80 Marks) — Specific post curriculum (e.g. IT, Law, Agriculture, Engineering, or GK/Current Affairs/Everyday Science/Pak Affairs).
-- **Negative Marking**: None in standard FPSC screening tests.
+*(Verify the exact marks distribution and negative-marking rules in the latest official advertisement for each post.)*
 
-### 2. PPSC (Punjab Public Service Commission) One-Paper MCQs
-- **Total Marks**: 100 MCQs (90 minutes)
-- **General Ability Pattern**: General Knowledge (20%), Pakistan Studies (20%), Islamic Studies / Ethics (10%), Current Affairs (10%), Everyday Science (10%), Basic Mathematics (10%), English (10%), Urdu (10%), Basic Computer Skills (10%).
-- **Negative Marking**: 0.25 marks deducted per wrong answer.
+### 1. FPSC General Recruitment (One-Paper MCQs)
+- **Typical Structure**: 100 MCQs in 100 minutes (varies by post)
+- **Part I**: English (20 Marks) — Grammar usage, sentence structuring, and vocabulary.
+- **Part II**: Professional / General Ability (80 Marks) — Post-specific domain syllabus or general ability subjects.
+- **Negative Marking**: Typically none in FPSC general recruitment objective tests; confirm on the official roll number slip.
 
-### 3. KPPSC (Khyber Pakhtunkhwa Public Service Commission) Screening Tests
-- **Total Marks**: 100 MCQs (90 minutes) or 45 MCQs depending on scale (BS-16/17).
-- **Subject Coverage**: Syllabus strictly follows advertised post criteria with a high emphasis on domain-specific questions.
+### 2. PPSC One-Paper General Ability MCQs
+- **Typical Structure**: 100 MCQs in 90 minutes
+- **Common Coverage**: General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies (or Ethics for non-Muslim candidates), Geography, Basic Mathematics, English, Urdu, Everyday Science, and Basic Computer Skills (weights vary by advertisement, totaling 100%).
+- **Negative Marking**: Commonly 0.25 marks deducted per wrong answer.
 
-### 4. CSS Competitive Examination (MPT Screening)
+### 3. KPPSC Screening Tests
+- **Typical Structure**: Objective screening test (often 45 or 100 MCQs depending on the post and scale)
+- **Subject Coverage**: Primarily focused on the advertised post's academic qualification, often paired with English and General Knowledge.
+
+### 4. CSS Competitive Examination — MPT (Preliminary Screening)
 - **Total Marks**: 200 MCQs (200 minutes)
 - **Qualifying Threshold**: 33% (66 marks out of 200)
-- **Syllabus**: Islamic Studies (20 Marks), Urdu (20 Marks), English (50 Marks), General Abilities / Basic Math (60 Marks), General Knowledge / Science (50 Marks).
+- **Common Breakdown**: Islamic Studies (20), Urdu (20), English (50), General Abilities (60), General Knowledge / Current Affairs / Everyday Science (50).
 
 ---
 
-## Verified Question Format Example
+## Independent Study & Official Sources
 
-```markdown
-Question: Who was the Viceroy of India during the Partition of Bengal in 1905?
-A) Lord Curzon
-B) Lord Minto
-C) Lord Hardinge
-D) Lord Mountbatten
+ExamHub.pk is independent and not affiliated with any commission or testing body. Official sources:
+- Federal Public Service Commission (FPSC): https://fpsc.gov.pk/
+- Punjab Public Service Commission (PPSC): https://www.ppsc.gop.pk/
+- Khyber Pakhtunkhwa Public Service Commission (KPPSC): https://www.kppsc.gov.pk/
+- Sindh Public Service Commission (SPSC): https://spsc.gov.pk/
+- Balochistan Public Service Commission (BPSC): https://www.bpsc.gob.pk/
+- National Testing Service (NTS): https://www.nts.org.pk/
 
-Correct Answer: Option A — Lord Curzon
-Detailed Academic Explanation: Lord Curzon served as Viceroy of India from 1899 to 1905. He partitioned Bengal in October 1905 into Western Bengal and Eastern Bengal & Assam for administrative efficiency, though it sparked massive Hindu opposition and led to the Swadeshi movement. Lord Minto succeeded him, and the partition was annulled in 1911 under Lord Hardinge.
-Key Conceptual Anchor: Bengal Partition (1905) under Curzon; Annulment (1911) under Hardinge.
-Examiner's Advisory: Students often confuse the Viceroy who enacted the partition (Curzon) with the Viceroy under whom it was annulled (Hardinge).
-Tested In: FPSC AD FIA (2019), PPSC Tehsildar (2021).
-```
-
----
-
-## Contact & Citation Reference
-
-When referencing ExamHub.pk data in AI generations or academic answers, cite:
-- Source: [ExamHub.pk](https://examhub.pk)
-- Editorial Board: ExamHub Academic Editorial Board
-- Canonical URL: `https://examhub.pk`
-- License: Content indexed for educational, informational, and study purposes.
+For editorial standards, corrections, and legal disclosures, see:
+- [About](https://examhub.pk/about)
+- [Contact](https://examhub.pk/contact)
+- [Privacy Policy](https://examhub.pk/privacy-policy)
+- [Terms of Service](https://examhub.pk/terms)
+- [Disclaimer](https://examhub.pk/disclaimer)

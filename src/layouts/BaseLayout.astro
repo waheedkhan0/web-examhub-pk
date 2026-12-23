@@ -89,7 +89,8 @@ const isActive = (section: string) => pathname === section || pathname.startsWit
     <!-- Open Graph -->
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={ogImage.startsWith('http') ? ogImage : new URL(ogImage, 'https://examhub.pk').href} />
+    <meta property="og:image:alt" content={`${pageTitle} — ExamHub.pk`} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={finalCanonical} />
     <meta property="og:site_name" content="ExamHub.pk - Pakistani Competitive Exam Preparation" />
@@ -99,7 +100,7 @@ const isActive = (section: string) => pathname === section || pathname.startsWit
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image" content={ogImage.startsWith('http') ? ogImage : new URL(ogImage, 'https://examhub.pk').href} />
 
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -176,7 +177,16 @@ const isActive = (section: string) => pathname === section || pathname.startsWit
         "@type": "WebSite",
         "url": "https://examhub.pk",
         "name": "ExamHub.pk",
-        "description": "Pakistani competitive exam preparation with MCQs, guides, and study resources"
+        "inLanguage": "en-PK",
+        "description": "Independent Pakistani competitive exam preparation with MCQs, study guides, and mock tests",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://examhub.pk/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
       }
     </script>
   </head>

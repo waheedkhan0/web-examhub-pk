@@ -125,4 +125,16 @@ This section is decisive for merit ranking:
 
 - **Do Not Skip Pedagogy:** Candidates scoring 40/50 in the subject test often miss the merit cutoff because they scored under 15 in Pedagogy.
 - **Bloom's Taxonomy:** Almost every FPSC paper includes 2-3 questions asking candidates to classify an objective into the Cognitive, Affective, or Psychomotor domain.
-- **Practice Online Mock Tests:** Take ExamHub's timed Pedagogy and Educational Psychology tests to simulate real exam pacing.
+- **Practice Online Mock Tests:** Take ExamHub's timed [Pedagogy](/subjects/pedagogy) and [English](/subjects/english) tests to simulate real exam pacing.
+
+### Recommended 8-Week Study Sequence
+
+- **Weeks 1–2 (Core Pedagogy Foundations):** Review learning theories (Piaget, Vygotsky, Bruner, Skinner, Thorndike), curriculum models, and Pakistan's national education policy milestones.
+- **Weeks 3–5 (Academic Subject Revision):** Revisit secondary and higher secondary textbooks in your chosen subject cadre to lock down definitions, formulas, and core terminology without gaps.
+- **Weeks 6–7 (Assessment & English Grammar):** Practice formative vs. summative evaluation, reliability and validity concepts, error spotting, prepositions, and sentence completion.
+- **Week 8 (Timed Mixed Practice):** Complete full 100-MCQ timed sessions to build stamina for 100 minutes of continuous reading and bubble filling.
+
+### Official Verification
+
+Always confirm active case numbers, subject-wise eligibility criteria, closing dates, and test syllabi on the [Federal Public Service Commission (FPSC)](https://fpsc.gov.pk/) website before applying.
+
