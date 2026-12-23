@@ -2,7 +2,7 @@
 title: Urdu Language and Literature
 description: Urdu grammar, vocabulary, idioms and classical and modern literature for CSS, PMS and provincial commission papers.
 icon: language
-updatedDate: "2026-10-12"
+updatedDate: "2026-12-23"
 syllabusWeightage: Compulsory in PMS; 10-15% in PPSC/FPSC general tests
 relatedExams:
   - CSS
@@ -21,7 +21,7 @@ subtopics:
     questionCount: 40
   - name: Urdu Adab & Qawaid — Past Papers — Part 2
     slug: urdu-past-papers-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Urdu Adab & Qawaid — Past Papers — Part 3
     slug: urdu-past-papers-part-3
     questionCount: 40
@@ -41,6 +41,7 @@ subtopics:
     slug: urdu-past-papers-part-8
     questionCount: 20
 ---
+
 ## Urdu in the Competitive Examinations
 
 Urdu is a compulsory language element in the CSS (as a second compulsory paper) and a significant part of general knowledge and language papers for the provincial commissions. It tests command of the language across grammar, literature, and the practical skills of reading and writing.

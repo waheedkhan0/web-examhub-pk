@@ -2,7 +2,7 @@
 title: Analytical & Logical Reasoning
 description: Logical deduction, number and letter series, coding-decoding, blood relations, and data interpretation practice.
 icon: brain
-updatedDate: "2026-10-14"
+updatedDate: "2026-12-23"
 syllabusWeightage: 15-20% in NTS GAT, CSS General Science & Ability, and screening tests
 relatedExams:
   - NTS
@@ -14,52 +14,52 @@ relatedExams:
 subtopics:
   - name: Analogy In Non Verbal Reasoning
     slug: analogy-in-non-verbal-reasoning
-    questionCount: 1
+    questionCount: 10
   - name: Analogy — Part 1
     slug: analogy-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Analogy — Part 2
     slug: analogy-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Analytical Reasoning
     slug: analytical-reasoning
-    questionCount: 3
+    questionCount: 10
   - name: Analyzing Arguments
     slug: analyzing-arguments
     questionCount: 36
   - name: Arithmetic Reasoning — Part 1
     slug: arithmetic-reasoning-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Arithmetic Reasoning — Part 2
     slug: arithmetic-reasoning-part-2
-    questionCount: 35
+    questionCount: 10
   - name: Artificial Language
     slug: artificial-language
     questionCount: 24
   - name: Bar Chart — Part 1
     slug: bar-chart-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Bar Chart — Part 2
     slug: bar-chart-part-2
     questionCount: 40
   - name: Best Reason Test
     slug: best-reason-test
-    questionCount: 8
+    questionCount: 10
   - name: Blood Relation — Part 1
     slug: blood-relation-part-1
     questionCount: 40
   - name: Blood Relation — Part 2
     slug: blood-relation-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Cause And Effect Test
     slug: cause-and-effect-test
-    questionCount: 1
+    questionCount: 10
   - name: Classification In Non Verbal Reasoning
     slug: classification-in-non-verbal-reasoning
-    questionCount: 1
+    questionCount: 10
   - name: Classification
     slug: classification
-    questionCount: 1
+    questionCount: 10
   - name: Coding And Decoding — Part 1
     slug: coding-and-decoding-part-1
     questionCount: 40
@@ -68,16 +68,16 @@ subtopics:
     questionCount: 40
   - name: Completion Of Incomplete Pattern
     slug: completion-of-incomplete-pattern
-    questionCount: 1
+    questionCount: 10
   - name: Construction Of Squares And Triangles
     slug: construction-of-squares-and-triangles
-    questionCount: 1
+    questionCount: 10
   - name: Continuous Pattern Series — Part 1
     slug: continuous-pattern-series-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Continuous Pattern Series — Part 2
     slug: continuous-pattern-series-part-2
-    questionCount: 31
+    questionCount: 10
   - name: Course Of Action — Part 1
     slug: course-of-action-part-1
     questionCount: 38
@@ -86,7 +86,7 @@ subtopics:
     questionCount: 40
   - name: Cubes And Dice
     slug: cubes-and-dice
-    questionCount: 7
+    questionCount: 10
   - name: Data Sufficiency — Part 1
     slug: data-sufficiency-part-1
     questionCount: 40
@@ -95,28 +95,28 @@ subtopics:
     questionCount: 40
   - name: Direction Sense Test — Part 1
     slug: direction-sense-test-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Direction Sense Test — Part 2
     slug: direction-sense-test-part-2
-    questionCount: 9
+    questionCount: 10
   - name: Dot Situation
     slug: dot-situation
-    questionCount: 1
+    questionCount: 10
   - name: Essential Part — Part 1
     slug: essential-part-part-1
     questionCount: 40
   - name: Essential Part — Part 2
     slug: essential-part-part-2
-    questionCount: 2
+    questionCount: 10
   - name: Figure Formation And Analysis
     slug: figure-formation-and-analysis
     questionCount: 10
   - name: Figure Matrix
     slug: figure-matrix
-    questionCount: 1
+    questionCount: 10
   - name: Grouping Of Identical Figures
     slug: grouping-of-identical-figures
-    questionCount: 1
+    questionCount: 10
   - name: Letter And Symbol Series
     slug: letter-and-symbol-series
     questionCount: 12
@@ -134,13 +134,13 @@ subtopics:
     questionCount: 40
   - name: Logical Problems — Part 1
     slug: logical-problems-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Logical Problems — Part 2
     slug: logical-problems-part-2
     questionCount: 17
   - name: Logical Sequence Of Words — Part 1
     slug: logical-sequence-of-words-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Logical Sequence Of Words — Part 2
     slug: logical-sequence-of-words-part-2
     questionCount: 10
@@ -152,31 +152,31 @@ subtopics:
     questionCount: 14
   - name: Mirror Images
     slug: mirror-images
-    questionCount: 1
+    questionCount: 10
   - name: Missing Character Finding
     slug: missing-character-finding
-    questionCount: 1
+    questionCount: 10
   - name: Missing Number Finding
     slug: missing-number-finding
-    questionCount: 1
+    questionCount: 10
   - name: Number Series Completion — Part 1
     slug: number-series-completion-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Number Series Completion — Part 2
     slug: number-series-completion-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Odd Man Out
     slug: odd-man-out
     questionCount: 7
   - name: Paper Cutting
     slug: paper-cutting
-    questionCount: 1
+    questionCount: 10
   - name: Paper Folding
     slug: paper-folding
-    questionCount: 1
+    questionCount: 10
   - name: Pie Chart — Part 1
     slug: pie-chart-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Pie Chart — Part 2
     slug: pie-chart-part-2
     questionCount: 40
@@ -185,7 +185,7 @@ subtopics:
     questionCount: 20
   - name: Rule Detection
     slug: rule-detection
-    questionCount: 8
+    questionCount: 10
   - name: Series Completion — Part 1
     slug: series-completion-part-1
     questionCount: 40
@@ -194,13 +194,13 @@ subtopics:
     questionCount: 40
   - name: Series In Non Verbal Reasoning
     slug: series-in-non-verbal-reasoning
-    questionCount: 1
+    questionCount: 10
   - name: Situation Reaction Test
     slug: situation-reaction-test
     questionCount: 8
   - name: Spotting Out The Embedded Figure
     slug: spotting-out-the-embedded-figure
-    questionCount: 1
+    questionCount: 10
   - name: Statement And Arguments — Part 1
     slug: statement-and-arguments-part-1
     questionCount: 39
@@ -218,40 +218,40 @@ subtopics:
     questionCount: 37
   - name: Statement And Conclusion — Part 2
     slug: statement-and-conclusion-part-2
-    questionCount: 39
+    questionCount: 10
   - name: Statement Conclusions And Inferences
     slug: statement-conclusions-and-inferences
     questionCount: 13
   - name: Syllogisms — Part 1
     slug: syllogisms-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Syllogisms — Part 2
     slug: syllogisms-part-2
-    questionCount: 13
+    questionCount: 10
   - name: Table Chart — Part 1
     slug: table-chart-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Table Chart — Part 2
     slug: table-chart-part-2
     questionCount: 40
   - name: Theme Detection
     slug: theme-detection
-    questionCount: 17
+    questionCount: 10
   - name: Truth Verification Of The Statement — Part 1
     slug: truth-verification-of-the-statement-part-1
-    questionCount: 38
+    questionCount: 10
   - name: Truth Verification Of The Statement — Part 2
     slug: truth-verification-of-the-statement-part-2
-    questionCount: 1
+    questionCount: 10
   - name: Verbal Classification
     slug: verbal-classification
-    questionCount: 1
+    questionCount: 10
   - name: Verbal Reasoning
     slug: verbal-reasoning
     questionCount: 9
   - name: Water Images
     slug: water-images
-    questionCount: 1
+    questionCount: 10
   - name: Verbal & Non-Verbal Intelligence Tests — Part 1
     slug: verbal-non-verbal-intelligence-part-1
     questionCount: 40
@@ -260,13 +260,13 @@ subtopics:
     questionCount: 40
   - name: Verbal & Non-Verbal Intelligence Tests — Part 3
     slug: verbal-non-verbal-intelligence-part-3
-    questionCount: 40
+    questionCount: 10
   - name: Verbal & Non-Verbal Intelligence Tests — Part 4
     slug: verbal-non-verbal-intelligence-part-4
     questionCount: 40
   - name: Verbal & Non-Verbal Intelligence Tests — Part 5
     slug: verbal-non-verbal-intelligence-part-5
-    questionCount: 40
+    questionCount: 10
   - name: Verbal & Non-Verbal Intelligence Tests — Part 6
     slug: verbal-non-verbal-intelligence-part-6
     questionCount: 40

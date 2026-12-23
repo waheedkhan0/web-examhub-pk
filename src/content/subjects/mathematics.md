@@ -2,7 +2,7 @@
 title: Mathematics & Quantitative Ability
 description: Quantitative problem solving including arithmetic percentages, ratios, proportions, speed-distance-time, basic algebra, and probability for NTS, FPSC, and CSS GSA.
 icon: calculator
-updatedDate: "2026-10-10"
+updatedDate: "2026-12-23"
 syllabusWeightage: 40 Marks in CSS General Ability, 20% in FPSC/NTS
 relatedExams:
   - CSS
@@ -30,13 +30,13 @@ subtopics:
     questionCount: 8
   - name: Matrices & Vectors
     slug: matrices-and-vectors
-    questionCount: 4
+    questionCount: 10
   - name: Arithmetic & Number System
     slug: number-system
-    questionCount: 3
+    questionCount: 10
   - name: Sets, Functions & Logic
     slug: sets-and-functions
-    questionCount: 4
+    questionCount: 10
   - name: Statistics & Probability
     slug: statistics-and-probability
     questionCount: 10
@@ -81,10 +81,10 @@ subtopics:
     questionCount: 9
   - name: Calculus — Part 1
     slug: calculus-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Calculus — Part 2
     slug: calculus-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Calendar — Part 1
     slug: calendar-part-1
     questionCount: 40
@@ -105,13 +105,13 @@ subtopics:
     questionCount: 40
   - name: Clock — Part 2
     slug: clock-part-2
-    questionCount: 1
+    questionCount: 10
   - name: Complex Variable — Part 1
     slug: complex-variable-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Complex Variable — Part 2
     slug: complex-variable-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Compound Interest — Part 1
     slug: compound-interest-part-1
     questionCount: 40
@@ -129,13 +129,13 @@ subtopics:
     questionCount: 40
   - name: Decimal Fraction — Part 2
     slug: decimal-fraction-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Differential Equations — Part 1
     slug: differential-equations-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Differential Equations — Part 2
     slug: differential-equations-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Geometry — Part 1
     slug: geometry-part-1
     questionCount: 40
@@ -156,10 +156,10 @@ subtopics:
     questionCount: 40
   - name: Linear Algebra — Part 1
     slug: linear-algebra-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Linear Algebra — Part 2
     slug: linear-algebra-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Logarithm — Part 1
     slug: logarithm-part-1
     questionCount: 40
@@ -186,10 +186,10 @@ subtopics:
     questionCount: 40
   - name: Numerical Methods — Part 1
     slug: numerical-methods-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Numerical Methods — Part 2
     slug: numerical-methods-part-2
-    questionCount: 18
+    questionCount: 10
   - name: Partnership — Part 1
     slug: partnership-part-1
     questionCount: 40
@@ -216,10 +216,10 @@ subtopics:
     questionCount: 25
   - name: Probability And Statistics — Part 1
     slug: probability-and-statistics-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Probability And Statistics — Part 2
     slug: probability-and-statistics-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Probability — Part 1
     slug: probability-part-1
     questionCount: 40
@@ -309,10 +309,10 @@ subtopics:
     questionCount: 39
   - name: Transform Theory — Part 1
     slug: transform-theory-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Transform Theory — Part 2
     slug: transform-theory-part-2
-    questionCount: 9
+    questionCount: 10
   - name: Triangles — Part 1
     slug: triangles-part-1
     questionCount: 40
@@ -339,19 +339,19 @@ subtopics:
     questionCount: 40
   - name: General Mathematics & Basic Arithmetic — Part 1
     slug: maths-past-papers-part-1
-    questionCount: 40
+    questionCount: 10
   - name: General Mathematics & Basic Arithmetic — Part 2
     slug: maths-past-papers-part-2
-    questionCount: 40
+    questionCount: 10
   - name: General Mathematics & Basic Arithmetic — Part 3
     slug: maths-past-papers-part-3
-    questionCount: 40
+    questionCount: 10
   - name: General Mathematics & Basic Arithmetic — Part 4
     slug: maths-past-papers-part-4
-    questionCount: 40
+    questionCount: 10
   - name: General Mathematics & Basic Arithmetic — Part 5
     slug: maths-past-papers-part-5
-    questionCount: 40
+    questionCount: 10
   - name: General Mathematics & Basic Arithmetic — Part 6
     slug: maths-past-papers-part-6
     questionCount: 40
@@ -359,6 +359,7 @@ subtopics:
     slug: maths-past-papers-part-7
     questionCount: 30
 ---
+
 ## Mathematics in Competitive Examinations
 
 Mathematics — or its applied form, quantitative reasoning — is a fixed component of almost every competitive exam in Pakistan, from the CSS MPT to provincial general recruitment tests. It is one of the most reliable sources of marks for a candidate who builds accuracy under time pressure.

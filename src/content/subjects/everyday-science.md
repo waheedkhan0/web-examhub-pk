@@ -2,7 +2,7 @@
 title: Everyday Science & General Ability
 description: Scientific principles covering human biology, nutrition, infectious diseases, physics, space sciences, atmospheric chemistry, and modern technology.
 icon: beaker
-updatedDate: "2026-10-10"
+updatedDate: "2026-12-23"
 syllabusWeightage: 60 Marks in CSS GSA Paper, 15% in PPSC/FPSC
 relatedExams:
   - CSS
@@ -19,82 +19,82 @@ subtopics:
     questionCount: 14
   - name: Astronomy & Space — Part 1
     slug: astronomy-and-space-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Astronomy & Space — Part 2
     slug: astronomy-and-space-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Astronomy & Space — Part 3
     slug: astronomy-and-space-part-3
-    questionCount: 40
+    questionCount: 10
   - name: Astronomy & Space — Part 4
     slug: astronomy-and-space-part-4
-    questionCount: 40
+    questionCount: 10
   - name: Astronomy & Space — Part 5
     slug: astronomy-and-space-part-5
-    questionCount: 40
+    questionCount: 10
   - name: Biology in Daily Life — Part 1
     slug: biology-in-daily-life-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Biology in Daily Life — Part 2
     slug: biology-in-daily-life-part-2
-    questionCount: 18
+    questionCount: 10
   - name: Chemistry in Daily Life — Part 1
     slug: chemistry-in-daily-life-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Chemistry in Daily Life — Part 2
     slug: chemistry-in-daily-life-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Chemistry in Daily Life — Part 3
     slug: chemistry-in-daily-life-part-3
-    questionCount: 40
+    questionCount: 10
   - name: Chemistry in Daily Life — Part 4
     slug: chemistry-in-daily-life-part-4
-    questionCount: 40
+    questionCount: 10
   - name: Chemistry in Daily Life — Part 5
     slug: chemistry-in-daily-life-part-5
-    questionCount: 27
+    questionCount: 10
   - name: Environment & Pollution
     slug: environment-and-pollution
-    questionCount: 17
+    questionCount: 10
   - name: Everyday Science — Mixed Practice — Part 1
     slug: everyday-science-mix-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Everyday Science — Mixed Practice — Part 2
     slug: everyday-science-mix-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Everyday Science — Mixed Practice — Part 3
     slug: everyday-science-mix-part-3
-    questionCount: 40
+    questionCount: 10
   - name: Everyday Science — Mixed Practice — Part 4
     slug: everyday-science-mix-part-4
-    questionCount: 40
+    questionCount: 10
   - name: Everyday Science — Mixed Practice — Part 5
     slug: everyday-science-mix-part-5
-    questionCount: 40
+    questionCount: 10
   - name: Human Health & Nutrition — Part 1
     slug: human-health-and-nutrition-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Human Health & Nutrition — Part 2
     slug: human-health-and-nutrition-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Human Health & Nutrition — Part 3
     slug: human-health-and-nutrition-part-3
-    questionCount: 40
+    questionCount: 10
   - name: Human Health & Nutrition — Part 4
     slug: human-health-and-nutrition-part-4
-    questionCount: 40
+    questionCount: 10
   - name: Human Health & Nutrition — Part 5
     slug: human-health-and-nutrition-part-5
-    questionCount: 40
+    questionCount: 10
   - name: Physics in Daily Life — Part 1
     slug: physics-in-daily-life-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Physics in Daily Life — Part 2
     slug: physics-in-daily-life-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Physics in Daily Life — Part 3
     slug: physics-in-daily-life-part-3
-    questionCount: 28
+    questionCount: 10
   - name: Everyday Science — Past Papers — Part 1
     slug: everyday-science-past-papers-part-1
     questionCount: 40
@@ -141,6 +141,7 @@ subtopics:
     slug: general-science-past-papers-part-8
     questionCount: 14
 ---
+
 ## Everyday Science in General Knowledge Papers
 
 Everyday Science is a staple of the general knowledge section for the provincial and federal commissions and the CSS MPT. It is the science of the body and the natural world as it applies to daily life, and it is one of the most reliable scoring subjects for a candidate who studies it systematically.

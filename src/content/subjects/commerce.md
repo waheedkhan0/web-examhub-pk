@@ -2,7 +2,7 @@
 title: Commerce & Accounting
 description: Financial accounting, cost accounting, auditing principles, business law, and taxation for accounts and audit tests.
 icon: chart
-updatedDate: "2026-10-14"
+updatedDate: "2026-12-23"
 syllabusWeightage: 50-80% in Senior Auditor, Accounts Officer, and Customs Inspector exams
 relatedExams:
   - FPSC Senior Auditor
@@ -13,16 +13,16 @@ relatedExams:
 subtopics:
   - name: Accounting — Part 1
     slug: accounting-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Accounting — Part 2
     slug: accounting-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Auditing — Part 1
     slug: auditing-part-1
-    questionCount: 34
+    questionCount: 10
   - name: Auditing — Part 2
     slug: auditing-part-2
-    questionCount: 38
+    questionCount: 10
   - name: Business And Commerce — Part 1
     slug: business-and-commerce-part-1
     questionCount: 35
@@ -31,16 +31,16 @@ subtopics:
     questionCount: 34
   - name: Business Environment And International Business — Part 1
     slug: business-environment-and-international-business-part-1
-    questionCount: 28
+    questionCount: 10
   - name: Business Environment And International Business — Part 2
     slug: business-environment-and-international-business-part-2
-    questionCount: 33
+    questionCount: 10
   - name: Business Finance — Part 1
     slug: business-finance-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Business Finance — Part 2
     slug: business-finance-part-2
-    questionCount: 38
+    questionCount: 10
   - name: Business Management — Part 1
     slug: business-management-part-1
     questionCount: 40
@@ -49,10 +49,10 @@ subtopics:
     questionCount: 40
   - name: Business Statistics And Research Methods — Part 1
     slug: business-statistics-and-research-methods-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Business Statistics And Research Methods — Part 2
     slug: business-statistics-and-research-methods-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Costing — Part 1
     slug: costing-part-1
     questionCount: 40
@@ -64,7 +64,7 @@ subtopics:
     questionCount: 40
   - name: Ecommerce — Part 2
     slug: ecommerce-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Economics — Part 1
     slug: economics-part-1
     questionCount: 37
@@ -79,34 +79,34 @@ subtopics:
     questionCount: 40
   - name: Gst — Part 2
     slug: gst-part-2
-    questionCount: 39
+    questionCount: 10
   - name: Hrm In Commerce — Part 1
     slug: hrm-in-commerce-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Hrm In Commerce — Part 2
     slug: hrm-in-commerce-part-2
-    questionCount: 40
+    questionCount: 10
   - name: Insurance — Part 2
     slug: insurance-part-2
-    questionCount: 34
+    questionCount: 10
   - name: Legal Aspects Of Business — Part 1
     slug: legal-aspects-of-business-part-1
-    questionCount: 25
+    questionCount: 10
   - name: Legal Aspects Of Business — Part 2
     slug: legal-aspects-of-business-part-2
-    questionCount: 29
+    questionCount: 10
   - name: Marketing Management — Part 1
     slug: marketing-management-part-1
-    questionCount: 37
+    questionCount: 10
   - name: Marketing Management — Part 2
     slug: marketing-management-part-2
-    questionCount: 38
+    questionCount: 10
   - name: Miscellaneous In Commerce — Part 1
     slug: miscellaneous-in-commerce-part-1
-    questionCount: 40
+    questionCount: 10
   - name: Miscellaneous In Commerce — Part 2
     slug: miscellaneous-in-commerce-part-2
-    questionCount: 38
+    questionCount: 10
   - name: Accounting & Auditing — Past Papers — Part 1
     slug: accounting-past-papers-part-1
     questionCount: 40
@@ -130,8 +130,9 @@ subtopics:
     questionCount: 40
   - name: Accounting & Auditing — Past Papers — Part 8
     slug: accounting-past-papers-part-8
-    questionCount: 2
+    questionCount: 10
 ---
+
 ## Commerce in Business and Administrative Recruitment
 
 Commerce is tested in commerce, business, and administrative recruitment, and it underlies the business section of many general knowledge papers. It unites the fundamentals of accounting, business organisation, and trade into a practical professional subject.
