@@ -1,13 +1,13 @@
 # ExamHub.pk — Academic Knowledge Base & Syllabus Directory
 
-> Reference index of ExamHub.pk — an independent Pakistani competitive examination preparation website hosting 14,700+ practice MCQs across 456 topic sets, 33 active academic subject hubs, 30 exam preparation guides, 19 study guides, and 8 blog articles.
+> Reference index of ExamHub.pk — an independent Pakistani competitive examination preparation website hosting 14,890+ practice MCQs across 469 topic sets, 33 active academic subject hubs, 30 exam preparation guides, 19 study guides, and 8 blog articles.
 
 ## Overview & Mission
 
 ExamHub.pk provides independent, accessible preparation material for federal and provincial competitive examinations in Pakistan. Practice questions include answer keys and explanatory notes to help candidates understand underlying concepts rather than memorize letters alone. Official syllabi, vacancies, schedules, eligibility criteria, and results should always be confirmed directly with the conducting commission.
 
 Platform statistics (verified against repository content collections):
-- 14,702 Practice Questions across 456 Topic Sets
+- 14,897 Practice Questions across 469 Topic Sets
 - 33 Active Academic Subject Hubs (humanities, sciences, engineering, law, commerce, education)
 - 30 Dedicated Federal & Provincial Exam Guides
 - 19 In-Depth Study Guides & 8 Source-Cited Blog Articles

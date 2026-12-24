@@ -1,6 +1,6 @@
 # ExamHub.pk — Pakistani Competitive Exam Preparation Platform
 
-> ExamHub.pk is an independent educational website and practice platform for candidates preparing for competitive civil service, departmental, university admission, and recruitment examinations in Pakistan. It hosts 14,700+ practice multiple-choice questions (MCQs) across 456 topic sets, 33 academic subject hubs, 30 exam preparation guides, 19 long-form study guides, and 8 exam analysis articles covering FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, and NTS.
+> ExamHub.pk is an independent educational website and practice platform for candidates preparing for competitive civil service, departmental, university admission, and recruitment examinations in Pakistan. It hosts 14,890+ practice multiple-choice questions (MCQs) across 469 topic sets, 33 academic subject hubs, 30 exam preparation guides, 19 long-form study guides, and 8 exam analysis articles covering FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, and NTS.
 
 ExamHub.pk is structured to provide independent, syllabus-aligned exam preparation resources for candidates across Pakistan. Every exam and subject guide points candidates to official commission websites for authoritative vacancy notices, eligibility rules, deadlines, syllabi, and results.
 
@@ -8,7 +8,7 @@ ExamHub.pk is structured to provide independent, syllabus-aligned exam preparati
 
 - [Take Syllabus Mock Tests](https://examhub.pk/practice): Timed mock test engine simulating competitive exam conditions and syllabus blueprints for federal and provincial recruitments.
 - [Exam Preparation Guides by Post](https://examhub.pk/jobs): Syllabus breakdowns, paper patterns, and targeted preparation modules for federal and provincial recruitment posts.
-- [Complete Subject MCQ Library](https://examhub.pk/mcqs): Searchable repository of 14,700+ practice multiple-choice questions organized by academic subject and topic.
+- [Complete Subject MCQ Library](https://examhub.pk/mcqs): Searchable repository of 14,890+ practice multiple-choice questions organized by academic subject and topic.
 - [Subject Portals](https://examhub.pk/subjects): 33 academic subject hubs with syllabus overviews, topic indices, and modular practice series.
 - [Competitive Exams Hub](https://examhub.pk/exams): 30 dedicated exam portals covering paper formats, preparation strategies, and related practice sets.
 - [Academic Study Guides](https://examhub.pk/guides): 19 in-depth guides on time management, precis writing, current affairs analysis, Islamiat, Pakistan Studies, and MCQ attempt strategies.
