@@ -2,7 +2,7 @@
 title: Geography
 description: Physical geography, geomorphology, climatology, oceanography, economic geography, and world regional analysis.
 icon: earth
-updatedDate: "2026-10-14"
+updatedDate: "2026-12-26"
 syllabusWeightage: 100 Marks in CSS/PMS Optional; 10-15% in General Screening
 relatedExams:
   - CSS

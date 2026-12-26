@@ -458,4 +458,61 @@ const difficultyColors: Record<string, string> = {
       "courseWorkload": `${totalQuestions} Practice Questions across ${availableCount} Topics`
     }
   })} />
+
+  <!-- CollectionPage + ItemList JSON-LD for Search & LLM Citation -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": `${subject.data.title} MCQs & Practice Sets`,
+    "description": subject.data.description,
+    "url": `https://examhub.pk/subjects/${subject.slug}`,
+    "inLanguage": "en-PK",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "ExamHub.pk",
+      "url": "https://examhub.pk"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": availableCount,
+      "itemListElement": activeTopics.slice(0, 50).map((t: any, idx: number) => ({
+        "@type": "ListItem",
+        "position": idx + 1,
+        "name": `${t.name} (${t.realCount} MCQs)`,
+        "url": `https://examhub.pk/mcqs/${subject.slug}/${t.slug}`
+      }))
+    }
+  })} />
+
+  <!-- FAQPage JSON-LD for Featured Snippets & AI Overviews -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": `How many ${subject.data.title} MCQs are available on ExamHub.pk?`,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": `ExamHub.pk currently provides ${totalQuestions} practice MCQs across ${availableCount} topic modules in ${subject.data.title}, each with answer keys and detailed explanations.`
+        }
+      },
+      {
+        "@type": "Question",
+        "name": `Which competitive exams cover ${subject.data.title}?`,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": `${subject.data.title} is relevant for ${(subject.data.relatedExams || []).join(', ')}. Syllabus weightage: ${subject.data.syllabusWeightage}.`
+        }
+      },
+      {
+        "@type": "Question",
+        "name": `Is ${subject.data.title} MCQ practice free on ExamHub.pk?`,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": `Yes. All ${subject.data.title} topic sets and interactive explanations are freely accessible on examhub.pk and on the ExamHub Android app.`
+        }
+      }
+    ]
+  })} />
 </BaseLayout>

@@ -2,7 +2,7 @@
 title: Metallurgical Engineering
 description: Physical metallurgy, extractive metallurgy, phase transformations, mechanical metallurgy, and materials characterization.
 icon: flame
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: Technical test for Pakistan Steel, PAEC, NESCOM, and HIT
 relatedExams:
   - PAEC
@@ -10,114 +10,27 @@ relatedExams:
   - HIT
   - FPSC
 subtopics:
-  - name: Electrometallurgy And Corrosion — Part 1
-    slug: electrometallurgy-and-corrosion-part-1
-    questionCount: 10
-  - name: Electrometallurgy And Corrosion — Part 2
-    slug: electrometallurgy-and-corrosion-part-2
-    questionCount: 10
-  - name: Extractive Metallurgy — Part 1
-    slug: extractive-metallurgy-part-1
-    questionCount: 10
-  - name: Extractive Metallurgy — Part 2
-    slug: extractive-metallurgy-part-2
-    questionCount: 10
-  - name: Foundry Metallurgy — Part 1
-    slug: foundry-metallurgy-part-1
-    questionCount: 10
-  - name: Foundry Metallurgy — Part 2
-    slug: foundry-metallurgy-part-2
-    questionCount: 10
-  - name: Fuels_ Furnace And Refractories Technology — Part 1
-    slug: fuels-furnace-and-refractories-technology-part-1
-    questionCount: 10
-  - name: Fuels_ Furnace And Refractories Technology — Part 2
-    slug: fuels-furnace-and-refractories-technology-part-2
-    questionCount: 10
-  - name: Introduction To Metallurgy — Part 1
-    slug: introduction-to-metallurgy-part-1
-    questionCount: 10
-  - name: Introduction To Metallurgy — Part 2
-    slug: introduction-to-metallurgy-part-2
-    questionCount: 10
-  - name: Iron Making In Metallurgy — Part 1
-    slug: iron-making-in-metallurgy-part-1
-    questionCount: 10
-  - name: Iron Making In Metallurgy — Part 2
-    slug: iron-making-in-metallurgy-part-2
-    questionCount: 10
-  - name: Material Science In Metallurgy — Part 1
-    slug: material-science-in-metallurgy-part-1
-    questionCount: 10
+  - name: Alloys, Corrosion & Materials Testing
+    slug: alloys-corrosion-and-testing
+    questionCount: 15
+  - name: Extractive Metallurgy & Corrosion
+    slug: extractive-metallurgy-and-corrosion
+    questionCount: 25
+  - name: Heat Treatment & Materials Testing
+    slug: heat-treatment-and-materials-testing
+    questionCount: 25
+  - name: Iron-Carbon Diagrams & Heat Treatment
+    slug: iron-steel-and-phase-diagrams
+    questionCount: 12
   - name: Material Science In Metallurgy — Part 2
     slug: material-science-in-metallurgy-part-2
     questionCount: 5
-  - name: Mechanical Metallurgy — Part 1
-    slug: mechanical-metallurgy-part-1
-    questionCount: 10
-  - name: Mechanical Metallurgy — Part 2
-    slug: mechanical-metallurgy-part-2
-    questionCount: 10
-  - name: Metallurgical Analysis
-    slug: metallurgical-analysis
-    questionCount: 10
-  - name: Metallurgical Testing And Inspection — Part 1
-    slug: metallurgical-testing-and-inspection-part-1
-    questionCount: 10
-  - name: Metallurgical Testing And Inspection — Part 2
-    slug: metallurgical-testing-and-inspection-part-2
-    questionCount: 10
-  - name: Metallurgical Thermodynamics And Kinetics — Part 1
-    slug: metallurgical-thermodynamics-and-kinetics-part-1
-    questionCount: 10
-  - name: Metallurgical Thermodynamics And Kinetics — Part 2
-    slug: metallurgical-thermodynamics-and-kinetics-part-2
-    questionCount: 10
-  - name: Metallurgy Of Nuclear Metals — Part 1
-    slug: metallurgy-of-nuclear-metals-part-1
-    questionCount: 10
   - name: Metallurgy Of Nuclear Metals — Part 2
     slug: metallurgy-of-nuclear-metals-part-2
     questionCount: 7
-  - name: Mineral Dressing In Metallurgy — Part 1
-    slug: mineral-dressing-in-metallurgy-part-1
-    questionCount: 10
-  - name: Mineral Dressing In Metallurgy — Part 2
-    slug: mineral-dressing-in-metallurgy-part-2
-    questionCount: 10
-  - name: Miscellaneous In Metallurgy — Part 1
-    slug: miscellaneous-in-metallurgy-part-1
-    questionCount: 10
-  - name: Miscellaneous In Metallurgy — Part 2
-    slug: miscellaneous-in-metallurgy-part-2
-    questionCount: 10
-  - name: Physical Metallurgy — Part 1
-    slug: physical-metallurgy-part-1
-    questionCount: 10
-  - name: Physical Metallurgy — Part 2
-    slug: physical-metallurgy-part-2
-    questionCount: 10
-  - name: Physics Of Metals In Metallurgy — Part 1
-    slug: physics-of-metals-in-metallurgy-part-1
-    questionCount: 10
-  - name: Physics Of Metals In Metallurgy — Part 2
-    slug: physics-of-metals-in-metallurgy-part-2
-    questionCount: 10
-  - name: Powder Metallurgy — Part 1
-    slug: powder-metallurgy-part-1
-    questionCount: 10
-  - name: Powder Metallurgy — Part 2
-    slug: powder-metallurgy-part-2
-    questionCount: 10
-  - name: Steel Making In Metallurgy — Part 1
-    slug: steel-making-in-metallurgy-part-1
-    questionCount: 10
-  - name: Steel Making In Metallurgy — Part 2
-    slug: steel-making-in-metallurgy-part-2
-    questionCount: 10
-  - name: Welding Metallurgy
-    slug: welding-metallurgy
-    questionCount: 10
+  - name: Physical Metallurgy & Phase Diagrams
+    slug: physical-metallurgy-and-phase-diagrams
+    questionCount: 25
 ---
 
 ## Metallurgical Engineering in Technical Tests

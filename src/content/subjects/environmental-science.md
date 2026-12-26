@@ -2,7 +2,7 @@
 title: Environmental Science and Ecology
 description: Ecosystems, biodiversity, pollution, natural resources and climate change with specific reference to Pakistan's environmental challenges.
 icon: leaf
-updatedDate: "2026-10-12"
+updatedDate: "2026-12-26"
 syllabusWeightage: 10-15% in Everyday Science and Current Affairs components
 relatedExams:
   - CSS
@@ -11,12 +11,27 @@ relatedExams:
   - FPSC
   - NTS
 subtopics:
-  - name: Ecology, Biodiversity and Pollution
-    slug: ecology-and-biodiversity
-    questionCount: 12
+  - name: Climate Change & Global Treaties
+    slug: climate-change-and-global-treaties
+    questionCount: 25
   - name: Climate Change and Pakistan
     slug: climate-change-pakistan
     questionCount: 12
+  - name: Ecology, Biodiversity and Pollution
+    slug: ecology-and-biodiversity
+    questionCount: 12
+  - name: Ecosystems, Biodiversity & Pakistan Environment
+    slug: ecosystems-biodiversity-and-pakistan-environment
+    questionCount: 25
+  - name: Pollution Control & Waste Management
+    slug: pollution-control-and-waste-management
+    questionCount: 25
+  - name: Pollution, Climate Treaties & EIA
+    slug: pollution-climate-and-treaties
+    questionCount: 12
+  - name: Wastewater, Biodiversity & Sustainability
+    slug: waste-water-and-conservation
+    questionCount: 15
 ---
 ## Environmental Science in General Knowledge and Technical Papers
 

@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
-import { getMCQStore, jsonResponse, optionsResponse, type EnrichedMCQ } from '../../../lib/api-helpers';
+import { getCollection } from 'astro:content';
+import { getMCQStore, jsonResponse, optionsResponse, slugifyTag, type EnrichedMCQ } from '../../../lib/api-helpers';
 
 export const prerender = false;
 
-// Fisher-Yates shuffle
 function shuffleArray<T>(array: T[]): T[] {
   const arr = [...array];
   for (let i = arr.length - 1; i > 0; i--) {
@@ -17,14 +17,14 @@ export const GET: APIRoute = async ({ url }) => {
   try {
     const page = Math.max(1, parseInt(url.searchParams.get('page') || '1', 10));
     const limit = Math.max(1, Math.min(100, parseInt(url.searchParams.get('limit') || '10', 10)));
-    
-    // Category / Subject filters (supports 'subject', 'category', 'categoryId')
+
     const rawCategory = (
       url.searchParams.get('subject') ||
       url.searchParams.get('category') ||
       url.searchParams.get('categoryId') ||
       ''
     ).trim().toLowerCase();
+    const isExamPrefixed = rawCategory.startsWith('exam-');
     const cleanCategory = rawCategory.replace(/^exam-/, '');
 
     const topicFilter = url.searchParams.get('topic')?.trim().toLowerCase() || null;
@@ -35,26 +35,41 @@ export const GET: APIRoute = async ({ url }) => {
 
     const store = await getMCQStore();
 
-    // Fast indexed path if filtering primarily by subject or topic
     let candidates: EnrichedMCQ[];
     if (topicFilter && store.byTopic.has(topicFilter)) {
       candidates = store.byTopic.get(topicFilter)!;
-    } else if (cleanCategory && store.bySubject.has(cleanCategory)) {
+    } else if (cleanCategory && !isExamPrefixed && store.bySubject.has(cleanCategory)) {
       candidates = store.bySubject.get(cleanCategory)!;
     } else {
       candidates = store.all;
     }
 
-    // Apply secondary filters
     let filtered = candidates;
 
-    if (cleanCategory && !store.bySubject.has(cleanCategory)) {
-      // Could be an exam category like 'exam-fpsc' or topic
-      filtered = filtered.filter((q) =>
-        q.subject === cleanCategory ||
-        q.topic === cleanCategory ||
-        q.targetExams.some((ex) => ex.toLowerCase() === cleanCategory)
-      );
+    if (cleanCategory && (isExamPrefixed || !store.bySubject.has(cleanCategory))) {
+      const exams = await getCollection('exams');
+      const matchedExam = exams.find((e) => e.slug.toLowerCase() === cleanCategory);
+
+      if (matchedExam) {
+        const featuredSet = new Set(
+          (matchedExam.data.featuredSubjects || []).map((s) => slugifyTag(s))
+        );
+        const matchTokens = new Set(
+          [matchedExam.slug, matchedExam.data.commission, matchedExam.data.title.split(' ')[0]]
+            .filter(Boolean)
+            .map((t) => slugifyTag(t as string))
+        );
+        filtered = filtered.filter((q) =>
+          featuredSet.has(slugifyTag(q.subject)) ||
+          q.targetExams.some((ex) => matchTokens.has(slugifyTag(ex)))
+        );
+      } else {
+        filtered = filtered.filter((q) =>
+          q.subject === cleanCategory ||
+          q.topic === cleanCategory ||
+          q.targetExams.some((ex) => slugifyTag(ex) === slugifyTag(cleanCategory))
+        );
+      }
     }
 
     if (topicFilter && filtered === store.all) {
@@ -62,8 +77,9 @@ export const GET: APIRoute = async ({ url }) => {
     }
 
     if (examFilter) {
+      const examSlug = slugifyTag(examFilter);
       filtered = filtered.filter((q) =>
-        q.targetExams.some((ex) => ex.toLowerCase().includes(examFilter))
+        q.targetExams.some((ex) => slugifyTag(ex).includes(examSlug) || ex.toLowerCase().includes(examFilter))
       );
     }
 
@@ -78,11 +94,11 @@ export const GET: APIRoute = async ({ url }) => {
         q.question.toLowerCase().includes(searchQuery) ||
         q.options.some((opt) => opt.toLowerCase().includes(searchQuery)) ||
         q.explanation.toLowerCase().includes(searchQuery) ||
-        (q.keyConcept && q.keyConcept.toLowerCase().includes(searchQuery))
+        (q.keyConcept && q.keyConcept.toLowerCase().includes(searchQuery)) ||
+        (q.topicName && q.topicName.toLowerCase().includes(searchQuery))
       );
     }
 
-    // Shuffle if random mode requested (e.g. mock test generation in Flutter)
     if (isRandom) {
       filtered = shuffleArray(filtered);
     }

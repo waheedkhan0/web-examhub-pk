@@ -2,7 +2,7 @@ import { getCollection } from 'astro:content';
 
 export const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS',
+  'Access-Control-Allow-Methods': 'GET, POST, PUT, PATCH, DELETE, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type, Authorization, Accept',
 };
 
@@ -21,6 +21,100 @@ export function optionsResponse(): Response {
     status: 204,
     headers: CORS_HEADERS,
   });
+}
+
+export function slugifyTag(value: string): string {
+  return String(value || '')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+export interface DecodedUser {
+  userId: string;
+  email: string;
+  name: string;
+  image: string | null;
+}
+
+export function extractUserFromRequest(request: Request): DecodedUser | null {
+  const authHeader = request.headers.get('authorization') || '';
+  if (!authHeader.startsWith('Bearer eh_jwt_')) return null;
+  try {
+    const raw = authHeader.slice('Bearer eh_jwt_'.length);
+    const decoded = JSON.parse(Buffer.from(raw, 'base64').toString('utf-8'));
+    const email = String(decoded.email || '').trim();
+    const userId = String(decoded.userId || '').trim();
+    if (!userId && !email) return null;
+    return {
+      userId: userId || `usr_${Buffer.from(email).toString('hex').substring(0, 12)}`,
+      email: email || 'candidate@examhub.pk',
+      name: String(decoded.name || (email ? email.split('@')[0] : 'Candidate')).trim(),
+      image: decoded.image ? String(decoded.image) : null,
+    };
+  } catch {
+    return null;
+  }
+}
+
+export interface StoredNotification {
+  id: string;
+  userId: string;
+  title: string;
+  body: string;
+  data: string | null;
+  isRead: boolean;
+  createdAt: string;
+}
+
+export interface UserState {
+  quizzesAttempted: number;
+  mcqsVoted: number;
+  bookmarkedMCQs: number;
+  fcmToken: string | null;
+  notifications: StoredNotification[];
+}
+
+const userStateStore = new Map<string, UserState>();
+
+function buildDefaultNotifications(userId: string): StoredNotification[] {
+  const now = new Date('2026-12-26T00:00:00.000Z').toISOString();
+  return [
+    {
+      id: 'notif-welcome-v2',
+      userId,
+      title: 'Welcome to ExamHub 2.0',
+      body: 'Practice 16,000+ MCQs with worked explanations, key concepts, and exam tips across 38 subjects.',
+      data: JSON.stringify({ type: 'welcome' }),
+      isRead: false,
+      createdAt: now,
+    },
+    {
+      id: 'notif-new-subjects-2026',
+      userId,
+      title: 'New Subjects Added: Economics, IR, Political Science, Statistics & Sociology',
+      body: 'Explore fresh exam-level MCQ sets and full syllabus mock tests for CSS, PMS, FPSC, PPSC, and KPPSC.',
+      data: JSON.stringify({ type: 'content_update' }),
+      isRead: false,
+      createdAt: now,
+    },
+  ];
+}
+
+export function getUserState(userId: string): UserState {
+  let state = userStateStore.get(userId);
+  if (!state) {
+    state = {
+      quizzesAttempted: 0,
+      mcqsVoted: 0,
+      bookmarkedMCQs: 0,
+      fcmToken: null,
+      notifications: buildDefaultNotifications(userId),
+    };
+    userStateStore.set(userId, state);
+  }
+  return state;
 }
 
 export interface EnrichedMCQ {
@@ -48,7 +142,7 @@ export interface EnrichedMCQ {
   isFlagged: boolean;
 }
 
-// In-memory cache for all MCQs and indexed structures to provide rapid responses to Flutter
+// In-memory cache for all MCQs and indexed structures to provide rapid responses to mobile/web clients
 interface CacheStore {
   all: EnrichedMCQ[];
   bySubject: Map<string, EnrichedMCQ[]>;

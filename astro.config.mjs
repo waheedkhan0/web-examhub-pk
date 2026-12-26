@@ -17,8 +17,6 @@ export default defineConfig({
     '/subjects/mass-communication': '/subjects',
     '/subjects/pharmacy': '/subjects',
     '/subjects/philosophy': '/subjects',
-    '/subjects/political-science': '/subjects/pakistan-studies',
-    '/subjects/sociology': '/subjects',
   },
   adapter: node({
     mode: 'standalone',

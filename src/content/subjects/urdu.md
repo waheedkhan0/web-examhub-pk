@@ -2,7 +2,7 @@
 title: Urdu Language and Literature
 description: Urdu grammar, vocabulary, idioms and classical and modern literature for CSS, PMS and provincial commission papers.
 icon: language
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: Compulsory in PMS; 10-15% in PPSC/FPSC general tests
 relatedExams:
   - CSS
@@ -10,18 +10,9 @@ relatedExams:
   - PPSC
   - FPSC
 subtopics:
-  - name: Urdu Grammar and Vocabulary
-    slug: grammar-and-vocabulary
-    questionCount: 12
-  - name: Urdu Literature and Authors
-    slug: literature-and-authors
-    questionCount: 12
   - name: Urdu Adab & Qawaid — Past Papers — Part 1
     slug: urdu-past-papers-part-1
     questionCount: 40
-  - name: Urdu Adab & Qawaid — Past Papers — Part 2
-    slug: urdu-past-papers-part-2
-    questionCount: 10
   - name: Urdu Adab & Qawaid — Past Papers — Part 3
     slug: urdu-past-papers-part-3
     questionCount: 40
@@ -40,6 +31,18 @@ subtopics:
   - name: Urdu Adab & Qawaid — Past Papers — Part 8
     slug: urdu-past-papers-part-8
     questionCount: 20
+  - name: Urdu Grammar and Vocabulary
+    slug: grammar-and-vocabulary
+    questionCount: 12
+  - name: Urdu Grammar, Muhawrat & Proverbs
+    slug: urdu-grammar-muhawrat-and-zarb-ul-amsal
+    questionCount: 25
+  - name: Urdu Literature and Authors
+    slug: literature-and-authors
+    questionCount: 12
+  - name: Urdu Literature, Poets & Prose
+    slug: urdu-literature-poets-and-prose-movements
+    questionCount: 25
 ---
 
 ## Urdu in the Competitive Examinations

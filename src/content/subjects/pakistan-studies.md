@@ -2,7 +2,7 @@
 title: Pakistan Studies & Constitutional Affairs
 description: Master Pakistan history from the 1857 War of Independence through the Pakistan Movement, 1947 independence, 1973 Constitution, geography, rivers, and national resources.
 icon: flag
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 15-20% in CSS/PMS, 20% in PPSC/FPSC General Papers
 relatedExams:
   - CSS
@@ -13,114 +13,27 @@ relatedExams:
   - SPSC
   - KPPSC
 subtopics:
-  - name: Geography, Borders & Mountain Passes
-    slug: geography
-    questionCount: 18
+  - name: Constitutional Amendments & Governance
+    slug: constitutional-amendments-and-governance-2026
+    questionCount: 25
   - name: Constitutional History & 1973 Constitution
     slug: constitution
     questionCount: 22
-  - name: Freedom Movement (1857–1947)
-    slug: freedom-movement
-    questionCount: 35
-  - name: Rivers, Dams & Water Barrages
-    slug: rivers-and-dams
-    questionCount: 10
-  - name: National Economy, Energy & Resources
-    slug: economy-and-resources
-    questionCount: 10
-  - name: Defence & Armed Forces
-    slug: defence-and-armed-forces
-    questionCount: 10
-  - name: Firsts in Pakistan — Pioneers & Milestones
-    slug: firsts-in-pakistan
-    questionCount: 10
   - name: Foreign Policy, Treaties & Agreements
     slug: foreign-policy-and-treaties
     questionCount: 22
-  - name: Government & Politics
-    slug: government-and-politics
-    questionCount: 10
-  - name: Constitutional & Legal History — Part 1
-    slug: constitution-part-1
-    questionCount: 10
-  - name: Constitutional & Legal History — Part 2
-    slug: constitution-part-2
-    questionCount: 10
-  - name: Constitutional & Legal History — Part 3
-    slug: constitution-part-3
-    questionCount: 10
-  - name: Defence & Armed Forces — Part 1
-    slug: defence-and-armed-forces-part-1
-    questionCount: 10
-  - name: Defence & Armed Forces — Part 2
-    slug: defence-and-armed-forces-part-2
-    questionCount: 10
-  - name: Foreign Policy, Treaties & Agreements — Part 1
-    slug: foreign-policy-and-treaties-part-1
-    questionCount: 10
-  - name: Foreign Policy, Treaties & Agreements — Part 2
-    slug: foreign-policy-and-treaties-part-2
-    questionCount: 10
-  - name: Freedom Movement & History — Part 1
-    slug: freedom-movement-part-1
-    questionCount: 10
-  - name: Freedom Movement & History — Part 2
-    slug: freedom-movement-part-2
-    questionCount: 10
-  - name: Freedom Movement & History — Part 3
-    slug: freedom-movement-part-3
-    questionCount: 10
-  - name: Freedom Movement & History — Part 4
-    slug: freedom-movement-part-4
-    questionCount: 10
-  - name: Freedom Movement & History — Part 5
-    slug: freedom-movement-part-5
-    questionCount: 10
-  - name: Geography, Borders & Mountain Passes — Part 1
-    slug: geography-part-1
-    questionCount: 10
-  - name: Geography, Borders & Mountain Passes — Part 2
-    slug: geography-part-2
-    questionCount: 10
-  - name: Geography, Borders & Mountain Passes — Part 3
-    slug: geography-part-3
-    questionCount: 10
-  - name: Geography, Borders & Mountain Passes — Part 4
-    slug: geography-part-4
-    questionCount: 10
-  - name: Geography, Borders & Mountain Passes — Part 5
-    slug: geography-part-5
-    questionCount: 10
-  - name: Government & Politics — Part 1
-    slug: government-and-politics-part-1
-    questionCount: 10
-  - name: Government & Politics — Part 2
-    slug: government-and-politics-part-2
-    questionCount: 10
-  - name: Government & Politics — Part 3
-    slug: government-and-politics-part-3
-    questionCount: 10
-  - name: Government & Politics — Part 4
-    slug: government-and-politics-part-4
-    questionCount: 10
-  - name: Pakistan Studies — Mixed Practice — Part 1
-    slug: pakistan-studies-misc-part-1
-    questionCount: 10
-  - name: Pakistan Studies — Mixed Practice — Part 2
-    slug: pakistan-studies-misc-part-2
-    questionCount: 10
-  - name: Pakistan Studies — Mixed Practice — Part 3
-    slug: pakistan-studies-misc-part-3
-    questionCount: 10
-  - name: Pakistan Studies — Mixed Practice — Part 4
-    slug: pakistan-studies-misc-part-4
-    questionCount: 10
-  - name: Pakistan Studies — Mixed Practice — Part 5
-    slug: pakistan-studies-misc-part-5
-    questionCount: 10
-  - name: Fia Recruitment Screening
-    slug: fia-recruitment-screening
-    questionCount: 10
+  - name: Freedom Movement (1857–1947)
+    slug: freedom-movement-1857-1947-deep-dive
+    questionCount: 25
+  - name: Freedom Movement (1857–1947)
+    slug: freedom-movement
+    questionCount: 35
+  - name: Geography, Borders & Mountain Passes
+    slug: geography
+    questionCount: 18
+  - name: Pakistan Geography, Rivers & Passes
+    slug: pakistan-geography-rivers-passes-and-provinces
+    questionCount: 25
   - name: Pakistan Studies — Commission Past Papers — Part 1
     slug: pak-study-past-papers-part-1
     questionCount: 40
@@ -142,6 +55,9 @@ subtopics:
   - name: Pakistan Studies — Commission Past Papers — Part 7
     slug: pak-study-past-papers-part-7
     questionCount: 39
+  - name: Rivers, Dams & Water Barrages
+    slug: rivers-and-dams
+    questionCount: 10
 ---
 
 ## Pakistan Studies: The Bedrock of Pakistani Competitive Exams

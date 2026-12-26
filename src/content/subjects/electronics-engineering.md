@@ -2,7 +2,7 @@
 title: Electronics & Communications Engineering
 description: Digital electronics, analog circuits, microprocessors, signals and systems, wireless communications, and VLSI.
 icon: satellite
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 80-100% in PTA, Telecom, PAEC, and Commission Engineer exams
 relatedExams:
   - FPSC
@@ -11,129 +11,24 @@ relatedExams:
   - PAEC
   - NTS
 subtopics:
-  - name: Analog Electronics — Part 1
-    slug: analog-electronics-part-1
-    questionCount: 10
-  - name: Analog Electronics — Part 2
-    slug: analog-electronics-part-2
-    questionCount: 10
-  - name: Communication Systems — Part 1
-    slug: communication-systems-part-1
-    questionCount: 10
-  - name: Communication Systems — Part 2
-    slug: communication-systems-part-2
-    questionCount: 10
-  - name: Control Systems — Part 1
-    slug: control-systems-part-1
-    questionCount: 10
-  - name: Control Systems — Part 2
-    slug: control-systems-part-2
-    questionCount: 10
-  - name: Digital Communication — Part 1
-    slug: digital-communication-part-1
-    questionCount: 10
-  - name: Digital Communication — Part 2
-    slug: digital-communication-part-2
-    questionCount: 10
-  - name: Digital Electronics — Part 1
-    slug: digital-electronics-part-1
-    questionCount: 10
-  - name: Digital Electronics — Part 2
-    slug: digital-electronics-part-2
-    questionCount: 10
-  - name: Electromagnetic Field Theory — Part 1
-    slug: electromagnetic-field-theory-part-1
-    questionCount: 10
-  - name: Electromagnetic Field Theory — Part 2
-    slug: electromagnetic-field-theory-part-2
-    questionCount: 10
-  - name: Electronic Devices And Circuits — Part 1
-    slug: electronic-devices-and-circuits-part-1
-    questionCount: 10
-  - name: Electronic Devices And Circuits — Part 2
-    slug: electronic-devices-and-circuits-part-2
-    questionCount: 10
-  - name: Embedded Systems — Part 1
-    slug: embedded-systems-part-1
-    questionCount: 10
-  - name: Embedded Systems — Part 2
-    slug: embedded-systems-part-2
-    questionCount: 10
-  - name: Information Theory And Coding — Part 1
-    slug: information-theory-and-coding-part-1
-    questionCount: 10
-  - name: Information Theory And Coding — Part 2
-    slug: information-theory-and-coding-part-2
-    questionCount: 10
-  - name: Materials And Components — Part 1
-    slug: materials-and-components-part-1
-    questionCount: 10
-  - name: Materials And Components — Part 2
-    slug: materials-and-components-part-2
-    questionCount: 10
-  - name: Measurement And Instrumentation — Part 1
-    slug: measurement-and-instrumentation-part-1
-    questionCount: 10
-  - name: Measurement And Instrumentation — Part 2
-    slug: measurement-and-instrumentation-part-2
-    questionCount: 10
-  - name: Microprocessors And Microcontrollers — Part 1
-    slug: microprocessors-and-microcontrollers-part-1
-    questionCount: 10
-  - name: Microprocessors And Microcontrollers — Part 2
-    slug: microprocessors-and-microcontrollers-part-2
-    questionCount: 10
-  - name: Microwave Communication — Part 1
-    slug: microwave-communication-part-1
-    questionCount: 10
-  - name: Microwave Communication — Part 2
-    slug: microwave-communication-part-2
-    questionCount: 10
-  - name: Network Theory And Analysis — Part 1
-    slug: network-theory-and-analysis-part-1
-    questionCount: 10
-  - name: Network Theory And Analysis — Part 2
-    slug: network-theory-and-analysis-part-2
-    questionCount: 10
-  - name: Optical Communication — Part 1
-    slug: optical-communication-part-1
-    questionCount: 10
-  - name: Optical Communication — Part 2
-    slug: optical-communication-part-2
-    questionCount: 10
-  - name: Power Electronics — Part 1
-    slug: power-electronics-part-1
-    questionCount: 10
-  - name: Power Electronics — Part 2
-    slug: power-electronics-part-2
-    questionCount: 10
+  - name: Analog & Digital Communication Systems
+    slug: analog-and-digital-communication-systems
+    questionCount: 25
+  - name: Communication Systems & Microprocessors
+    slug: communication-and-microprocessors
+    questionCount: 15
+  - name: Digital Electronics & Microprocessors
+    slug: digital-electronics-and-microprocessors
+    questionCount: 25
   - name: Radio Receivers
     slug: radio-receivers
     questionCount: 24
-  - name: Satellite Communication — Part 1
-    slug: satellite-communication-part-1
-    questionCount: 10
-  - name: Satellite Communication — Part 2
-    slug: satellite-communication-part-2
-    questionCount: 10
-  - name: Signal Processing — Part 1
-    slug: signal-processing-part-1
-    questionCount: 10
-  - name: Signal Processing — Part 2
-    slug: signal-processing-part-2
-    questionCount: 10
-  - name: Vlsi Design And Testing — Part 1
-    slug: vlsi-design-and-testing-part-1
-    questionCount: 10
-  - name: Vlsi Design And Testing — Part 2
-    slug: vlsi-design-and-testing-part-2
-    questionCount: 10
-  - name: Wireless Communication — Part 1
-    slug: wireless-communication-part-1
-    questionCount: 10
-  - name: Wireless Communication — Part 2
-    slug: wireless-communication-part-2
-    questionCount: 10
+  - name: Semiconductor Devices & Amplifiers
+    slug: semiconductor-devices-and-amplifiers
+    questionCount: 25
+  - name: Semiconductors, Op-Amps & Digital Logic
+    slug: semiconductors-and-digital-logic
+    questionCount: 12
 ---
 
 ## Electronics Engineering in Technical Tests

@@ -2,19 +2,19 @@
 title: Pedagogy and Teaching Methodology
 description: Learning theory, child development, instructional design, assessment and classroom management for teaching-service commissions.
 icon: graduation
-updatedDate: "2026-10-12"
+updatedDate: "2026-12-26"
 syllabusWeightage: Core paper for PET, Lecturer and Assistant Professor recruitment
 relatedExams:
   - PPSC
   - FPSC
   - NTS
 subtopics:
-  - name: Teaching Methods and Classroom Practice
-    slug: teaching-methods
-    questionCount: 12
   - name: Child Development and Educational Psychology
     slug: child-development
     questionCount: 12
+  - name: FPSC Lecturer (BS-17) Past Papers — Part 1
+    slug: fpsc-lecturer-past-papers-part-1
+    questionCount: 10
   - name: Pedagogy & Teaching Methodology — Past Papers — Part 1
     slug: pedagogy-past-papers-part-1
     questionCount: 40
@@ -39,9 +39,9 @@ subtopics:
   - name: Pedagogy & Teaching Methodology — Past Papers — Part 8
     slug: pedagogy-past-papers-part-8
     questionCount: 19
-  - name: FPSC Lecturer (BS-17) Past Papers — Part 1
-    slug: fpsc-lecturer-past-papers-part-1
-    questionCount: 10
+  - name: Teaching Methods and Classroom Practice
+    slug: teaching-methods
+    questionCount: 12
 ---
 ## Pedagogy in Teacher Recruitment
 

@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { jsonResponse, optionsResponse } from '../../../../lib/api-helpers';
+import { extractUserFromRequest, getUserState, jsonResponse, optionsResponse } from '../../../../lib/api-helpers';
 
 export const prerender = false;
 
@@ -29,7 +29,6 @@ export const POST: APIRoute = async ({ params, request }) => {
 
     questions.forEach((q) => {
       const mcqId = `${set.data.subject}-${set.data.topic}-${q.id}`;
-      // Allow lookup by full mcqId or numeric string q.id
       const ansGiven = userAnswers[mcqId] !== undefined
         ? userAnswers[mcqId]
         : (userAnswers[String(q.id)] !== undefined ? userAnswers[String(q.id)] : null);
@@ -46,8 +45,17 @@ export const POST: APIRoute = async ({ params, request }) => {
         correctAnswer: q.answer,
         isCorrect,
         explanation: q.explanation || 'Detailed worked solution.',
+        keyConcept: q.keyConcept || null,
+        examTip: q.examTip || null,
       });
     });
+
+    const decoded = extractUserFromRequest(request);
+    if (decoded) {
+      getUserState(decoded.userId).quizzesAttempted++;
+    } else if (body.userId) {
+      getUserState(String(body.userId)).quizzesAttempted++;
+    }
 
     const percentage = total > 0 ? Math.round((score / total) * 10000) / 100 : 0;
     const resultId = `result-${Date.now()}-${Math.random().toString(36).substring(2, 7)}`;

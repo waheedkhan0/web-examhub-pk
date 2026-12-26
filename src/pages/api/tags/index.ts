@@ -1,36 +1,36 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { jsonResponse, optionsResponse } from '../../../lib/api-helpers';
+import { jsonResponse, optionsResponse, slugifyTag } from '../../../lib/api-helpers';
 
 export const prerender = false;
 
 export const GET: APIRoute = async () => {
   try {
     const mcqSets = await getCollection('mcqs');
-    const exams = await getCollection('exams');
-
-    const tagCounts = new Map<string, number>();
+    const tagMap = new Map<string, { name: string; slug: string; count: number }>();
 
     mcqSets.forEach((set) => {
       (set.data.targetExams || []).forEach((t) => {
-        const key = t.trim();
-        tagCounts.set(key, (tagCounts.get(key) ?? 0) + 1);
+        const name = t.trim();
+        const slug = slugifyTag(name);
+        if (!slug) return;
+        const existing = tagMap.get(slug);
+        if (existing) {
+          existing.count++;
+        } else {
+          tagMap.set(slug, { name, slug, count: 1 });
+        }
       });
     });
 
-    exams.forEach((exam) => {
-      const key = exam.data.title.split(' ')[0];
-      if (!tagCounts.has(key)) {
-        tagCounts.set(key, 5);
-      }
-    });
-
-    const tags = Array.from(tagCounts.entries()).map(([name, count]) => ({
-      id: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-      name,
-      slug: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-      quizCount: count,
-    }));
+    const tags = Array.from(tagMap.values())
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
+      .map((t) => ({
+        id: t.slug,
+        name: t.name,
+        slug: t.slug,
+        quizCount: t.count,
+      }));
 
     return jsonResponse({
       data: tags,

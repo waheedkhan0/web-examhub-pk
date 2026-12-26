@@ -2,7 +2,7 @@
 title: Biology (MDCAT & FSc)
 description: Objective biology MCQs for MDCAT, FSc and PPSC/FPSC science posts — cell biology, genetics, human and plant physiology, ecology and biomolecules, each with a worked explanation.
 icon: leaf
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 60 of 200 MCQs in PMC MDCAT; 15-20% in PPSC/FPSC science posts
 relatedExams:
   - MDCAT
@@ -10,150 +10,27 @@ relatedExams:
   - FPSC
   - NTS
 subtopics:
-  - name: Biomolecules & Biochemistry — Part 1
-    slug: biochemistry-part-1
-    questionCount: 10
-  - name: Biomolecules & Biochemistry — Part 2
-    slug: biochemistry-part-2
-    questionCount: 10
-  - name: Biological Classification
-    slug: biological-classification
-    questionCount: 10
-  - name: Biology — Mixed Practice — Part 1
-    slug: biology-misc-part-1
-    questionCount: 10
-  - name: Biology — Mixed Practice — Part 2
-    slug: biology-misc-part-2
-    questionCount: 10
-  - name: Biology — Mixed Practice — Part 3
-    slug: biology-misc-part-3
-    questionCount: 10
-  - name: Biology — Mixed Practice — Part 4
-    slug: biology-misc-part-4
-    questionCount: 10
-  - name: Cell Biology — Part 1
-    slug: cell-biology-part-1
-    questionCount: 10
-  - name: Cell Biology — Part 2
-    slug: cell-biology-part-2
-    questionCount: 10
-  - name: Cell Structure & Function — Part 3
-    slug: cell-biology-part-3
-    questionCount: 10
-  - name: Cell Structure & Function — Part 4
-    slug: cell-biology-part-4
-    questionCount: 10
-  - name: Cell Structure & Function — Part 5
-    slug: cell-biology-part-5
-    questionCount: 10
-  - name: Cell Structure & Function — Part 6
-    slug: cell-biology-part-6
-    questionCount: 10
+  - name: Cell Biology & Biomolecules
+    slug: cell-biology-and-biomolecules
+    questionCount: 25
+  - name: Cell Biology, Microbiology & Human Systems
+    slug: cell-biology-microbiology-and-botany
+    questionCount: 15
   - name: Cell Structure & Function — Part 7
     slug: cell-biology-part-7
     questionCount: 7
-  - name: Ecology & Environment
-    slug: ecology
-    questionCount: 10
-  - name: Genetics & Inheritance — Part 1
-    slug: genetics-part-1
-    questionCount: 10
-  - name: Genetics & Inheritance — Part 2
-    slug: genetics-part-2
-    questionCount: 10
-  - name: Human Physiology & Anatomy — Part 1
-    slug: human-physiology-part-1
-    questionCount: 10
-  - name: Human Physiology & Anatomy — Part 2
-    slug: human-physiology-part-2
-    questionCount: 10
-  - name: Human Physiology & Anatomy — Part 3
-    slug: human-physiology-part-3
-    questionCount: 10
-  - name: Human Physiology & Anatomy — Part 4
-    slug: human-physiology-part-4
-    questionCount: 10
-  - name: Human Physiology & Anatomy — Part 5
-    slug: human-physiology-part-5
-    questionCount: 10
-  - name: Human Physiology & Anatomy — Part 6
-    slug: human-physiology-part-6
-    questionCount: 10
-  - name: Microbiology
-    slug: microbiology
-    questionCount: 10
-  - name: Plant Physiology & Botany — Part 1
-    slug: plant-physiology-part-1
-    questionCount: 10
-  - name: Plant Physiology & Botany — Part 2
-    slug: plant-physiology-part-2
-    questionCount: 10
-  - name: Reproduction & Development
-    slug: reproduction
-    questionCount: 10
-  - name: Biology — Mixed Practice — Part 5
-    slug: biology-misc-part-5
-    questionCount: 10
-  - name: Genetics & Inheritance
-    slug: genetics
-    questionCount: 10
-  - name: Microbiology & Immunity — Part 1
-    slug: microbiology-part-1
-    questionCount: 10
-  - name: Microbiology & Immunity — Part 2
-    slug: microbiology-part-2
-    questionCount: 10
-  - name: Plant Physiology & Botany — Part 3
-    slug: plant-physiology-part-3
-    questionCount: 10
-  - name: Animal Kindom — Part 1
-    slug: animal-kindom-part-1
-    questionCount: 10
-  - name: Animal Kindom — Part 2
-    slug: animal-kindom-part-2
-    questionCount: 10
-  - name: Biotechnology — Part 1
-    slug: biotechnology-part-1
-    questionCount: 10
-  - name: Biotechnology — Part 2
-    slug: biotechnology-part-2
-    questionCount: 10
-  - name: Economic Biology — Part 1
-    slug: economic-biology-part-1
-    questionCount: 10
-  - name: Economic Biology — Part 2
-    slug: economic-biology-part-2
-    questionCount: 10
-  - name: Gentics And Evoloution — Part 1
-    slug: gentics-and-evoloution-part-1
-    questionCount: 10
-  - name: Gentics And Evoloution — Part 2
-    slug: gentics-and-evoloution-part-2
-    questionCount: 10
-  - name: Human Anatomy And Physiology — Part 1
-    slug: human-anatomy-and-physiology-part-1
-    questionCount: 10
-  - name: Human Anatomy And Physiology — Part 2
-    slug: human-anatomy-and-physiology-part-2
-    questionCount: 10
-  - name: Human Diseases — Part 1
-    slug: human-diseases-part-1
-    questionCount: 10
-  - name: Human Diseases — Part 2
-    slug: human-diseases-part-2
-    questionCount: 10
-  - name: Plant Anatomy And Physiology — Part 1
-    slug: plant-anatomy-and-physiology-part-1
-    questionCount: 10
-  - name: Plant Anatomy And Physiology — Part 2
-    slug: plant-anatomy-and-physiology-part-2
-    questionCount: 10
-  - name: Plant Kindom — Part 1
-    slug: plant-kindom-part-1
-    questionCount: 10
-  - name: Plant Kindom — Part 2
-    slug: plant-kindom-part-2
-    questionCount: 10
+  - name: Ecology, Evolution & Plant Biology
+    slug: ecology-evolution-and-plant-biology
+    questionCount: 25
+  - name: Genetics & Molecular Biology
+    slug: genetics-and-molecular-biology
+    questionCount: 25
+  - name: Human Physiology & Genetics
+    slug: human-physiology-and-genetics
+    questionCount: 12
+  - name: Human Physiology & Immunity
+    slug: human-physiology-and-immunity
+    questionCount: 25
   - name: Medical Officer (BS-17) Past Papers — Part 1
     slug: medical-officer-past-papers-part-1
     questionCount: 15

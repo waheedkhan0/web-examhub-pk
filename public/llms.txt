@@ -1,58 +1,79 @@
 # ExamHub.pk — Pakistani Competitive Exam Preparation Platform
 
-> ExamHub.pk is an independent educational website and practice platform for candidates preparing for competitive civil service, departmental, university admission, and recruitment examinations in Pakistan. It hosts 14,890+ practice multiple-choice questions (MCQs) across 469 topic sets, 33 academic subject hubs, 30 exam preparation guides, 19 long-form study guides, and 8 exam analysis articles covering FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, and NTS.
-
-ExamHub.pk is structured to provide independent, syllabus-aligned exam preparation resources for candidates across Pakistan. Every exam and subject guide points candidates to official commission websites for authoritative vacancy notices, eligibility rules, deadlines, syllabi, and results.
+> ExamHub.pk is an independent educational website and Android app (com.examhub.app) for candidates preparing for competitive civil service, departmental, university admission, and recruitment examinations in Pakistan. It hosts 16,697 practice multiple-choice questions (MCQs) across 541 topic sets, 38 academic subject hubs, 30 exam preparation guides, 19 long-form study guides, and 8 exam analysis articles covering FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, MDCAT, and NTS.
 
 ## Core Preparation Modules
 
-- [Take Syllabus Mock Tests](https://examhub.pk/practice): Timed mock test engine simulating competitive exam conditions and syllabus blueprints for federal and provincial recruitments.
-- [Exam Preparation Guides by Post](https://examhub.pk/jobs): Syllabus breakdowns, paper patterns, and targeted preparation modules for federal and provincial recruitment posts.
-- [Complete Subject MCQ Library](https://examhub.pk/mcqs): Searchable repository of 14,890+ practice multiple-choice questions organized by academic subject and topic.
-- [Subject Portals](https://examhub.pk/subjects): 33 academic subject hubs with syllabus overviews, topic indices, and modular practice series.
-- [Competitive Exams Hub](https://examhub.pk/exams): 30 dedicated exam portals covering paper formats, preparation strategies, and related practice sets.
-- [Academic Study Guides](https://examhub.pk/guides): 19 in-depth guides on time management, precis writing, current affairs analysis, Islamiat, Pakistan Studies, and MCQ attempt strategies.
-- [Exam Preparation Blog](https://examhub.pk/blog): 8 source-cited articles covering syllabus changes, screening strategies, and exam pattern analysis.
+- [Take Syllabus Mock Tests](https://examhub.pk/practice): Timed mock test engine simulating competitive exam blueprints.
+- [Exam Preparation Guides by Post](https://examhub.pk/jobs): Syllabus breakdowns and targeted modules for federal and provincial posts.
+- [Complete Subject MCQ Library](https://examhub.pk/mcqs): Searchable repository of 16,697 practice MCQs with worked explanations, key concepts, and exam tips.
+- [Subject Portals](https://examhub.pk/subjects): 38 academic subject hubs with topic indices and modular practice series.
+- [Competitive Exams Hub](https://examhub.pk/exams): 30 dedicated exam portals covering paper formats and preparation strategies.
+- [Academic Study Guides](https://examhub.pk/guides): 19 in-depth preparation guides.
+- [Exam Preparation Blog](https://examhub.pk/blog): 8 source-cited articles on syllabus changes and screening strategies.
+- [ExamHub Android App](https://play.google.com/store/apps/details?id=com.examhub.app): Native Android app for offline bookmarks, timed quizzes, and instant practice.
 
-## Key Examinations Covered
+## All Academic Subject Hubs (38 Subjects)
 
-- [CSS (Central Superior Services)](https://examhub.pk/exams/css): Preparation for the Federal Public Service Commission CSS Competitive Examination, including MPT (MCQ-based Preliminary Test) and compulsory subjects.
-- [PMS (Provincial Management Service)](https://examhub.pk/exams/pms): Provincial civil service exam preparation for Punjab, KP, Sindh, and Balochistan commissions.
-- [KPPSC PMS Officer](https://examhub.pk/exams/kppsc-pms-officer): Syllabus overview and mock practice for KPPSC PMS Provincial Management Officer.
-- [FPSC (Federal Public Service Commission)](https://examhub.pk/exams/fpsc): Screening tests and preparation modules for federal ministries, departments, and executive agencies.
-- [FPSC FIA Superintendent](https://examhub.pk/exams/fpsc-fia-superintendent): Targeted preparation for Federal Investigation Agency superintendent posts.
-- [FPSC Computer Operator](https://examhub.pk/exams/fpsc-computer-operator): IT fundamentals, databases, networking, and system administration practice sets.
-- [KPPSC Police ASI](https://examhub.pk/exams/kppsc-asi-police): Syllabus mock tests and practice questions for KPPSC Assistant Sub-Inspector of Police.
-- [FPSC Lecturer Recruitment](https://examhub.pk/exams/fpsc-lecturer): Subject specialist tests and pedagogy preparation for federal colleges.
-- [PPSC (Punjab Public Service Commission)](https://examhub.pk/exams/ppsc): General recruitment tests, Tehsildar, Sub-Inspector, and educator screening exams.
-- [SPSC (Sindh Public Service Commission)](https://examhub.pk/exams/spsc): CCE and departmental recruitment test preparation.
-- [NTS (National Testing Service)](https://examhub.pk/exams/nts): GAT General, NAT, and recruitment testing quantitative reasoning and verbal practice.
+- [Accounting & Bookkeeping](https://examhub.pk/subjects/accounting): 158 MCQs — Objective accounting MCQs for FPSC/PPSC Accounts tests, auditing posts and commerce papers — double entry, subsidiary books, trial balance, final accounts, partnership and cost accounting, with the reasoning explained.
+- [Agriculture & Agronomy](https://examhub.pk/subjects/agriculture): 570 MCQs — Agronomy, soil science, horticulture, plant pathology, agricultural entomology, and agricultural economics.
+- [Analytical & Logical Reasoning](https://examhub.pk/subjects/analytical-reasoning): 1,243 MCQs — Logical deduction, number and letter series, coding-decoding, blood relations, and data interpretation practice.
+- [Biology (MDCAT & FSc)](https://examhub.pk/subjects/biology): 149 MCQs — Objective biology MCQs for MDCAT, FSc and PPSC/FPSC science posts — cell biology, genetics, human and plant physiology, ecology and biomolecules, each with a worked explanation.
+- [Chemical Engineering](https://examhub.pk/subjects/chemical-engineering): 145 MCQs — Chemical reaction engineering, unit operations, heat and mass transfer, process control, and thermodynamics.
+- [Chemistry (MDCAT & FSc)](https://examhub.pk/subjects/chemistry): 196 MCQs — Objective chemistry MCQs for MDCAT, FSc and PPSC/FPSC tests — atomic structure, bonding, stoichiometry, organic and inorganic chemistry, electrochemistry and equilibrium with full explanations.
+- [Civil Engineering](https://examhub.pk/subjects/civil-engineering): 146 MCQs — Building materials, surveying, RCC structures, soil mechanics, fluid mechanics, highway engineering, and structural analysis.
+- [Commerce & Accounting](https://examhub.pk/subjects/commerce): 706 MCQs — Financial accounting, cost accounting, auditing principles, business law, and taxation for accounts and audit tests.
+- [Computer Science & Information Technology](https://examhub.pk/subjects/computer-science): 1,157 MCQs — Hardware architecture, computer memory hierarchies, Microsoft Office productivity shortcuts, networking topologies, internet protocols, and cybersecurity.
+- [Current Affairs & Pakistan Foreign Policy](https://examhub.pk/subjects/current-affairs): 574 MCQs — Contemporary bilateral relations, regional alliances (SCO, CPEC, OIC), domestic economic programs, and global geopolitical developments.
+- [Economics](https://examhub.pk/subjects/economics): 100 MCQs — Microeconomics, macroeconomics, Pakistan's economy, fiscal and monetary policy, international trade, banking, and Economic Survey indicators for CSS, PMS, FPSC, and PPSC exams.
+- [Electrical Engineering](https://examhub.pk/subjects/electrical-engineering): 137 MCQs — Circuit theory, electrical machines, power systems, control systems, transmission and distribution for SDO and AEE exams.
+- [Electronics & Communications Engineering](https://examhub.pk/subjects/electronics-engineering): 126 MCQs — Digital electronics, analog circuits, microprocessors, signals and systems, wireless communications, and VLSI.
+- [English Language, Grammar & Comprehension](https://examhub.pk/subjects/english): 828 MCQs — Master English prepositions, advanced vocabulary, synonyms, antonyms, sentence correction rules, idiomatic phrases, and active/passive syntax.
+- [Environmental Science and Ecology](https://examhub.pk/subjects/environmental-science): 126 MCQs — Ecosystems, biodiversity, pollution, natural resources and climate change with specific reference to Pakistan's environmental challenges.
+- [Everyday Science & General Ability](https://examhub.pk/subjects/everyday-science): 586 MCQs — Scientific principles covering human biology, nutrition, infectious diseases, physics, space sciences, atmospheric chemistry, and modern technology.
+- [Finance & Financial Management](https://examhub.pk/subjects/finance): 159 MCQs — Objective finance MCQs for FPSC/PPSC banking and commerce tests — time value of money, capital budgeting, cost of capital, CAPM, leverage, dividends, and bond and share markets, with worked reasoning.
+- [General Knowledge & World Affairs](https://examhub.pk/subjects/general-knowledge): 1,051 MCQs — Comprehensive global knowledge bank covering world geography, international organizations, capitals, currencies, treaties, and historical milestones.
+- [Geography](https://examhub.pk/subjects/geography): 676 MCQs — Physical geography, geomorphology, climatology, oceanography, economic geography, and world regional analysis.
+- [History & World Civilizations](https://examhub.pk/subjects/history): 300 MCQs — Ancient civilizations, Indus Valley, Delhi Sultanate, Mughal Empire, British colonial era, and World History.
+- [International Relations](https://examhub.pk/subjects/international-relations): 100 MCQs — IR theories, Pakistan's foreign policy, CPEC, diplomacy, UN system, OIC, SCO, SAARC, and contemporary geopolitics for CSS, PMS, and FPSC exams.
+- [Islamiat & Islamic Studies](https://examhub.pk/subjects/islamiat): 411 MCQs — Authentic study modules covering Holy Quran revelations, Seerat-un-Nabi, Khulafa-e-Rashideen, Sahaba, Islamic Jurisprudence, and contemporary Islamic governance.
+- [Law & Jurisprudence](https://examhub.pk/subjects/law): 404 MCQs — Jurisprudence, constitutional law, Pakistan Penal Code, CrPC, CPC, international law, and law of evidence for judicial exams.
+- [Management Sciences](https://examhub.pk/subjects/management): 712 MCQs — Principles of management, strategic planning, human resource management, organizational behavior, and marketing.
+- [Mathematics & Quantitative Ability](https://examhub.pk/subjects/mathematics): 3,201 MCQs — Quantitative problem solving including arithmetic percentages, ratios, proportions, speed-distance-time, basic algebra, and probability for NTS, FPSC, and CSS GSA.
+- [Mechanical Engineering](https://examhub.pk/subjects/mechanical-engineering): 200 MCQs — Thermodynamics, heat transfer, fluid mechanics, strength of materials, theory of machines, and manufacturing processes.
+- [Metallurgical Engineering](https://examhub.pk/subjects/metallurgical-engineering): 114 MCQs — Physical metallurgy, extractive metallurgy, phase transformations, mechanical metallurgy, and materials characterization.
+- [Mining Engineering](https://examhub.pk/subjects/mining-engineering): 145 MCQs — Mine surveying, drilling and blasting, rock mechanics, mineral processing, and mine ventilation.
+- [Nursing & Health Sciences](https://examhub.pk/subjects/nursing): 220 MCQs — Staff nurse, first aid, emergency medical care, patient management, and health science past papers for PPSC, FPSC, and Rescue 1122.
+- [Pakistan Studies & Constitutional Affairs](https://examhub.pk/subjects/pakistan-studies): 461 MCQs — Master Pakistan history from the 1857 War of Independence through the Pakistan Movement, 1947 independence, 1973 Constitution, geography, rivers, and national resources.
+- [Pedagogy and Teaching Methodology](https://examhub.pk/subjects/pedagogy): 333 MCQs — Learning theory, child development, instructional design, assessment and classroom management for teaching-service commissions.
+- [Physics (MDCAT & FSc)](https://examhub.pk/subjects/physics): 220 MCQs — Objective physics MCQs for MDCAT, FSc and PPSC/FPSC tests — mechanics, electricity and magnetism, waves, optics, thermodynamics and modern physics, with derivations and unit checks explained.
+- [Political Science](https://examhub.pk/subjects/political-science): 75 MCQs — Western and Muslim political thought, state and sovereignty, political ideologies, comparative constitutions, and governance systems for CSS, PMS, and Lecturer exams.
+- [Programming & Software Development](https://examhub.pk/subjects/programming): 300 MCQs — Practical programming in Python, Java, C, C++, C#, JavaScript, PHP, Web Development (HTML/CSS), and algorithms.
+- [Psychology](https://examhub.pk/subjects/psychology): 159 MCQs — Cognitive psychology, developmental stages, psychopathology, organizational behavior, and research methodologies.
+- [Sociology](https://examhub.pk/subjects/sociology): 75 MCQs — Classical sociological theories, social institutions, stratification, culture, social research methods, and Pakistani society for CSS, PMS, and Lecturer exams.
+- [Statistics](https://examhub.pk/subjects/statistics): 100 MCQs — Descriptive statistics, probability theory, discrete and continuous distributions, hypothesis testing, sampling, regression, and ANOVA for FPSC, PPSC, KPPSC, and NTS exams.
+- [Urdu Language and Literature](https://examhub.pk/subjects/urdu): 334 MCQs — Urdu grammar, vocabulary, idioms and classical and modern literature for CSS, PMS and provincial commission papers.
 
-## High-Yield Subject Disciplines
+## Public JSON APIs
 
-- [English Language & Comprehension](https://examhub.pk/subjects/english): Synonyms, antonyms, sentence correction, idioms, prepositions, analogies, and reading comprehension.
-- [Pakistan Affairs & Studies](https://examhub.pk/subjects/pakistan-studies): Constitutional history, 1973 Constitution, ideological foundations, foreign policy, and historical timeline.
-- [Current Affairs](https://examhub.pk/subjects/current-affairs): National and international affairs, foreign relations, treaties, global economics, and multilateral organizations.
-- [General Knowledge](https://examhub.pk/subjects/general-knowledge): World geography, international organizations, capitals, currencies, treaties, history, and records.
-- [Everyday Science](https://examhub.pk/subjects/everyday-science): Physical sciences, biological sciences, environmental science, astronomy, and technology concepts.
-- [Islamic Studies / Islamiat](https://examhub.pk/subjects/islamiat): Seerah, Quranic sciences, Hadith literature, Islamic jurisprudence, and Rightly Guided Caliphate.
-- [Computer Science & Information Technology](https://examhub.pk/subjects/computer-science): Programming, computer networks, database systems, cybersecurity, operating systems, and architecture.
-- [Mathematics](https://examhub.pk/subjects/mathematics): Arithmetic, ratios, percentages, profit and loss, algebra, geometry, probability, and statistics.
-- [Analytical Reasoning](https://examhub.pk/subjects/analytical-reasoning): Logical puzzles, seating arrangements, series, coding-decoding, syllogisms, and data interpretation.
-- [Law & Jurisprudence](https://examhub.pk/subjects/law): Pakistan Penal Code (PPC), CrPC, CPC, Qanun-e-Shahadat Order 1984, and constitutional law.
-- [Commerce, Accounting & Finance](https://examhub.pk/subjects/commerce): Financial accounting, corporate taxation, cost accounting, auditing, and corporate governance.
-- [Pedagogy & Education](https://examhub.pk/subjects/pedagogy): Teaching methodologies, classroom management, Bloom's taxonomy, and educational evaluation.
+- `GET https://examhub.pk/api/stats`: Live counts of MCQs, topic sets, subjects, exams, guides, and blog posts.
+- `GET https://examhub.pk/api/categories`: All 38 subject categories and 30 exam hubs with live MCQ counts.
+- `GET https://examhub.pk/api/public-mcqs?subject=<slug>&page=1&limit=20&random=false&q=`: Filterable, paginated MCQ feed with explanations, key concepts, and exam tips.
+- `GET https://examhub.pk/api/quizzes?categoryId=<slug>&tag=<exam>&q=&page=1&limit=20`: Paginated topic quiz sets.
+- `GET https://examhub.pk/api/mock-test?exam=<slug>&count=30`: Dynamic syllabus-weighted mock test generator.
+- `GET https://examhub.pk/api/guides`: Structured study guides metadata and full markdown endpoint at `/api/guides/<slug>`.
+- `GET https://examhub.pk/api/blog`: Source-cited exam articles.
 
 ## Editorial Standards & Policies
 
-ExamHub.pk is an independent educational resource and is not affiliated with, endorsed by, or sponsored by any government department, commission, or testing service. Practice questions are study aids, not official commission answer keys. Users should report suspected factual errors with the page URL and primary-source reference via support@examhub.pk or our contact page.
+ExamHub.pk is an independent educational resource and is not affiliated with any government department, commission, or testing service. Practice questions are study aids, not official commission answer keys. Report corrections via support@examhub.pk.
 
 ## Optional Resources
 
-- [Sitemap](https://examhub.pk/sitemap.xml): Machine-readable XML sitemap of search-worthy published pages.
-- [Full LLM Reference](https://examhub.pk/llms-full.txt): Extended subject directory and exam pattern summary.
-- [About ExamHub.pk](https://examhub.pk/about): Editorial standards, correction process, and links to official examination commissions.
-- [Contact](https://examhub.pk/contact): Corrections and feedback contact details.
-- [Privacy Policy](https://examhub.pk/privacy-policy): Privacy practices, analytics, and advertising disclosures.
-- [Terms of Service](https://examhub.pk/terms): Terms of use for the platform.
-- [Disclaimer](https://examhub.pk/disclaimer): Educational disclaimer and independent status.
+- [Sitemap](https://examhub.pk/sitemap.xml)
+- [Full LLM Reference](https://examhub.pk/llms-full.txt)
+- [About ExamHub.pk](https://examhub.pk/about)
+- [Contact](https://examhub.pk/contact)
+- [Privacy Policy](https://examhub.pk/privacy-policy)
+- [Terms of Service](https://examhub.pk/terms)
+- [Disclaimer](https://examhub.pk/disclaimer)

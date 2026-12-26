@@ -1,9 +1,8 @@
 import type { APIRoute } from 'astro';
-import { jsonResponse, optionsResponse } from '../../../../lib/api-helpers';
+import { extractUserFromRequest, getUserState, jsonResponse, optionsResponse } from '../../../../lib/api-helpers';
 
 export const prerender = false;
 
-// In-memory interactions state
 const interactionStore = new Map<string, { upvotes: number; downvotes: number; flagCount: number }>();
 
 export const POST: APIRoute = async ({ params, request }) => {
@@ -35,6 +34,15 @@ export const POST: APIRoute = async ({ params, request }) => {
     } else if (action === 'unflag') {
       if (current.flagCount > 0) current.flagCount--;
       isFlagged = false;
+    }
+
+    if (action === 'upvote' || action === 'downvote') {
+      const decoded = extractUserFromRequest(request);
+      if (decoded) {
+        getUserState(decoded.userId).mcqsVoted++;
+      } else if (body.userId) {
+        getUserState(String(body.userId)).mcqsVoted++;
+      }
     }
 
     return jsonResponse({

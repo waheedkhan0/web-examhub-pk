@@ -2,7 +2,7 @@
 title: Agriculture & Agronomy
 description: Agronomy, soil science, horticulture, plant pathology, agricultural entomology, and agricultural economics.
 icon: leaf
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 80% in PPSC/FPSC Agriculture Officer & Research Officer recruitment
 relatedExams:
   - PPSC Agriculture Officer
@@ -10,42 +10,12 @@ relatedExams:
   - KPPSC
   - CSS
 subtopics:
-  - name: Agricultural Biotechnology — Part 1
-    slug: agricultural-biotechnology-part-1
-    questionCount: 10
-  - name: Agricultural Biotechnology — Part 2
-    slug: agricultural-biotechnology-part-2
-    questionCount: 10
-  - name: Agricultural Economics — Part 1
-    slug: agricultural-economics-part-1
-    questionCount: 10
-  - name: Agricultural Economics — Part 2
-    slug: agricultural-economics-part-2
-    questionCount: 10
-  - name: Agricultural Engineering — Part 1
-    slug: agricultural-engineering-part-1
-    questionCount: 10
-  - name: Agricultural Engineering — Part 2
-    slug: agricultural-engineering-part-2
-    questionCount: 10
   - name: Agricultural Entomology — Part 1
     slug: agricultural-entomology-part-1
     questionCount: 34
   - name: Agricultural Entomology — Part 2
     slug: agricultural-entomology-part-2
     questionCount: 36
-  - name: Agricultural Miscellaneous — Part 1
-    slug: agricultural-miscellaneous-part-1
-    questionCount: 10
-  - name: Agricultural Miscellaneous — Part 2
-    slug: agricultural-miscellaneous-part-2
-    questionCount: 10
-  - name: Agricultural Statistics — Part 1
-    slug: agricultural-statistics-part-1
-    questionCount: 10
-  - name: Agricultural Statistics — Part 2
-    slug: agricultural-statistics-part-2
-    questionCount: 10
   - name: Agronomy — Part 1
     slug: agronomy-part-1
     questionCount: 31

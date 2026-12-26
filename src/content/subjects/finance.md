@@ -2,7 +2,7 @@
 title: Finance & Financial Management
 description: Objective finance MCQs for FPSC/PPSC banking and commerce tests — time value of money, capital budgeting, cost of capital, CAPM, leverage, dividends, and bond and share markets, with worked reasoning.
 icon: chart
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 15-20% in banking (SBP and consortium) and FPSC commerce tests
 relatedExams:
   - FPSC
@@ -10,45 +10,27 @@ relatedExams:
   - NTS
   - CSS
 subtopics:
-  - name: Corporate Finance & Capital Budgeting — Part 1
-    slug: corporate-finance-part-1
-    questionCount: 10
-  - name: Corporate Finance & Capital Budgeting — Part 2
-    slug: corporate-finance-part-2
-    questionCount: 10
-  - name: Finance — Mixed Practice — Part 1
-    slug: finance-misc-part-1
-    questionCount: 10
-  - name: Finance — Mixed Practice — Part 2
-    slug: finance-misc-part-2
-    questionCount: 10
-  - name: Finance — Mixed Practice — Part 3
-    slug: finance-misc-part-3
-    questionCount: 10
-  - name: Finance — Mixed Practice — Part 4
-    slug: finance-misc-part-4
-    questionCount: 10
-  - name: Finance — Mixed Practice — Part 5
-    slug: finance-misc-part-5
-    questionCount: 10
-  - name: Financial Markets & Institutions — Part 1
-    slug: financial-markets-part-1
-    questionCount: 10
-  - name: Financial Markets & Institutions — Part 2
-    slug: financial-markets-part-2
-    questionCount: 10
-  - name: Financial Markets & Institutions — Part 3
-    slug: financial-markets-part-3
-    questionCount: 10
+  - name: Capital Budgeting & Financial Markets
+    slug: capital-budgeting-and-markets
+    questionCount: 12
+  - name: Capital Markets & Risk Management
+    slug: capital-markets-and-risk-management
+    questionCount: 25
+  - name: Corporate Finance & Valuation
+    slug: corporate-finance-and-valuation
+    questionCount: 25
+  - name: Corporate Finance, Banking & Valuation
+    slug: corporate-finance-and-banking
+    questionCount: 15
   - name: Finance — Additional Practice — Part 1
     slug: finance-additional-part-1
     questionCount: 39
   - name: Finance — Additional Practice — Part 2
     slug: finance-additional-part-2
     questionCount: 18
-  - name: Banking Awareness Miscellaneous — Part 2
-    slug: banking-awareness-miscellaneous-part-2
-    questionCount: 10
+  - name: Monetary Policy & SBP Banking
+    slug: monetary-policy-and-sbp-banking
+    questionCount: 25
 ---
 
 ## Finance in Business and Administrative Recruitment

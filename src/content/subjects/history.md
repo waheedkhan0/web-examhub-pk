@@ -2,7 +2,7 @@
 title: History & World Civilizations
 description: Ancient civilizations, Indus Valley, Delhi Sultanate, Mughal Empire, British colonial era, and World History.
 icon: scroll
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 100 Marks in CSS/PMS Optional; frequent in FPSC/PPSC GK papers
 relatedExams:
   - CSS
@@ -23,9 +23,6 @@ subtopics:
   - name: Indus Valley Civilisation — Part 1
     slug: indus-valley-civilisation-part-1
     questionCount: 40
-  - name: Indus Valley Civilisation — Part 2
-    slug: indus-valley-civilisation-part-2
-    questionCount: 10
   - name: Khalji Dynasty
     slug: khalji-dynasty
     questionCount: 14
@@ -38,9 +35,6 @@ subtopics:
   - name: Mughal Empire — Part 1
     slug: mughal-empire-part-1
     questionCount: 40
-  - name: Mughal Empire — Part 2
-    slug: mughal-empire-part-2
-    questionCount: 10
   - name: Sikh Empire
     slug: sikh-empire
     questionCount: 30

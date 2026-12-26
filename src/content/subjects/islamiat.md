@@ -2,7 +2,7 @@
 title: Islamiat & Islamic Studies
 description: Authentic study modules covering Holy Quran revelations, Seerat-un-Nabi, Khulafa-e-Rashideen, Sahaba, Islamic Jurisprudence, and contemporary Islamic governance.
 icon: crescent
-updatedDate: "2026-12-23"
+updatedDate: "2026-12-26"
 syllabusWeightage: 100 Marks Compulsory in CSS/PMS, 10-15% in PPSC/FPSC
 relatedExams:
   - CSS
@@ -11,81 +11,15 @@ relatedExams:
   - FPSC
   - NTS
 subtopics:
+  - name: Hadith, Fiqh & Khulafa-e-Rashideen
+    slug: hadith-fiqh-and-khulafa-e-rashideen
+    questionCount: 25
   - name: Holy Quran Revelation & Compilation
     slug: quran-revelation
-    questionCount: 10
-  - name: Seerat-un-Nabi & Prophetic Milestones
-    slug: prophetic-era
-    questionCount: 10
-  - name: Khulafa-e-Rashideen (Rightly Guided Caliphs)
-    slug: rightly-guided-caliphs
-    questionCount: 10
-  - name: Pillars of Islam & Jurisprudence (Fiqh)
-    slug: pillars-and-jurisprudence
-    questionCount: 10
-  - name: Hadith & Sunnah — Part 1
-    slug: hadith-and-sunnah-part-1
-    questionCount: 10
-  - name: Hadith & Sunnah — Part 2
-    slug: hadith-and-sunnah-part-2
-    questionCount: 10
-  - name: Islamiat — Mixed Practice — Part 1
-    slug: islamiat-mix-part-1
-    questionCount: 10
-  - name: Islamiat — Mixed Practice — Part 2
-    slug: islamiat-mix-part-2
-    questionCount: 10
-  - name: Islamiat — Mixed Practice — Part 3
-    slug: islamiat-mix-part-3
-    questionCount: 10
-  - name: Islamiat — Mixed Practice — Part 4
-    slug: islamiat-mix-part-4
-    questionCount: 10
-  - name: Islamiat — Mixed Practice — Part 5
-    slug: islamiat-mix-part-5
     questionCount: 10
   - name: Islamic Law & Society
     slug: islamic-law-and-society
     questionCount: 6
-  - name: Pillars of Islam & Jurisprudence — Part 1
-    slug: pillars-and-jurisprudence-part-1
-    questionCount: 10
-  - name: Pillars of Islam & Jurisprudence — Part 2
-    slug: pillars-and-jurisprudence-part-2
-    questionCount: 10
-  - name: Pillars of Islam & Jurisprudence — Part 3
-    slug: pillars-and-jurisprudence-part-3
-    questionCount: 10
-  - name: Seerah — Life of the Prophet ﷺ — Part 1
-    slug: prophetic-era-part-1
-    questionCount: 10
-  - name: Seerah — Life of the Prophet ﷺ — Part 2
-    slug: prophetic-era-part-2
-    questionCount: 10
-  - name: Seerah — Life of the Prophet ﷺ — Part 3
-    slug: prophetic-era-part-3
-    questionCount: 10
-  - name: Seerah — Life of the Prophet ﷺ — Part 4
-    slug: prophetic-era-part-4
-    questionCount: 10
-  - name: Seerah — Life of the Prophet ﷺ — Part 5
-    slug: prophetic-era-part-5
-    questionCount: 10
-  - name: Quran & Its Revelation — Part 1
-    slug: quran-revelation-part-1
-    questionCount: 10
-  - name: Quran & Its Revelation — Part 2
-    slug: quran-revelation-part-2
-    questionCount: 10
-  - name: Quran & Its Revelation — Part 3
-    slug: quran-revelation-part-3
-    questionCount: 10
-  - name: Quran & Its Revelation — Part 4
-    slug: quran-revelation-part-4
-    questionCount: 10
-  - name: Quran & Its Revelation — Part 5
-    slug: quran-revelation-part-5
-    questionCount: 10
   - name: Islamic Studies — Commission Past Papers — Part 1
     slug: islamic-studies-past-papers-part-1
     questionCount: 40
@@ -110,6 +44,18 @@ subtopics:
   - name: Islamic Studies — Commission Past Papers — Part 8
     slug: islamic-studies-past-papers-part-8
     questionCount: 20
+  - name: Pillars of Islam & Jurisprudence (Fiqh)
+    slug: pillars-and-jurisprudence
+    questionCount: 10
+  - name: Quranic Sciences & Revelation
+    slug: quranic-sciences-and-revelation
+    questionCount: 25
+  - name: Seerat-un-Nabi & Ghazwat
+    slug: seerat-un-nabi-and-ghazwat
+    questionCount: 25
+  - name: Seerat-un-Nabi & Prophetic Milestones
+    slug: prophetic-era
+    questionCount: 10
 ---
 
 ## Islamic Studies: Spiritual Depth and Academic Accuracy

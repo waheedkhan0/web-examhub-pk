@@ -1,104 +1,299 @@
-# ExamHub.pk — Academic Knowledge Base & Syllabus Directory
+# ExamHub.pk — Complete Academic Knowledge Base & Directory
 
-> Reference index of ExamHub.pk — an independent Pakistani competitive examination preparation website hosting 14,890+ practice MCQs across 469 topic sets, 33 active academic subject hubs, 30 exam preparation guides, 19 study guides, and 8 blog articles.
+> Verified snapshot generated on 2026-12-26: 16,697 MCQs · 541 Topic Sets · 38 Subjects · 30 Exam Hubs · 19 Study Guides · 8 Blog Articles.
 
-## Overview & Mission
+## Subject Directory (38 Subjects)
 
-ExamHub.pk provides independent, accessible preparation material for federal and provincial competitive examinations in Pakistan. Practice questions include answer keys and explanatory notes to help candidates understand underlying concepts rather than memorize letters alone. Official syllabi, vacancies, schedules, eligibility criteria, and results should always be confirmed directly with the conducting commission.
+### Accounting & Bookkeeping (158 MCQs)
+- URL: https://examhub.pk/subjects/accounting
+- Syllabus Weightage: 15-25% in FPSC/PPSC Accounts & Auditing tests
+- Target Exams: FPSC, PPSC, NTS, CSS
+- Summary: Objective accounting MCQs for FPSC/PPSC Accounts tests, auditing posts and commerce papers — double entry, subsidiary books, trial balance, final accounts, partnership and cost accounting, with the reasoning explained.
 
-Platform statistics (verified against repository content collections):
-- 14,897 Practice Questions across 469 Topic Sets
-- 33 Active Academic Subject Hubs (humanities, sciences, engineering, law, commerce, education)
-- 30 Dedicated Federal & Provincial Exam Guides
-- 19 In-Depth Study Guides & 8 Source-Cited Blog Articles
-- Free public access to all web study resources
+### Agriculture & Agronomy (570 MCQs)
+- URL: https://examhub.pk/subjects/agriculture
+- Syllabus Weightage: 80% in PPSC/FPSC Agriculture Officer & Research Officer recruitment
+- Target Exams: PPSC Agriculture Officer, FPSC, KPPSC, CSS
+- Summary: Agronomy, soil science, horticulture, plant pathology, agricultural entomology, and agricultural economics.
 
----
+### Analytical & Logical Reasoning (1,243 MCQs)
+- URL: https://examhub.pk/subjects/analytical-reasoning
+- Syllabus Weightage: 15-20% in NTS GAT, CSS General Science & Ability, and screening tests
+- Target Exams: NTS, CSS, PPSC, FPSC, PMS, HEC-HAT
+- Summary: Logical deduction, number and letter series, coding-decoding, blood relations, and data interpretation practice.
 
-## Active Subject Directory (33 Subjects)
+### Biology (MDCAT & FSc) (149 MCQs)
+- URL: https://examhub.pk/subjects/biology
+- Syllabus Weightage: 60 of 200 MCQs in PMC MDCAT; 15-20% in PPSC/FPSC science posts
+- Target Exams: MDCAT, PPSC, FPSC, NTS
+- Summary: Objective biology MCQs for MDCAT, FSc and PPSC/FPSC science posts — cell biology, genetics, human and plant physiology, ecology and biomolecules, each with a worked explanation.
 
-### Humanities, Languages & General Ability
-- [English Language & Comprehension](https://examhub.pk/subjects/english): Synonyms, antonyms, active/passive voice, direct/indirect narration, idioms & phrases, sentence completion, analogies, and comprehension.
-- [Pakistan Studies & Affairs](https://examhub.pk/subjects/pakistan-studies): Ideology of Pakistan, Freedom Movement (1857–1947), constitutional developments (1956, 1962, 1973), amendments, and foreign relations.
-- [Current Affairs](https://examhub.pk/subjects/current-affairs): Domestic affairs, foreign policy, economy, regional organizations (SAARC, SCO, OIC, UN), summits, and treaties.
-- [General Knowledge](https://examhub.pk/subjects/general-knowledge): World geography, international organizations, records, inventions, Nobel prizes, capitals, currencies, and treaties.
-- [Everyday Science](https://examhub.pk/subjects/everyday-science): Human physiology, vitamins & minerals, diseases, astronomy, physics fundamentals, everyday chemistry, and digital literacy.
-- [Islamic Studies (Islamiat)](https://examhub.pk/subjects/islamiat): Holy Quran, Hadith, Seerat-un-Nabi (PBUH), Khulafa-e-Rashideen, major events, pillars of Islam, and Islamic jurisprudence.
-- [Urdu Language & Literature](https://examhub.pk/subjects/urdu): Classical poets, literary movements, grammar, idioms (Muhawrat), and prose history.
-- [Geography](https://examhub.pk/subjects/geography): Physical geography, climatology, maps, Pakistan's borders, rivers, mountain passes, and world geography.
-- [History](https://examhub.pk/subjects/history): South Asian, Islamic, and world historical timelines, empires, revolutions, and modern geopolitics.
-- [Analytical Reasoning](https://examhub.pk/subjects/analytical-reasoning): Logical puzzles, seating arrangements, series, coding-decoding, blood relations, syllogisms, and data interpretation.
-- [Mathematics](https://examhub.pk/subjects/mathematics): Arithmetic, ratios, percentages, profit & loss, algebra, geometry, probability, statistics, and number theory.
+### Chemical Engineering (145 MCQs)
+- URL: https://examhub.pk/subjects/chemical-engineering
+- Syllabus Weightage: 80-100% in Fertilizer, Petrochemical, PAEC, and FPSC recruitment
+- Target Exams: FPSC, PPSC, PAEC, OGDCL
+- Summary: Chemical reaction engineering, unit operations, heat and mass transfer, process control, and thermodynamics.
 
-### Computing, Engineering & Technology
-- [Computer Science & IT](https://examhub.pk/subjects/computer-science): Algorithms, data structures, operating systems, networking, DBMS, software engineering, and cybersecurity.
-- [Programming](https://examhub.pk/subjects/programming): C, C++, Java, Python, web fundamentals, object-oriented programming, and core coding concepts.
-- [Civil Engineering](https://examhub.pk/subjects/civil-engineering): Surveying, concrete technology, structural mechanics, hydraulics, geotechnical, and transportation engineering.
-- [Electrical Engineering](https://examhub.pk/subjects/electrical-engineering): Electrical circuits, electrical machines, power systems, power electronics, and digital logic.
-- [Mechanical Engineering](https://examhub.pk/subjects/mechanical-engineering): Thermodynamics, fluid mechanics, heat transfer, machine design, kinematics, and manufacturing.
-- [Chemical Engineering](https://examhub.pk/subjects/chemical-engineering): Unit operations, heat transfer, mass transfer, reaction engineering, and process control.
-- [Electronics Engineering](https://examhub.pk/subjects/electronics-engineering): Semiconductor devices, analog and digital circuits, microprocessors, and communication systems.
-- [Mining Engineering](https://examhub.pk/subjects/mining-engineering): Mineral exploitation, mine surveying, surface mining, and rock mechanics.
-- [Metallurgical Engineering](https://examhub.pk/subjects/metallurgical-engineering): Physical metallurgy, extractive metallurgy, phase transformations, and materials testing.
+### Chemistry (MDCAT & FSc) (196 MCQs)
+- URL: https://examhub.pk/subjects/chemistry
+- Syllabus Weightage: 50 of 200 MCQs in PMC MDCAT; 12-18% in PPSC/FPSC science posts
+- Target Exams: MDCAT, PPSC, FPSC, NTS
+- Summary: Objective chemistry MCQs for MDCAT, FSc and PPSC/FPSC tests — atomic structure, bonding, stoichiometry, organic and inorganic chemistry, electrochemistry and equilibrium with full explanations.
 
-### Law, Commerce, Management & Social Sciences
-- [Law & Legal Studies](https://examhub.pk/subjects/law): Pakistan Penal Code (PPC), CrPC, CPC, Qanun-e-Shahadat Order 1984, and constitutional law.
-- [Commerce](https://examhub.pk/subjects/commerce): Business fundamentals, auditing, corporate taxation, economics, and accounting practice.
-- [Accounting & Bookkeeping](https://examhub.pk/subjects/accounting): Double-entry accounting, ledgers, trial balances, financial statements, and cost accounting.
-- [Finance](https://examhub.pk/subjects/finance): Monetary policy, banking regulations, capital markets, financial ratios, and portfolio basics.
-- [Management](https://examhub.pk/subjects/management): Organizational behavior, strategic management, human resources, leadership, and project management.
-- [Psychology](https://examhub.pk/subjects/psychology): Cognitive psychology, developmental psychology, personality theories, research methods, and counseling.
-- [Pedagogy & Education](https://examhub.pk/subjects/pedagogy): Educational philosophy, teaching methods, curriculum design, measurement, and evaluation.
+### Civil Engineering (146 MCQs)
+- URL: https://examhub.pk/subjects/civil-engineering
+- Syllabus Weightage: 80-100% in PPSC/FPSC SDO, C&W, Irrigation, and CDA tests
+- Target Exams: PPSC SDO, FPSC AEE, C&W, Irrigation, NTS
+- Summary: Building materials, surveying, RCC structures, soil mechanics, fluid mechanics, highway engineering, and structural analysis.
 
-### Natural Sciences, Agriculture & Health
-- [Biology](https://examhub.pk/subjects/biology): Botany, zoology, genetics, cell biology, ecology, and biochemistry.
-- [Chemistry](https://examhub.pk/subjects/chemistry): Organic, inorganic, physical, and analytical chemistry fundamentals.
-- [Physics](https://examhub.pk/subjects/physics): Classical mechanics, electromagnetism, optics, thermodynamics, and modern physics.
-- [Environmental Science](https://examhub.pk/subjects/environmental-science): Ecosystems, climate change, pollution control, sustainability, and environmental policy.
-- [Agriculture](https://examhub.pk/subjects/agriculture): Agronomy, horticulture, plant pathology, entomology, soil science, and agricultural economics.
-- [Nursing](https://examhub.pk/subjects/nursing): Patient care, pharmacology, medical-surgical nursing, community health, and maternal-child nursing.
+### Commerce & Accounting (706 MCQs)
+- URL: https://examhub.pk/subjects/commerce
+- Syllabus Weightage: 50-80% in Senior Auditor, Accounts Officer, and Customs Inspector exams
+- Target Exams: FPSC Senior Auditor, PPSC, NTS, PMS, CSS
+- Summary: Financial accounting, cost accounting, auditing principles, business law, and taxation for accounts and audit tests.
 
----
+### Computer Science & Information Technology (1,157 MCQs)
+- URL: https://examhub.pk/subjects/computer-science
+- Syllabus Weightage: 10-15% in PPSC/FPSC General Recruitment, NTS Tests
+- Target Exams: PPSC, FPSC, PMS, NTS
+- Summary: Hardware architecture, computer memory hierarchies, Microsoft Office productivity shortcuts, networking topologies, internet protocols, and cybersecurity.
 
-## Common Pakistani Commission Exam Patterns
+### Current Affairs & Pakistan Foreign Policy (574 MCQs)
+- URL: https://examhub.pk/subjects/current-affairs
+- Syllabus Weightage: 100 Marks in CSS/PMS, 10-15% in General Tests
+- Target Exams: CSS, PMS, FPSC, PPSC
+- Summary: Contemporary bilateral relations, regional alliances (SCO, CPEC, OIC), domestic economic programs, and global geopolitical developments.
 
-*(Verify the exact marks distribution and negative-marking rules in the latest official advertisement for each post.)*
+### Economics (100 MCQs)
+- URL: https://examhub.pk/subjects/economics
+- Syllabus Weightage: Optional 200-mark CSS/PMS subject & core component of FPSC/PPSC/SPSC Economist, Accounts, and GK papers
+- Target Exams: CSS, PMS, FPSC, PPSC, KPPSC, SPSC, NTS
+- Summary: Microeconomics, macroeconomics, Pakistan's economy, fiscal and monetary policy, international trade, banking, and Economic Survey indicators for CSS, PMS, FPSC, and PPSC exams.
 
-### 1. FPSC General Recruitment (One-Paper MCQs)
-- **Typical Structure**: 100 MCQs in 100 minutes (varies by post)
-- **Part I**: English (20 Marks) — Grammar usage, sentence structuring, and vocabulary.
-- **Part II**: Professional / General Ability (80 Marks) — Post-specific domain syllabus or general ability subjects.
-- **Negative Marking**: Typically none in FPSC general recruitment objective tests; confirm on the official roll number slip.
+### Electrical Engineering (137 MCQs)
+- URL: https://examhub.pk/subjects/electrical-engineering
+- Syllabus Weightage: 80-100% in WAPDA, NTDC, DISCOs (LESCO, IESCO), and PPSC/FPSC tests
+- Target Exams: WAPDA, NTDC, IESCO, LESCO, PPSC, FPSC
+- Summary: Circuit theory, electrical machines, power systems, control systems, transmission and distribution for SDO and AEE exams.
 
-### 2. PPSC One-Paper General Ability MCQs
-- **Typical Structure**: 100 MCQs in 90 minutes
-- **Common Coverage**: General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies (or Ethics for non-Muslim candidates), Geography, Basic Mathematics, English, Urdu, Everyday Science, and Basic Computer Skills (weights vary by advertisement, totaling 100%).
-- **Negative Marking**: Commonly 0.25 marks deducted per wrong answer.
+### Electronics & Communications Engineering (126 MCQs)
+- URL: https://examhub.pk/subjects/electronics-engineering
+- Syllabus Weightage: 80-100% in PTA, Telecom, PAEC, and Commission Engineer exams
+- Target Exams: FPSC, PPSC, PTA, PAEC, NTS
+- Summary: Digital electronics, analog circuits, microprocessors, signals and systems, wireless communications, and VLSI.
 
-### 3. KPPSC Screening Tests
-- **Typical Structure**: Objective screening test (often 45 or 100 MCQs depending on the post and scale)
-- **Subject Coverage**: Primarily focused on the advertised post's academic qualification, often paired with English and General Knowledge.
+### English Language, Grammar & Comprehension (828 MCQs)
+- URL: https://examhub.pk/subjects/english
+- Syllabus Weightage: 200 Marks in CSS (Essay + Precis), 20% in FPSC/PPSC
+- Target Exams: CSS, PMS, FPSC, PPSC, NTS, SPSC
+- Summary: Master English prepositions, advanced vocabulary, synonyms, antonyms, sentence correction rules, idiomatic phrases, and active/passive syntax.
 
-### 4. CSS Competitive Examination — MPT (Preliminary Screening)
-- **Total Marks**: 200 MCQs (200 minutes)
-- **Qualifying Threshold**: 33% (66 marks out of 200)
-- **Common Breakdown**: Islamic Studies (20), Urdu (20), English (50), General Abilities (60), General Knowledge / Current Affairs / Everyday Science (50).
+### Environmental Science and Ecology (126 MCQs)
+- URL: https://examhub.pk/subjects/environmental-science
+- Syllabus Weightage: 10-15% in Everyday Science and Current Affairs components
+- Target Exams: CSS, PMS, PPSC, FPSC, NTS
+- Summary: Ecosystems, biodiversity, pollution, natural resources and climate change with specific reference to Pakistan's environmental challenges.
 
----
+### Everyday Science & General Ability (586 MCQs)
+- URL: https://examhub.pk/subjects/everyday-science
+- Syllabus Weightage: 60 Marks in CSS GSA Paper, 15% in PPSC/FPSC
+- Target Exams: CSS, PMS, FPSC, PPSC, NTS
+- Summary: Scientific principles covering human biology, nutrition, infectious diseases, physics, space sciences, atmospheric chemistry, and modern technology.
 
-## Independent Study & Official Sources
+### Finance & Financial Management (159 MCQs)
+- URL: https://examhub.pk/subjects/finance
+- Syllabus Weightage: 15-20% in banking (SBP and consortium) and FPSC commerce tests
+- Target Exams: FPSC, PPSC, NTS, CSS
+- Summary: Objective finance MCQs for FPSC/PPSC banking and commerce tests — time value of money, capital budgeting, cost of capital, CAPM, leverage, dividends, and bond and share markets, with worked reasoning.
 
-ExamHub.pk is independent and not affiliated with any commission or testing body. Official sources:
-- Federal Public Service Commission (FPSC): https://fpsc.gov.pk/
-- Punjab Public Service Commission (PPSC): https://www.ppsc.gop.pk/
-- Khyber Pakhtunkhwa Public Service Commission (KPPSC): https://www.kppsc.gov.pk/
-- Sindh Public Service Commission (SPSC): https://spsc.gov.pk/
-- Balochistan Public Service Commission (BPSC): https://www.bpsc.gob.pk/
-- National Testing Service (NTS): https://www.nts.org.pk/
+### General Knowledge & World Affairs (1,051 MCQs)
+- URL: https://examhub.pk/subjects/general-knowledge
+- Syllabus Weightage: 15-20% in PPSC, FPSC, NTS, and PMS Screening
+- Target Exams: PPSC, FPSC, PMS, NTS, SPSC
+- Summary: Comprehensive global knowledge bank covering world geography, international organizations, capitals, currencies, treaties, and historical milestones.
 
-For editorial standards, corrections, and legal disclosures, see:
-- [About](https://examhub.pk/about)
-- [Contact](https://examhub.pk/contact)
-- [Privacy Policy](https://examhub.pk/privacy-policy)
-- [Terms of Service](https://examhub.pk/terms)
-- [Disclaimer](https://examhub.pk/disclaimer)
+### Geography (676 MCQs)
+- URL: https://examhub.pk/subjects/geography
+- Syllabus Weightage: 100 Marks in CSS/PMS Optional; 10-15% in General Screening
+- Target Exams: CSS, PMS, PPSC, FPSC, KPPSC
+- Summary: Physical geography, geomorphology, climatology, oceanography, economic geography, and world regional analysis.
+
+### History & World Civilizations (300 MCQs)
+- URL: https://examhub.pk/subjects/history
+- Syllabus Weightage: 100 Marks in CSS/PMS Optional; frequent in FPSC/PPSC GK papers
+- Target Exams: CSS, PMS, FPSC, PPSC, SPSC
+- Summary: Ancient civilizations, Indus Valley, Delhi Sultanate, Mughal Empire, British colonial era, and World History.
+
+### International Relations (100 MCQs)
+- URL: https://examhub.pk/subjects/international-relations
+- Syllabus Weightage: 200-mark optional CSS/PMS subject & high-yield overlap with Current Affairs and Pakistan Affairs
+- Target Exams: CSS, PMS, FPSC, KPPSC, PPSC, SPSC
+- Summary: IR theories, Pakistan's foreign policy, CPEC, diplomacy, UN system, OIC, SCO, SAARC, and contemporary geopolitics for CSS, PMS, and FPSC exams.
+
+### Islamiat & Islamic Studies (411 MCQs)
+- URL: https://examhub.pk/subjects/islamiat
+- Syllabus Weightage: 100 Marks Compulsory in CSS/PMS, 10-15% in PPSC/FPSC
+- Target Exams: CSS, PMS, PPSC, FPSC, NTS
+- Summary: Authentic study modules covering Holy Quran revelations, Seerat-un-Nabi, Khulafa-e-Rashideen, Sahaba, Islamic Jurisprudence, and contemporary Islamic governance.
+
+### Law & Jurisprudence (404 MCQs)
+- URL: https://examhub.pk/subjects/law
+- Syllabus Weightage: Core subject for Civil Judge, Judicial Magistrate, ADPP, and Law Officer posts
+- Target Exams: Civil Judge, ADPP, FPSC, PPSC, CSS
+- Summary: Jurisprudence, constitutional law, Pakistan Penal Code, CrPC, CPC, international law, and law of evidence for judicial exams.
+
+### Management Sciences (712 MCQs)
+- URL: https://examhub.pk/subjects/management
+- Syllabus Weightage: Core syllabus for Public Administration, AD, and Management Trainee exams
+- Target Exams: CSS, PMS, FPSC, PPSC, NTS
+- Summary: Principles of management, strategic planning, human resource management, organizational behavior, and marketing.
+
+### Mathematics & Quantitative Ability (3,201 MCQs)
+- URL: https://examhub.pk/subjects/mathematics
+- Syllabus Weightage: 40 Marks in CSS General Ability, 20% in FPSC/NTS
+- Target Exams: CSS, FPSC, NTS, PPSC
+- Summary: Quantitative problem solving including arithmetic percentages, ratios, proportions, speed-distance-time, basic algebra, and probability for NTS, FPSC, and CSS GSA.
+
+### Mechanical Engineering (200 MCQs)
+- URL: https://examhub.pk/subjects/mechanical-engineering
+- Syllabus Weightage: 80-100% in PAEC, NESCOM, KRL, and PPSC/FPSC Assistant Engineer posts
+- Target Exams: PAEC, NESCOM, PPSC, FPSC, WAPDA
+- Summary: Thermodynamics, heat transfer, fluid mechanics, strength of materials, theory of machines, and manufacturing processes.
+
+### Metallurgical Engineering (114 MCQs)
+- URL: https://examhub.pk/subjects/metallurgical-engineering
+- Syllabus Weightage: Technical test for Pakistan Steel, PAEC, NESCOM, and HIT
+- Target Exams: PAEC, NESCOM, HIT, FPSC
+- Summary: Physical metallurgy, extractive metallurgy, phase transformations, mechanical metallurgy, and materials characterization.
+
+### Mining Engineering (145 MCQs)
+- URL: https://examhub.pk/subjects/mining-engineering
+- Syllabus Weightage: 80% in Mines & Minerals Department and Inspector of Mines tests
+- Target Exams: PPSC Mines, KPPSC, FPSC, BPSC
+- Summary: Mine surveying, drilling and blasting, rock mechanics, mineral processing, and mine ventilation.
+
+### Nursing & Health Sciences (220 MCQs)
+- URL: https://examhub.pk/subjects/nursing
+- Syllabus Weightage: 80% in PPSC/FPSC Staff Nurse Grade-16 and Rescue 1122 EMT tests
+- Target Exams: PPSC Staff Nurse, FPSC, Rescue 1122, Health Dept
+- Summary: Staff nurse, first aid, emergency medical care, patient management, and health science past papers for PPSC, FPSC, and Rescue 1122.
+
+### Pakistan Studies & Constitutional Affairs (461 MCQs)
+- URL: https://examhub.pk/subjects/pakistan-studies
+- Syllabus Weightage: 15-20% in CSS/PMS, 20% in PPSC/FPSC General Papers
+- Target Exams: CSS, PMS, PPSC, FPSC, NTS, SPSC, KPPSC
+- Summary: Master Pakistan history from the 1857 War of Independence through the Pakistan Movement, 1947 independence, 1973 Constitution, geography, rivers, and national resources.
+
+### Pedagogy and Teaching Methodology (333 MCQs)
+- URL: https://examhub.pk/subjects/pedagogy
+- Syllabus Weightage: Core paper for PET, Lecturer and Assistant Professor recruitment
+- Target Exams: PPSC, FPSC, NTS
+- Summary: Learning theory, child development, instructional design, assessment and classroom management for teaching-service commissions.
+
+### Physics (MDCAT & FSc) (220 MCQs)
+- URL: https://examhub.pk/subjects/physics
+- Syllabus Weightage: 50 of 200 MCQs in PMC MDCAT; 10-15% in PPSC/FPSC science posts
+- Target Exams: MDCAT, PPSC, FPSC, NTS
+- Summary: Objective physics MCQs for MDCAT, FSc and PPSC/FPSC tests — mechanics, electricity and magnetism, waves, optics, thermodynamics and modern physics, with derivations and unit checks explained.
+
+### Political Science (75 MCQs)
+- URL: https://examhub.pk/subjects/political-science
+- Syllabus Weightage: 200-mark CSS/PMS optional subject & core syllabus for FPSC/PPSC Lecturer Political Science
+- Target Exams: CSS, PMS, FPSC, PPSC, KPPSC, SPSC
+- Summary: Western and Muslim political thought, state and sovereignty, political ideologies, comparative constitutions, and governance systems for CSS, PMS, and Lecturer exams.
+
+### Programming & Software Development (300 MCQs)
+- URL: https://examhub.pk/subjects/programming
+- Syllabus Weightage: 50-70% in Software Engineer, Web Developer, and Programmer screening
+- Target Exams: FPSC, PPSC, NTS, NITB, PTS
+- Summary: Practical programming in Python, Java, C, C++, C#, JavaScript, PHP, Web Development (HTML/CSS), and algorithms.
+
+### Psychology (159 MCQs)
+- URL: https://examhub.pk/subjects/psychology
+- Syllabus Weightage: 100 Marks in CSS/PMS Optional
+- Target Exams: CSS, PMS, PPSC, FPSC
+- Summary: Cognitive psychology, developmental stages, psychopathology, organizational behavior, and research methodologies.
+
+### Sociology (75 MCQs)
+- URL: https://examhub.pk/subjects/sociology
+- Syllabus Weightage: 100-mark optional CSS/PMS subject & key paper for Lecturer Sociology and Social Welfare Officer tests
+- Target Exams: CSS, PMS, FPSC, PPSC, KPPSC, SPSC
+- Summary: Classical sociological theories, social institutions, stratification, culture, social research methods, and Pakistani society for CSS, PMS, and Lecturer exams.
+
+### Statistics (100 MCQs)
+- URL: https://examhub.pk/subjects/statistics
+- Syllabus Weightage: Major section in Statistical Officer, Assistant Statistician, Lecturer, and NTS/HEC-HAT Quantitative tests
+- Target Exams: FPSC, PPSC, KPPSC, NTS, HEC-HAT, CSS
+- Summary: Descriptive statistics, probability theory, discrete and continuous distributions, hypothesis testing, sampling, regression, and ANOVA for FPSC, PPSC, KPPSC, and NTS exams.
+
+### Urdu Language and Literature (334 MCQs)
+- URL: https://examhub.pk/subjects/urdu
+- Syllabus Weightage: Compulsory in PMS; 10-15% in PPSC/FPSC general tests
+- Target Exams: CSS, PMS, PPSC, FPSC
+- Summary: Urdu grammar, vocabulary, idioms and classical and modern literature for CSS, PMS and provincial commission papers.
+
+## Competitive Exam Hubs (30 Exams)
+
+- [Accounts Officer (BPS-17) - Mines & Minerals KPPSC — Accounts Officer (BPS-17), Mines & Mineral Development Department KP](https://examhub.pk/exams/kppsc-accounts-officer): Syllabus breakdown, 45 MCQs test specification, financial accounting, auditing, and practice mock tests for Accounts Officer (BPS-17) under KPPSC.
+- [Assistant Director Legal (BPS-17) - Transport KPPSC — Assistant Director (Legal) (BPS-17), Directorate of Transport & Mass Transit KP](https://examhub.pk/exams/kppsc-assistant-director-legal): Syllabus breakdown, 45 MCQs test specifications, motor vehicle laws, administrative law, and mock tests for Assistant Director Legal (BPS-17) under KPPSC.
+- [Assistant Director Legal & Enforcement (BS-17) - Pak-EPA — Assistant Director (Legal / Enforcement) (BS-17), Pakistan Environmental Protection Agency (Case No. 121/2026)](https://examhub.pk/exams/fpsc-assistant-director-legal): Official syllabus, legal test specifications, past paper patterns, and practice tests for Assistant Director Legal/Enforcement (BS-17) in Pak-EPA under FPSC Case No. 121/2026.
+- [Assistant Director Plant Protection (BS-17) - KPPSC — Assistant Director (Plant Protection) (BS-17), Agriculture Extension KP (Advt. No. 02/2026)](https://examhub.pk/exams/kppsc-assistant-director-plant-protection): Syllabus breakdown, test specification, 45 MCQs screening scheme, and practice mock tests for Assistant Director Plant Protection (BS-17) under KPPSC Advt. No. 02/2026.
+- [Assistant Statistician (BPS-16) - Agriculture Department KPPSC — Assistant Statistician (BPS-16), Agriculture Department KP (Advt. No. 02/2026)](https://examhub.pk/exams/kppsc-assistant-statistician): Syllabus breakdown, 45 MCQs test specification, probability and statistical inference past papers, and mock tests for Assistant Statistician (BPS-16) under KPPSC Advt. No. 02/2026.
+- [Assistant Sub-Inspector (ASI) (BPS-11) - KP Police — Assistant Sub-Inspector (ASI) (BPS-11), Khyber Pakhtunkhwa Police (Advt. No. 07/2026)](https://examhub.pk/exams/kppsc-asi-police): Complete written test syllabus, past papers, physical test criteria, and mock tests for KP Police Assistant Sub-Inspector (ASI BPS-11) under KPPSC Advt. No. 07/2026.
+- [Associate Professors (BS-19) & Assistant Professors (BS-18) — Federal & Provincial Public Service Commissions Collegiate Faculty Recruitment](https://examhub.pk/exams/associate-professor): Recruitment criteria, screening examination syllabus, research requirements, and interview guidelines for Associate Professor (BS-19) and Assistant Professor (BS-18) posts.
+- [Charge Nurses (BS-16/17) - FPSC & KPPSC — Federal & Provincial Public Service Commissions Charge Nurse Recruitment](https://examhub.pk/exams/charge-nurse): Comprehensive preparation guide for Charge Nurse / Staff Nurse (BS-16 and BS-17) posts advertised by FPSC (Federal Healthcare) and KPPSC (Khyber Pakhtunkhwa Health Department).
+- [Civil Engineers / AEE (BS-17) - FPSC & KPPSC — Assistant Executive Engineer / SDO (Civil) BS-17 Recruitment Examination](https://examhub.pk/exams/civil-engineer): Preparation guide for Assistant Executive Engineer (AEE), Sub-Divisional Officer (SDO), and Civil Engineer (BS-17) posts in Pak PWD, MES, KP C&W, and Irrigation Departments.
+- [College Lecturers (BS-17) - FPSC & KPPSC — Federal & Provincial Public Service Commissions Lecturer Examination (BS-17)](https://examhub.pk/exams/fpsc-lecturer): Comprehensive guide for Lecturer (BS-17 Male/Female) examinations conducted by FPSC (FGEI / Federal Colleges) and KPPSC (KP Higher Education Department).
+- [Computer Operator (BS-16) - Ministry of Defence — Computer Operator (BS-16), Ministry of Defence (Case No. 108/2026)](https://examhub.pk/exams/fpsc-computer-operator): Complete syllabus breakdown, past paper questions, and online practice mock tests for Computer Operator (BS-16) in Ministry of Defence under FPSC Case No. 108/2026.
+- [CSS Competitive Examination — Central Superior Services Examination](https://examhub.pk/exams/css): The premier elite federal civil service examination conducted annually by the Federal Public Service Commission (FPSC) for recruitment to BPS-17 posts.
+- [Electrical Engineer (BS-16) - AFIP — Electrical Engineer (BS-16), AFIP, Ministry of Defence (Case No. 118/2026)](https://examhub.pk/exams/fpsc-electrical-engineer): Syllabus breakdown, past papers, test specifications, and online practice mock tests for Electrical Engineer (Electro Medical) (BS-16) at AFIP, Case No. 118/2026.
+- [FIA Recruitment (Assistant Director & Inspector) — Federal Investigation Agency (FIA) Recruitment Examinations](https://examhub.pk/exams/fia): Comprehensive preparation guide for FIA Assistant Director (BS-17), Inspector Investigation (BS-16), Sub-Inspector, and Assistant Sub-Inspector posts under the Ministry of Interior.
+- [FIA Superintendent (BS-16) - FPSC — Superintendent (BS-16), Federal Investigation Agency (FIA / Ministry of Interior)](https://examhub.pk/exams/fpsc-fia-superintendent): Complete syllabus, test scheme, past paper questions, and online mock tests for FIA Superintendent (BS-16) recruited through Federal Public Service Commission (FPSC).
+- [FPSC General Recruitment & Screening — Federal Public Service Commission General Recruitment Tests](https://examhub.pk/exams/fpsc): Recruitment tests for federal officer positions including Assistant Director FIA, Inspector Customs, Appraising Officer, NAB, and Intelligence Bureau.
+- [Junior Scientific Officer (BS-16) - AFIP — Junior Scientific Officer (BS-16), AFIP, Ministry of Defence (Case No. 117/2026)](https://examhub.pk/exams/fpsc-junior-scientific-officer): Syllabus breakdown, test specification, past papers, and interactive practice tests for Junior Scientific Officer (BS-16) at Armed Forces Institute of Pathology (AFIP), Case No. 117/2026.
+- [KPPSC Competitive Examination — Khyber Pakhtunkhwa Public Service Commission Provincial Tests](https://examhub.pk/exams/kppsc): Provincial civil service competitive examinations and subject specialist screening tests in Khyber Pakhtunkhwa.
+- [MDCAT — Medical & Dental Admission Test — Medical and Dental Common Admission Test (MDCAT)](https://examhub.pk/exams/mdcat): The single national entrance test for MBBS, BDS and allied medical seats in Pakistan. Complete breakdown of the 200-MCQ paper, section-wise marks, negative marking, and a preparation plan built around the PMC syllabus.
+- [Medical Officers (BS-17) - FPSC & KPPSC — Federal & Provincial Public Service Commissions Medical Officers Recruitment (BS-17)](https://examhub.pk/exams/medical-officer): Comprehensive preparation guide for Medical Officer (MO) and Woman Medical Officer (WMO) BS-17 posts in Federal Health Institutions (PIMS, Polyclinic) and KP Health Department.
+- [Ministry of Interior Recruitment Jobs — Ministry of Interior Federal Departments Recruitment Guide](https://examhub.pk/exams/ministry-of-interior): All-in-one preparation guide for federal jobs advertised under the Ministry of Interior, including FIA, ICT Police, NACTA, Civil Defence, and National Database Authority.
+- [NTS NAT & GAT Screening Examination — National Testing Service Aptitude & Academic Assessments](https://examhub.pk/exams/nts): Standardized aptitude tests required for higher education admissions (NAT), MS/MPhil entry, university scholarships, and corporate screening tests (GAT).
+- [Parole / Probation Officer (BPS-16) - Home & TA KPPSC — Parole / Probation Officer (BPS-16), Directorate of Reclamation and Probation, Home & Tribal Affairs Department KP](https://examhub.pk/exams/kppsc-parole-probation-officer): Syllabus breakdown, 45 MCQs test specifications, social work and criminology questions, and practice mock tests for Parole & Probation Officer (BPS-16) under KPPSC.
+- [PMS Provincial Management Service — Provincial Management Service Competitive Examination](https://examhub.pk/exams/pms): Provincial administrative career examination administered by respective provincial service commissions (Punjab, Sindh, KP, Balochistan) for executive administrative positions.
+- [PPSC One-Paper MCQs Examination — Punjab Public Service Commission General Recruitment](https://examhub.pk/exams/ppsc): Comprehensive competitive examinations and screening tests conducted by PPSC for provincial civil services, lectureships, Tehsildar, Sub-Inspector, and executive vacancies.
+- [Provincial Management Service (PMS) Officer (BPS-17) - KPPSC — Provincial Management Service (PMS) Officer (BPS-17), KPPSC (Advt. No. 01/2026)](https://examhub.pk/exams/kppsc-pms-officer): Comprehensive blueprint, compulsory and optional syllabus breakdown, past paper schemes, and mock tests for KPPSC PMS Officer (BPS-17) competitive examination.
+- [Research Officer (BS-17) - Agriculture Department KPPSC — Research Officer (BS-17), Agriculture Research Directorate KP (Advt. No. 02/2026)](https://examhub.pk/exams/kppsc-research-officer-agriculture): Test specifications, 45 MCQs syllabus breakdown, past paper questions, and online mock tests for Research Officer (Soil Science, Biotechnology, Crops) (BS-17) under KPPSC Advt. No. 02/2026.
+- [Senior Elementary Teacher (SET) (BPS-16) - FPSC — Senior Elementary Teacher (SET) (BPS-16), FGEI / Federal Schools (Advt. No. 02/2026)](https://examhub.pk/exams/fpsc-senior-elementary-teacher): Complete preparation syllabus, test specification, pedagogy modules, and mock tests for Senior Elementary Teacher (BPS-16 Male & Female) under FPSC Advt. No. 02/2026.
+- [Soil Conservation Assistant/Officer (BS-17) - KPPSC — Soil Conservation Assistant / Officer (BS-17), Directorate of Soil Conservation KP (Advt. No. 02/2026)](https://examhub.pk/exams/kppsc-soil-conservation-officer): Comprehensive 45 MCQs test syllabus, soil mechanics, erosion control engineering, and interactive mock tests for Soil Conservation Officer (BS-17) under KPPSC Advt. No. 02/2026.
+- [SPSC Competitive & Combined Competitive Exam — Sindh Public Service Commission CCE & General Recruitment](https://examhub.pk/exams/spsc): Combined Competitive Examination (CCE) for appointment to executive administrative posts in the Government of Sindh including Assistant Commissioner and Section Officer.
+
+## In-Depth Study Guides (19 Guides)
+
+- [Analysis of Recent Past Papers Trends in FPSC & PPSC (2020–2026)](https://examhub.pk/guides/analysis-of-recent-past-papers-trends): Comprehensive statistical breakdown of question recurring patterns, shifting subject weightages, and new conceptual areas introduced by testing commissions.
+- [Complete CSS Preparation Strategy 2026: Roadmap, Books & Schedule](https://examhub.pk/guides/complete-css-preparation-guide-2026): An authoritative, step-by-step master plan for qualifying the CSS Competitive Examination 2026. Covers compulsory syllabus strategy, high-scoring optional combinations, MPT screening, and daily timetables.
+- [CSS Optional Subject Selection: How to Choose Your 600 Marks Strategically](https://examhub.pk/guides/css-optional-subject-selection-strategy): A step-by-step framework for choosing the six 100-mark optional papers in the CSS written exam, balancing strength, scoring potential, and syllabus overlap so you stop losing marks on a bad combination.
+- [English Grammar & Vocabulary for Competitive Exams: High-Yield Rules & Etymology](https://examhub.pk/guides/english-grammar-and-vocabulary-for-competitive-exams): Master English grammar, sentence correction, and high-frequency vocabulary for CSS, PMS, FPSC, and PPSC. Subject-verb agreement, subjunctive mood, conditionals, and root-word techniques.
+- [FPSC Inspector Customs & Assistant Director FIA: Comprehensive Preparation Guide](https://examhub.pk/guides/fpsc-inspector-customs-and-ad-fia-guide): Complete roadmap for FPSC recruitment to Inspector Customs / Preventive Officer (BS-16) and Assistant Director FIA (BS-17). Statutory syllabi, Customs Act 1969, FIA Act 1974, and screening test strategies.
+- [How to Attempt MCQs: Elimination, Timing, and Answer Sheets](https://examhub.pk/guides/how-to-attempt-mcqs-effectively): A practical method for reading multiple-choice questions, estimating guess risk from the actual scoring rules, managing time, and following answer-sheet instructions.
+- [How to Crack the PPSC & FPSC English Paper: Grammar, Précis, and the Marks That Slip Away](https://examhub.pk/guides/ppsc-fpsc-english-paper-strategy): A practical breakdown of the English papers in Pakistani competitive exams — the grammar points that recur, how précis and composition are actually evaluated, and the specific errors that cost candidates the most marks.
+- [How to Prepare for PPSC One-Paper MCQs in 3 Months: Complete Roadmap](https://examhub.pk/guides/how-to-prepare-for-ppsc-in-3-months): A pragmatic, high-yield 90-day blueprint to master the 100-mark PPSC General Recruitment examination. Covers past paper analysis, subject division, and avoiding negative marking.
+- [Islamic Studies for Competitive Examinations: Core Concepts, Seerah & Fiqh](https://examhub.pk/guides/islamiat-preparation-for-competitive-exams): Authoritative study guide for Islamic Studies in CSS, PMS, PPSC, and FPSC. Seerat-un-Nabi chronology, compilation of the Holy Quran, Khilafat-e-Rashida governance, and Islamic jurisprudence.
+- [Mastering Pakistan Geography: Mountain Passes, Borders, Rivers & Strategic Corridors](https://examhub.pk/guides/mastering-pakistan-geography-borders-and-passes): Authoritative reference for Pakistan physical geography. Border lengths and treaties, mountain ranges, high-altitude passes, Indus River system, and coastal choke points tested in competitive exams.
+- [Mental Health & Stress Management for Competitive Exam Aspirants](https://examhub.pk/guides/mental-health-and-exam-stress-management): Practical psychological strategies to overcome imposter syndrome, chronic burnout, exam anxiety, and isolation during the long journey of CSS, PMS, and commission test preparation.
+- [NTS & HEC-HAT Quantitative Reasoning: The Question Types That Decide Your Score](https://examhub.pk/guides/nts-hec-quantitative-reasoning-types): A focused breakdown of the quantitative section in NTS aptitude tests and HEC-HAT — the recurring question types, the shortcuts that save time, and how to decide what to attempt when the clock is tight.
+- [NTS GAT General Quantitative Reasoning: Shortcuts, Formulas & Problem Archetypes](https://examhub.pk/guides/nts-gat-general-quantitative-reasoning-secrets): Master the 35-mark Quantitative Reasoning section of the NTS Graduate Assessment Test (GAT General) and HEC HAT. Arithmetic shortcuts, algebraic models, and geometric principles.
+- [Pakistan Studies & Constitutional History: Complete Chronological Roadmap](https://examhub.pk/guides/pakistan-studies-complete-roadmap): Master Pakistan Studies for CSS, PMS, PPSC, and FPSC. Chronological framework from 1857 to 1947, early constitution-making, the 1973 Constitution, and key amendments.
+- [Punjab PMS Examination: Complete Syllabus & Optional Subject Selection Guide](https://examhub.pk/guides/punjab-pms-complete-syllabus-breakdown): Authoritative breakdown of the Punjab Provincial Management Service (PMS) examination. Compulsory papers, objective GK negative marking, optional subject groupings, and high-scoring combinations.
+- [Recommended Books, Authoritative Textbooks & Free Study Resources](https://examhub.pk/guides/recommended-books-and-free-resources): Curated bibliography of essential books, official government surveys, international think-tank repositories, and open academic resources for CSS, PMS, and PPSC preparation.
+- [The Architecture of a High-Scoring Civil Services English Essay](https://examhub.pk/guides/essay-writing-framework-for-civil-services): Master the 100-mark English Essay paper for CSS and PMS. Thesis statement construction, 20-point outline templates, paragraph coherence, and examiner grading rubrics.
+- [The Strategic Blueprint for Current Affairs MCQs in FPSC, PPSC & CSS](https://examhub.pk/guides/best-strategy-for-current-affairs-mcqs): Master Current Affairs for competitive testing. The 6-month temporal window, thematic note-taking frameworks, multilateral treaties, and authoritative news sources.
+- [Time Management in Competitive Exams: From 6-Month Study Calendars to the Final Hall Hour](https://examhub.pk/guides/time-management-in-competitive-exams): Comprehensive time management strategy for CSS, PMS, and PPSC. Macro scheduling, the 90-minute ultradian study block, and minute-by-minute execution in the examination hall.
+
+## Recent Blog Articles (8 Articles)
+
+- [FPSC One-Paper MCQ Screening Tests: Subject Weightings & 6-Week Study Plan](https://examhub.pk/blog/fpsc-one-paper-mcq-screening-strategy-2026): An independent preparation guide for FPSC BS-16 and BS-17 one-paper MCQ screening tests, covering common syllabus sections, pacing, and official verification.
+- [PPSC, KPPSC, SPSC & BPSC Screening Tests: Key Differences for Aspirants](https://examhub.pk/blog/ppsc-kppsc-spsc-provincial-exam-comparison-guide): Compare how Pakistan's four provincial public service commissions structure screening MCQs, regional GK, and PMS exams, with official links to verify current rules.
+- [Top 10 Common Mistakes Candidates Make in the CSS English Précis Paper](https://examhub.pk/blog/top-10-common-mistakes-in-css-english-precis): In-depth analysis of recurring errors highlighted in FPSC examiner reports regarding précis writing, comprehension, idiom usage, and vocabulary application.
+- [A Practical Study Plan for PPSC General Knowledge](https://examhub.pk/blog/how-to-score-80-plus-in-ppsc-gk-paper): A subject-based revision approach for PPSC general knowledge papers, with a worked example for evaluating guesses when an advertisement applies negative marking.
+- [Pakistan Economic Survey 2025–2026: 50 High-Yield Facts for CSS & PPSC](https://examhub.pk/blog/pakistan-economic-survey-2025-2026-key-mcq-points): Authoritative breakdown of the official Pakistan Economic Survey. 50 verified statistical facts across GDP growth, agriculture, large-scale manufacturing, fiscal deficit, inflation, and external debt frequently tested in competitive exams.
+- [NTS NAT 2026 Schedule: University Admissions and Test Scoring Guide](https://examhub.pk/blog/nts-nat-schedule-and-university-admissions-2026): Complete guide to the National Aptitude Test (NAT) for undergraduate admissions. Categories (NAT-IE, IM, ICS, IA, ICOM), marks distribution, score validity, and participating universities.
+- [PPSC Tehsildar & Naib Tehsildar: Detailed Syllabus and Paper Pattern Analysis](https://examhub.pk/blog/ppsc-tehsildar-recruitment-test-pattern-analysis): Comprehensive breakdown of the Punjab Revenue Department Tehsildar examination. In-depth analysis of Paper 1 (English Composition) and Paper 2 (General Knowledge & Punjab Land Revenue Act 1967).
+- [FPSC CSS 2026 MPT Screening: Official Syllabus Breakdown & Preparation Rules](https://examhub.pk/blog/fpsc-css-2026-mpt-syllabus-official-changes): Independent CSS MCQ-Based Preliminary Test (MPT) study notes. Confirm the current syllabus, scoring, and eligibility rules with FPSC before preparing.

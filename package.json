@@ -26,7 +26,9 @@
     "cms:import-guides": "node scripts/content-cli.js import guides",
     "cms:import-subjects": "node scripts/content-cli.js import subjects",
     "cms:import-exams": "node scripts/content-cli.js import exams",
-    "cms:import-blog": "node scripts/content-cli.js import blog"
+    "cms:import-blog": "node scripts/content-cli.js import blog",
+    "sync:subjects": "node scripts/sync-subjects.js",
+    "sync:llms": "node scripts/sync-llms.js"
   },
   "dependencies": {
     "@astrojs/mdx": "^3.0.0",

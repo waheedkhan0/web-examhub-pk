@@ -12,14 +12,24 @@ export const POST: APIRoute = async ({ request }) => {
       return jsonResponse({ error: 'Email is required' }, 400);
     }
 
-    const userId = googleId || `usr_${Date.now()}`;
-    const token = `eh_jwt_${Buffer.from(JSON.stringify({ userId, email, exp: Date.now() + 30 * 86400 * 1000 })).toString('base64')}`;
+    const userId = googleId || `usr_${Buffer.from(String(email)).toString('hex').substring(0, 12)}`;
+    const displayName = name || String(email).split('@')[0] || 'Google User';
+    const photoUrl = image || '';
+    const token = `eh_jwt_${Buffer.from(
+      JSON.stringify({
+        userId,
+        email,
+        name: displayName,
+        image: photoUrl || null,
+        exp: Date.now() + 30 * 86400 * 1000,
+      })
+    ).toString('base64')}`;
 
     const user = {
       id: userId,
       email,
-      name: name || 'Google User',
-      image: image || '',
+      name: displayName,
+      image: photoUrl,
       role: 'user',
     };
 

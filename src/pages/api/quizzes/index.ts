@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { jsonResponse, optionsResponse } from '../../../lib/api-helpers';
+import { jsonResponse, optionsResponse, slugifyTag } from '../../../lib/api-helpers';
 
 export const prerender = false;
 
@@ -8,8 +8,9 @@ export const GET: APIRoute = async ({ url }) => {
   try {
     const page = Math.max(1, parseInt(url.searchParams.get('page') || '1', 10));
     const limit = Math.max(1, Math.min(100, parseInt(url.searchParams.get('limit') || '20', 10)));
-    const categoryId = url.searchParams.get('categoryId')?.trim().toLowerCase();
-    const tag = url.searchParams.get('tag')?.trim().toLowerCase();
+    const categoryId = url.searchParams.get('categoryId')?.trim().toLowerCase().replace(/^exam-/, '');
+    const tag = url.searchParams.get('tag')?.trim();
+    const searchQuery = (url.searchParams.get('q') || url.searchParams.get('search'))?.trim().toLowerCase();
 
     const mcqSets = await getCollection('mcqs');
     let sets = [...mcqSets];
@@ -23,11 +24,34 @@ export const GET: APIRoute = async ({ url }) => {
     }
 
     if (tag) {
+      const targetSlug = slugifyTag(tag);
       sets = sets.filter((s) =>
-        s.data.targetExams.some((t) => t.toLowerCase().includes(tag))
+        (s.data.targetExams || []).some((t) => {
+          const tSlug = slugifyTag(t);
+          return tSlug === targetSlug || tSlug.includes(targetSlug);
+        })
       );
     }
 
+    if (searchQuery) {
+      sets = sets.filter((s) =>
+        s.data.title.toLowerCase().includes(searchQuery) ||
+        s.data.description.toLowerCase().includes(searchQuery) ||
+        s.data.subjectName.toLowerCase().includes(searchQuery) ||
+        s.data.topicName.toLowerCase().includes(searchQuery) ||
+        (s.data.targetExams || []).some((t) => t.toLowerCase().includes(searchQuery))
+      );
+    }
+
+    // Order newest updated sets first, then alphabetical for deterministic pagination
+    sets.sort((a, b) => {
+      const dateDiff = new Date(b.data.updatedDate).getTime() - new Date(a.data.updatedDate).getTime();
+      if (dateDiff !== 0) return dateDiff;
+      return a.data.title.localeCompare(b.data.title);
+    });
+
+    const total = sets.length;
+    const totalPages = Math.ceil(total / limit) || 1;
     const startIndex = (page - 1) * limit;
     const paginated = sets.slice(startIndex, startIndex + limit);
 
@@ -44,14 +68,14 @@ export const GET: APIRoute = async ({ url }) => {
           name: s.data.subjectName,
           slug: s.data.subject,
         },
-        timeLimit: Math.max(10, Math.ceil(qCount * 0.8)), // ~48 sec per question
+        timeLimit: Math.max(10, Math.ceil(qCount * 0.8)),
         _count: {
           mcqs: qCount,
         },
         tags: (s.data.targetExams || ['FPSC', 'KPPSC']).map((t) => ({
-          id: t.toLowerCase(),
+          id: slugifyTag(t),
           name: t,
-          slug: t.toLowerCase(),
+          slug: slugifyTag(t),
           quizCount: 1,
         })),
       };
@@ -59,9 +83,10 @@ export const GET: APIRoute = async ({ url }) => {
 
     return jsonResponse({
       data: quizzes,
-      total: sets.length,
+      total,
       page,
       limit,
+      totalPages,
     });
   } catch (err: any) {
     return jsonResponse({ error: 'Failed to fetch quizzes: ' + err.message }, 500);
