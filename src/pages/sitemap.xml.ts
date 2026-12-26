@@ -23,6 +23,7 @@ const STATIC_PATHS = [
   { path: '/exams', priority: 0.8 },
   { path: '/blog', priority: 0.7 },
   { path: '/about', priority: 0.4 },
+  { path: '/authors', priority: 0.5 },
   { path: '/contact', priority: 0.4 },
   { path: '/privacy-policy', priority: 0.3 },
   { path: '/terms', priority: 0.3 },

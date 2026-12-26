@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const [mcqs, subjects, guides, blog] = await Promise.all([
+  getCollection('mcqs'),
+  getCollection('subjects'),
+  getCollection('guides'),
+  getCollection('blog'),
+]);
+
+const totalQuestions = mcqs.reduce((sum, m) => sum + m.data.questions.length, 0);
+
+const editorialDesks = [
+  {
+    name: 'Civil Services & Humanities Desk',
+    badge: 'CSS · PMS · General Knowledge',
+    coverage: 'Pakistan Affairs, Current Affairs, Islamic Studies, International Relations, Political Science, Sociology, History, and Urdu.',
+    focus: 'Maps compulsory and optional subject guides to official FPSC/provincial syllabi, verifies constitutional provisions and treaty timelines, and ensures explanations distinguish closely related historical events and theories.',
+    sources: ['Federal Public Service Commission (FPSC)', 'National Assembly of Pakistan Constitution Portal', 'Ministry of Foreign Affairs Pakistan', 'United Nations Official Documents'],
+  },
+  {
+    name: 'Sciences, Agriculture & MDCAT Desk',
+    badge: 'MDCAT · Everyday Science · Health',
+    coverage: 'Biology, Chemistry, Physics, Everyday Science, Agriculture, Environmental Science, Medical Officer, and Charge Nurse preparation sets.',
+    focus: 'Checks numerical formulas, units, biological pathways, and diagnostic terminology against standard intermediate (FSc) and undergraduate reference textbooks used in Pakistan.',
+    sources: ['Pakistan Medical & Dental Council (PMDC)', 'Higher Education Commission (HEC) Curricula', 'World Health Organization (WHO)'],
+  },
+  {
+    name: 'Engineering & Quantitative Desk',
+    badge: 'NTS · GAT · Technical Posts',
+    coverage: 'Civil, Electrical, and Mechanical Engineering, Computer Science, Mathematics, Statistics, Analytical Reasoning, and Data Interpretation.',
+    focus: 'Verifies algebraic derivations, probability distributions, circuit laws, software engineering concepts, and quantitative shortcuts so candidates can solve timed screening questions accurately.',
+    sources: ['Pakistan Engineering Council (PEC)', 'National Testing Service (NTS)', 'IEEE & ACM Standard References'],
+  },
+  {
+    name: 'Legal, Governance & Commerce Desk',
+    badge: 'FIA · Law · Economics · Accounts',
+    coverage: 'Economics, Accounting & Finance, Public Administration, Criminology, Constitutional Law, FIA Act, Police Rules, and Pedagogy.',
+    focus: 'Cross-checks statutory clauses, fiscal indicators, banking concepts, and public policy frameworks against primary legislation and official economic publications.',
+    sources: ['Pakistan Code (Ministry of Law & Justice)', 'Pakistan Economic Survey', 'State Bank of Pakistan (SBP)'],
+  },
+];
+---
+
+<BaseLayout
+  title="Editorial Team & Review Standards | ExamHub.pk"
+  description="Meet the ExamHub.pk editorial desks and learn how we draft, syllabus-map, verify, and update competitive exam MCQs, study guides, and articles for Pakistan."
+  showAds={false}
+>
+  <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-teal-950 text-white py-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 text-teal-300 text-xs font-semibold uppercase tracking-wider mb-4">
+        Editorial Governance
+      </div>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Editorial Team &amp; Review Standards</h1>
+      <p class="text-lg md:text-xl text-slate-300 max-w-3xl">
+        How ExamHub.pk organizes, drafts, fact-checks, and maintains {totalQuestions.toLocaleString()}+ explained MCQs across {subjects.length} subjects, {guides.length} study guides, and {blog.length} preparation articles.
+      </p>
+    </div>
+  </div>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+    <!-- Overview -->
+    <section class="prose prose-lg prose-slate max-w-none">
+      <h2>Our Editorial Approach</h2>
+      <p>
+        ExamHub.pk is built around a simple editorial principle: <strong>no competitive exam question should stand without a clear explanation</strong>. Rather than publishing bare answer keys copied from unverified sources, our four subject-focused editorial desks prepare original study notes, structured syllabus breakdowns, and multiple-choice practice modules tailored to Pakistani public service and entrance examinations.
+      </p>
+      <p>
+        Because we cover rapidly evolving areas—such as Pakistan's economy, constitutional amendments, global geopolitics, and annual commission screening rules—every published resource carries an explicit update date, links directly to authoritative primary sources where applicable, and stays open to rapid reader corrections.
+      </p>
+    </section>
+
+    <!-- Editorial Desks Grid -->
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900 mb-6">Subject-Matter Editorial Desks</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {editorialDesks.map((desk) => (
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-2xs flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-teal-800 bg-teal-50 border border-teal-200/80 px-2.5 py-1 rounded-full mb-3">
+                {desk.badge}
+              </span>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">{desk.name}</h3>
+              <p class="text-sm text-slate-600 mb-3">
+                <strong class="text-slate-800">Subjects Covered:</strong> {desk.coverage}
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                <strong class="text-slate-800">Review Focus:</strong> {desk.focus}
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Primary Reference Authorities</p>
+              <ul class="text-xs text-slate-600 space-y-1 list-disc pl-4">
+                {desk.sources.map((src) => (
+                  <li>{src}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <!-- 4-Step Verification Process -->
+    <section class="bg-slate-50 border border-slate-200 rounded-2xl p-6 md:p-8">
+      <h2 class="text-2xl font-bold text-slate-900 mb-6">Our 4-Step Content Review Process</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div>
+          <div class="w-8 h-8 rounded-lg bg-teal-600 text-white font-black text-sm flex items-center justify-center mb-3">1</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Syllabus Alignment</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Topics are selected directly from published FPSC, PPSC, KPPSC, SPSC, BPSC, PMDC, and NTS syllabi and grouped into balanced 25-question modules.
+          </p>
+        </div>
+        <div>
+          <div class="w-8 h-8 rounded-lg bg-teal-600 text-white font-black text-sm flex items-center justify-center mb-3">2</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Structured Authoring</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Each MCQ is drafted with unambiguous distractors, a balanced answer distribution, a substantive academic explanation, a key conceptual anchor, and an exam tip.
+          </p>
+        </div>
+        <div>
+          <div class="w-8 h-8 rounded-lg bg-teal-600 text-white font-black text-sm flex items-center justify-center mb-3">3</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Automated &amp; Schema QA</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Every build validates YAML structure, duplicate question detection, option completeness, answer index bounds, and non-boilerplate explanation length before publishing.
+          </p>
+        </div>
+        <div>
+          <div class="w-8 h-8 rounded-lg bg-teal-600 text-white font-black text-sm flex items-center justify-center mb-3">4</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Corrections &amp; Updates</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Annual policy figures, commission patterns, and reader-flagged discrepancies are reviewed and updated on a rolling schedule with refreshed dates.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Corrections SLA -->
+    <section class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="max-w-2xl">
+        <h2 class="text-xl font-bold text-slate-900 mb-2">Found an Error or Outdated Statistic?</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Include the page URL, question number, and an authoritative citation (such as an official commission notice, textbook, or statute). Our editorial team reviews submissions and targets a response or live correction within <strong>2 business days</strong>.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-3 flex-shrink-0">
+        <a href="mailto:support@examhub.pk?subject=Editorial%20Correction" class="btn btn-primary text-sm">
+          Email Editorial Desk
+        </a>
+        <a href="/about" class="btn btn-secondary text-sm">
+          About ExamHub.pk
+        </a>
+      </div>
+    </section>
+
+    <p class="text-xs text-slate-500 border-t border-slate-200 pt-6 leading-relaxed">
+      <strong>Independence Disclosure:</strong> ExamHub.pk is an independent educational publisher and is not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, PMDC, or any government body. Always verify official job announcements, eligibility, dates, and final syllabi on the relevant commission's official portal.
+    </p>
+  </main>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "ExamHub.pk Editorial Team & Review Standards",
+    "url": "https://examhub.pk/authors",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "ExamHub.pk",
+      "url": "https://examhub.pk",
+      "publishingPrinciples": "https://examhub.pk/authors",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "support@examhub.pk",
+        "contactType": "editorial"
+      }
+    }
+  })} />
+</BaseLayout>

@@ -208,8 +208,8 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
             type="button" 
             class="toggle-exp-btn text-xs font-bold text-teal-700 hover:text-teal-900 flex items-center gap-1.5 py-1 px-2 rounded-lg hover:bg-teal-50/60 transition-colors"
           >
-            <span>Show Explanation</span>
-            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <span>Hide Explanation</span>
+            <svg class="w-4 h-4 transition-transform duration-200 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
@@ -220,7 +220,7 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
         </div>
 
         <!-- Deep Academic Explanation Box -->
-        <div class="exp-box mt-4 hidden rounded-2xl bg-gradient-to-br from-slate-50 to-teal-50/20 border border-slate-200 p-4 sm:p-5 space-y-3">
+        <div class="exp-box mt-4 rounded-2xl bg-gradient-to-br from-slate-50 to-teal-50/20 border border-slate-200 p-4 sm:p-5 space-y-3">
           <div class="flex items-center gap-2 text-teal-900 font-bold text-sm">
             <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0">
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" /></svg>
@@ -519,19 +519,28 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
       examMode = false;
       practiceBtn.className = 'px-3 py-1.5 rounded-lg bg-white text-teal-800 shadow-xs transition-all font-bold';
       examBtn!.className = 'px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-all';
-      // reveal explanations for already answered cards
       cards.forEach((card) => {
-        const qid = card.dataset.qid || '';
-        if (state[qid] !== undefined) {
-          showExplanation(card);
-        }
+        showExplanation(card);
       });
+      showToast('Instant Study Mode: Explanations visible for focused review');
     });
 
     examBtn?.addEventListener('click', () => {
       examMode = true;
       examBtn.className = 'px-3 py-1.5 rounded-lg bg-white text-teal-800 shadow-xs transition-all font-bold';
       practiceBtn!.className = 'px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-all';
+      cards.forEach((card) => {
+        const qid = card.dataset.qid || '';
+        if (state[qid] === undefined) {
+          const expBox = card.querySelector<HTMLElement>('.exp-box');
+          const toggleExpBtn = card.querySelector<HTMLButtonElement>('.toggle-exp-btn');
+          if (expBox) expBox.classList.add('hidden');
+          if (toggleExpBtn) {
+            toggleExpBtn.querySelector('span')!.textContent = 'Show Explanation';
+            toggleExpBtn.querySelector('svg')?.classList.remove('rotate-180');
+          }
+        }
+      });
       showToast('Mock Test Mode: Answers hidden until completion or manual reveal');
     });
 
@@ -573,12 +582,21 @@ const bookmarkStorageKey = `examhub:bookmarks:${cleanSetId}`;
           badge.textContent = '';
         }
         const exp = card.querySelector<HTMLElement>('.exp-box');
-        if (exp) exp.classList.add('hidden');
         const toggle = card.querySelector('.toggle-exp-btn');
-        if (toggle) {
-          const label = toggle.querySelector('span');
-          if (label) label.textContent = 'Show Explanation';
-          toggle.querySelector('svg')?.classList.remove('rotate-180');
+        if (examMode) {
+          if (exp) exp.classList.add('hidden');
+          if (toggle) {
+            const label = toggle.querySelector('span');
+            if (label) label.textContent = 'Show Explanation';
+            toggle.querySelector('svg')?.classList.remove('rotate-180');
+          }
+        } else {
+          if (exp) exp.classList.remove('hidden');
+          if (toggle) {
+            const label = toggle.querySelector('span');
+            if (label) label.textContent = 'Hide Explanation';
+            toggle.querySelector('svg')?.classList.add('rotate-180');
+          }
         }
       });
       updateScoreBar();

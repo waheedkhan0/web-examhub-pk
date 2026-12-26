@@ -1,6 +1,6 @@
 # ExamHub.pk — Complete Academic Knowledge Base & Directory
 
-> Verified snapshot generated on 2026-12-26: 16,697 MCQs · 541 Topic Sets · 38 Subjects · 30 Exam Hubs · 19 Study Guides · 8 Blog Articles.
+> Verified snapshot generated on 2026-12-26: 16,697 MCQs · 541 Topic Sets · 38 Subjects · 30 Exam Hubs · 19 Study Guides · 13 Blog Articles.
 
 ## Subject Directory (38 Subjects)
 
@@ -287,8 +287,13 @@
 - [The Strategic Blueprint for Current Affairs MCQs in FPSC, PPSC & CSS](https://examhub.pk/guides/best-strategy-for-current-affairs-mcqs): Master Current Affairs for competitive testing. The 6-month temporal window, thematic note-taking frameworks, multilateral treaties, and authoritative news sources.
 - [Time Management in Competitive Exams: From 6-Month Study Calendars to the Final Hall Hour](https://examhub.pk/guides/time-management-in-competitive-exams): Comprehensive time management strategy for CSS, PMS, and PPSC. Macro scheduling, the 90-minute ultradian study block, and minute-by-minute execution in the examination hall.
 
-## Recent Blog Articles (8 Articles)
+## Recent Blog Articles (13 Articles)
 
+- [CSS 2027 Complete Roadmap: Compulsory Papers, Optional Clusters & 9-Month Study Plan](https://examhub.pk/blog/css-2027-complete-roadmap-compulsory-and-optional-subjects): Plan your CSS 2027 preparation with this 9-month roadmap covering MPT screening, 6 compulsory papers, smart optional clusters, and daily revision loops.
+- [KPPSC PMS Guide: Screening Ability Test, Written Exam & Answer Writing Strategy](https://examhub.pk/blog/kppsc-pms-screening-and-written-exam-preparation-guide): Prepare for KPPSC PMS with this guide to the screening ability test, compulsory and optional strategy, KP regional context, and 20-mark answer frameworks.
+- [MDCAT High-Yield Revision Strategy: Biology, Chemistry, Physics, English & Logical Reasoning](https://examhub.pk/blog/mdcat-biology-chemistry-physics-high-yield-revision-strategy): Build a high-yield MDCAT revision plan across Biology, Chemistry, Physics, English, and Logical Reasoning with mock schedules, error logs, and pacing rules.
+- [NTS GAT General Scoring Guide: Verbal, Analytical & Quantitative Strategy](https://examhub.pk/blog/nts-gat-general-analytical-and-quantitative-scoring-guide): Master NTS GAT General with worked Verbal, Analytical, and Quantitative reasoning strategies, logic-grid templates, math shortcuts, and smart time budgeting.
+- [PPSC One-Paper MCQs: Subject-Wise Weightage, Negative Marking Math & 12-Week Plan](https://examhub.pk/blog/ppsc-one-paper-mcqs-subject-wise-weightage-and-study-plan): Master PPSC one-paper MCQs with typical subject-wise weightage, 0.25 negative marking math, elimination rules, and a disciplined 12-week study schedule.
 - [FPSC One-Paper MCQ Screening Tests: Subject Weightings & 6-Week Study Plan](https://examhub.pk/blog/fpsc-one-paper-mcq-screening-strategy-2026): An independent preparation guide for FPSC BS-16 and BS-17 one-paper MCQ screening tests, covering common syllabus sections, pacing, and official verification.
 - [PPSC, KPPSC, SPSC & BPSC Screening Tests: Key Differences for Aspirants](https://examhub.pk/blog/ppsc-kppsc-spsc-provincial-exam-comparison-guide): Compare how Pakistan's four provincial public service commissions structure screening MCQs, regional GK, and PMS exams, with official links to verify current rules.
 - [Top 10 Common Mistakes Candidates Make in the CSS English Précis Paper](https://examhub.pk/blog/top-10-common-mistakes-in-css-english-precis): In-depth analysis of recurring errors highlighted in FPSC examiner reports regarding précis writing, comprehension, idiom usage, and vocabulary application.

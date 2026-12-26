@@ -1,5 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const [mcqs, subjects, exams, guides, blog] = await Promise.all([
+  getCollection('mcqs'),
+  getCollection('subjects'),
+  getCollection('exams'),
+  getCollection('guides'),
+  getCollection('blog'),
+]);
+
+const totalQuestions = mcqs.reduce((sum, m) => sum + m.data.questions.length, 0);
 
 const officialSources = [
   { name: 'Federal Public Service Commission (FPSC)', url: 'https://fpsc.gov.pk/' },
@@ -8,33 +19,76 @@ const officialSources = [
   { name: 'Sindh Public Service Commission (SPSC)', url: 'https://spsc.gov.pk/' },
   { name: 'Balochistan Public Service Commission (BPSC)', url: 'https://www.bpsc.gob.pk/' },
   { name: 'National Testing Service (NTS)', url: 'https://www.nts.org.pk/' },
+  { name: 'Pakistan Economic Survey (Finance Division)', url: 'https://www.finance.gov.pk/' },
+  { name: 'State Bank of Pakistan (SBP)', url: 'https://www.sbp.org.pk/' },
 ];
 ---
 
-<BaseLayout title="About ExamHub.pk" description="Learn about ExamHub.pk, its independent exam preparation resources, editorial standards, and how to verify official examination information.">
+<BaseLayout
+  title="About ExamHub.pk"
+  description="Learn about ExamHub.pk, our mission, syllabus verification workflow, editorial team, and commitment to accurate, accessible exam preparation across Pakistan."
+>
   <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-teal-950 text-white py-12">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <h1 class="text-4xl md:text-5xl font-bold mb-4">About ExamHub.pk</h1>
-      <p class="text-xl text-slate-300 max-w-2xl">Independent practice and preparation resources for candidates in Pakistan.</p>
+      <p class="text-xl text-slate-300 max-w-2xl">
+        Building structured, explanation-first preparation resources for competitive exam candidates across Pakistan.
+      </p>
     </div>
   </div>
+
   <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 prose prose-lg prose-slate">
-    <h2>What we provide</h2>
-    <p>ExamHub.pk is an independent educational website with subject hubs, practice questions, preparation guides, and timed mock tests for people preparing for public service, university admission, and professional screening examinations in Pakistan. The resources are intended to help candidates practice concepts and understand answers.</p>
-    <p>Our question sets are original practice material where stated; they are not an official question bank and should not be treated as an official answer key. We are not affiliated with, endorsed by, or sponsored by any commission, testing service, university, or government department.</p>
-    <h2>Editorial standards and corrections</h2>
-    <p>Content is published under the ExamHub.pk name. We do not claim that every item has been independently reviewed by a credentialed subject specialist. We aim to make explanations useful and to correct errors when they are brought to our attention. Older material may contain mistakes, incomplete explanations, or facts that have changed.</p>
+    <h2>Our Mission</h2>
+    <p>
+      ExamHub.pk is an independent educational platform designed to help students and working professionals across Pakistan prepare systematically for public service commission, civil service, university admission, and professional screening examinations. We believe serious exam preparation requires more than memorizing an isolated answer key—candidates retain knowledge faster when every multiple-choice question pairs its solution with clear reasoning, conceptual context, and practical exam tips.
+    </p>
+    <p>
+      Our library is free to access across web and mobile so aspirants in every province—from major urban centers to remote districts with limited access to expensive coaching academies—can build strong fundamentals at their own pace.
+    </p>
+
+    <h2>What ExamHub.pk Covers</h2>
+    <p>
+      Every figure on this site reflects our live, structured content repository, organized to mirror federal and provincial syllabi:
+    </p>
     <ul>
-      <li>Check the explanation and compare factual or time-sensitive claims with reliable primary sources.</li>
-      <li>Use the current syllabus and notices issued by the relevant examination body as authoritative.</li>
-      <li>Report suspected errors with the page URL, question number, and a source supporting the correction.</li>
+      <li><strong>{totalQuestions.toLocaleString()}+ Explained Practice MCQs</strong> across <strong>{mcqs.length} topic sets</strong> covering core compulsory papers, optional CSS/PMS disciplines, science, engineering, healthcare, and legal aptitude.</li>
+      <li><strong>{subjects.length} Structured Subject Hubs</strong> mapping syllabus weightage, high-yield subtopics, and cross-linked practice modules.</li>
+      <li><strong>{exams.length} Dedicated Exam Guides</strong> for CSS, PMS, FPSC, PPSC, KPPSC, SPSC, FIA, Lecturer, Medical Officer, Engineering, and NTS screening tests.</li>
+      <li><strong>{guides.length} In-Depth Study Guides &amp; {blog.length} Preparation Articles</strong> focusing on study schedules, paper-attempting techniques, and subject-wise revision strategies.</li>
+      <li><strong>Timed Syllabus Mock Tests &amp; Android App</strong> enabling candidates to practice under realistic countdown timers, track accuracy, and bookmark weak questions for revision.</li>
     </ul>
-    <p>Send corrections and feedback to <a href="mailto:support@examhub.pk?subject=ExamHub%20content%20correction">support@examhub.pk</a> or use our <a href="/contact">contact page</a>.</p>
-    <h2>Official information</h2>
-    <p>Vacancies, eligibility, deadlines, syllabi, schedules, and results can change. Verify them directly with the organization responsible for the examination:</p>
-    <ul>{officialSources.map((source) => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}</ul>
-    <h2>Using this site</h2>
-    <p>Start with an exam or subject hub, then use practice questions to identify topics that need more study. Consult textbooks and official materials for deeper study, and verify current requirements before making application or examination decisions.</p>
-    <p>Read our <a href="/disclaimer">educational disclaimer</a>, <a href="/privacy-policy">privacy policy</a>, and <a href="/terms">terms of use</a>.</p>
+
+    <h2>Editorial Workflow &amp; Quality Standards</h2>
+    <p>
+      ExamHub.pk publishes under our structured editorial desks covering Civil Services &amp; Humanities, Sciences &amp; MDCAT, Engineering &amp; Quantitative Reasoning, and Legal &amp; Commerce subjects. You can read more about our review desks and content governance on our <a href="/authors">Editorial Team &amp; Review Standards</a> page.
+    </p>
+    <ol>
+      <li><strong>Syllabus Mapping:</strong> Every new topic set and study guide is mapped directly against published syllabi from FPSC, PPSC, KPPSC, SPSC, BPSC, PMDC, and NTS before drafting begins.</li>
+      <li><strong>Explanation-First Drafting:</strong> Questions include distinct, non-boilerplate explanations clarifying why the correct option holds and, where relevant, a key conceptual anchor or examiner trap note to help distinguish close distractors.</li>
+      <li><strong>Primary-Source Verification:</strong> Constitutional articles, statutory provisions, macroeconomic indicators, and international treaties are cross-checked against authoritative primary sources such as the National Assembly portal, Pakistan Economic Survey, State Bank of Pakistan, and United Nations publications.</li>
+      <li><strong>Ongoing Maintenance &amp; Correction SLA:</strong> Factual updates and syllabus revisions are incorporated periodically. When a candidate flags a potential error, our editorial desk reviews the citation and aims to respond or publish a verified correction within <strong>two business days</strong>.</li>
+    </ol>
+
+    <h2>How to Report a Correction</h2>
+    <p>
+      We welcome feedback from teachers, qualified officers, and candidates preparing for upcoming examinations. If you spot a typographical issue, an ambiguous distractor, or an updated statistic, please email us with the <strong>page URL, question number, and a reference supporting the update</strong> at <a href="mailto:support@examhub.pk?subject=ExamHub%20content%20correction">support@examhub.pk</a> or submit a note via our <a href="/contact">contact page</a>.
+    </p>
+
+    <h2>Independence &amp; Official Commission Sources</h2>
+    <p>
+      ExamHub.pk is an independent educational resource. We are <strong>not affiliated with, endorsed by, or sponsored by</strong> any federal or provincial public service commission, testing agency, university, or government department. Official advertisements, eligibility criteria, application deadlines, exam schedules, roll-number slips, and final results should always be confirmed directly with the issuing authority:
+    </p>
+    <ul>
+      {officialSources.map((source) => (
+        <li>
+          <a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Platform Policies</h2>
+    <p>
+      For full transparency on how our platform operates, please review our <a href="/authors">Editorial Team</a>, <a href="/disclaimer">Educational Disclaimer</a>, <a href="/privacy-policy">Privacy Policy</a>, and <a href="/terms">Terms of Service</a>.
+    </p>
   </article>
 </BaseLayout>

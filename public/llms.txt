@@ -1,6 +1,6 @@
 # ExamHub.pk — Pakistani Competitive Exam Preparation Platform
 
-> ExamHub.pk is an independent educational website and Android app (com.examhub.app) for candidates preparing for competitive civil service, departmental, university admission, and recruitment examinations in Pakistan. It hosts 16,697 practice multiple-choice questions (MCQs) across 541 topic sets, 38 academic subject hubs, 30 exam preparation guides, 19 long-form study guides, and 8 exam analysis articles covering FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, MDCAT, and NTS.
+> ExamHub.pk is an independent educational website and Android app (com.examhub.app) for candidates preparing for competitive civil service, departmental, university admission, and recruitment examinations in Pakistan. It hosts 16,697 practice multiple-choice questions (MCQs) across 541 topic sets, 38 academic subject hubs, 30 exam preparation guides, 19 long-form study guides, and 13 exam analysis articles covering FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, MDCAT, and NTS.
 
 ## Core Preparation Modules
 
@@ -10,7 +10,7 @@
 - [Subject Portals](https://examhub.pk/subjects): 38 academic subject hubs with topic indices and modular practice series.
 - [Competitive Exams Hub](https://examhub.pk/exams): 30 dedicated exam portals covering paper formats and preparation strategies.
 - [Academic Study Guides](https://examhub.pk/guides): 19 in-depth preparation guides.
-- [Exam Preparation Blog](https://examhub.pk/blog): 8 source-cited articles on syllabus changes and screening strategies.
+- [Exam Preparation Blog](https://examhub.pk/blog): 13 source-cited articles on syllabus changes and screening strategies.
 - [ExamHub Android App](https://play.google.com/store/apps/details?id=com.examhub.app): Native Android app for offline bookmarks, timed quizzes, and instant practice.
 
 ## All Academic Subject Hubs (38 Subjects)
